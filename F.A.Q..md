@@ -39,3 +39,11 @@ At the existing resolution you can force window sizes in KDE and adjust browser 
 
 **Why not use MicroUSB like everything else?**  
 The Pi and all these additional USB devices are not very efficient.  There are also not many off the shelf MicroUSB power output boards that support charging while the device is actually running.  One such example, Adafruit Powerboost 1000C is unreliable when run with such a large load.  Another option is to use separate power and charging boards but investigation has revealed that it takes up too much additional space.
+
+**What are the best tools to use for this?**  
+A large clean metal-free workspace to prevent frustration and shorts.  A digital soldering iron with lead solder, flux, sandpaper and 90% alcohol for making strong solder connections to batteries.  A dremel tool to grind down your USB connector housings for more thinness.  Good scissors for your tape, a wire stripper, spare colored wire, your sticky mounting tape and kapton as mentioned before ,electrical tape and tweezers or needlenose pliers for getting to your micro sd cards.
+
+**What compression do you use for the images?**  
+This will be needed if you want to upload your own modified images to github.  This specific command is able to compress the 8GB images down to less than 2GB to fit within the github binary file limit.  Within KDE itself, 7zip was the closest and fast also.
+xz -9ezkvv nameofimage.img
+Filter: --lzma2=dict=64MiB,lc=3,lp=0,pb=2,mode=normal,nice=273,mf=bt4,depth=512
