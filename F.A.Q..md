@@ -9,29 +9,29 @@ I have been working on this project for a year but thinking about it for about 3
 I'm not so sure they are.  I don't like the simplified interfaces of current smartphones along with the security issues and heavy focus on social media.  Anyway you already have your super smartphone so why criticize this project?
 
 **What modifications were made to KDE?**  
-remove unnecessary services leaving only timezone/input actions/power management
-set low display resolution and low cpu
-add plasma keyboard to panel and increase size
-setup gestures
-add script autostart
-increase window button size
-increase scrollbar size
-remove unnecessary tray icons
-activate auto login
-remove unnecessary services in /usr/share/autostart
-force phone and messaging window to fixed size
+remove unnecessary services leaving only timezone/input actions/power management  
+set low display resolution and low cpu  
+add plasma keyboard to panel and increase size  
+setup gestures  
+add script autostart  
+increase window button size  
+increase scrollbar size  
+remove unnecessary tray icons  
+activate auto login  
+remove unnecessary services in /usr/share/autostart  
+force phone and messaging window to fixed size  
 setup kmenu with web mode/terminal/qupzilla/messaging/email/phone/sms/chromium/router
 
 **What modifications were made to Devuan?**  
-copy scripts
-copy config.txt to /boot/config.txt
-edit /etc/shadow to remove root password
-bootup then fdisk expand partition from original and resize2fs expand filesystem
-kde-standard build-essential xinput linphone alsa-utils kdesudo usb-modeswitch libxtst-dev automake libx11-dev xinput-calibrator wvdial xdotool kuser qupzilla psmisc
-add user
-visudo: pi     ALL=(ALL) NOPASSWD: ALL - must be at very end
-create /etc/modules-load.d/snd-bcm2835.conf with snd-bcm2835 - start audio
-edit /etc/network/interfaces and comment out references to eth0 - stop boot hang
+copy scripts     
+copy config.txt to /boot/config.txt  
+edit /etc/shadow to remove root password  
+bootup then fdisk expand partition from original and resize2fs expand filesystem  
+kde-standard build-essential xinput linphone alsa-utils kdesudo usb-modeswitch libxtst-dev automake libx11-dev xinput-calibrator wvdial xdotool kuser qupzilla psmisc  
+add user  
+visudo: pi     ALL=(ALL) NOPASSWD: ALL - must be at very end  
+create /etc/modules-load.d/snd-bcm2835.conf with snd-bcm2835 - start audio  
+edit /etc/network/interfaces and comment out references to eth0 - stop boot hang  
 add user to all groups
 
 **Screen resolution and size is poor for desktop use.  How can you do any work?**  
