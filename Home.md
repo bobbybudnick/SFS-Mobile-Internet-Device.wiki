@@ -6,7 +6,7 @@ The era of commercial user customizable personal computers is coming to an end. 
 Fortunately, single board computers like the Raspberry Pi and products based on it are leading the way in allowing the return of the kind of computer liberties enjoyed in the past.  These liberties include the ability to build your own mobile device free from corporate and government interests.  
 With support from hobbyist touchscreen manufacturers and some free time it is now possible to assemble a roughly pocketable device using a single board computer.  
 
-PROS/CONS  
+When compared to a typical mobile device:  
 -Thicker  
 -Less attractive  
 -Less battery life  
