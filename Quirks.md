@@ -1,0 +1,17 @@
+**Title: No cellular calls**  
+Description: There is no way to make cellular calls  
+Explanation: Huawei E303 is data only device  
+Workaround: Use VOIP instead  
+Models affected: all
+
+**Title: Rundown power failure**  
+Description: When lcd shows 0% device will not start 
+Explanation: Power board may track by mah used instead of voltage  
+Workaround: Device must be recharged with micro usb temporarily  
+Models affected: 1 and 3
+
+**Title: No accurate time**  
+Description: Sporadic secure connection errors and incorrect displayed time   
+Explanation: Raspberry Pi 2 lacks a real time clock  
+Workaround: Add a real time clock or set up a persistent NTP connection  
+Models affected: all
