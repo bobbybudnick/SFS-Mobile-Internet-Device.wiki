@@ -1,6 +1,6 @@
 Welcome to the SFS-Mobile-Internet-Device wiki!
 
-(picture of device)
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WELCOME.jpg)
 
 (intro)
 
