@@ -44,6 +44,6 @@ The Pi and all these additional USB devices are not very efficient.  There are a
 A large clean metal-free workspace to prevent frustration and shorts.  A digital soldering iron with lead solder, flux, sandpaper and 90% alcohol for making strong solder connections to batteries.  A dremel tool to grind down your USB connector housings for more thinness.  Good scissors for your tape, a wire stripper, spare colored wire, your sticky mounting tape and kapton as mentioned before ,electrical tape and tweezers or needlenose pliers for getting to your micro sd cards.
 
 **What compression do you use for the images?**  
-This will be needed if you want to upload your own modified images to github.  This specific command is able to compress the 8GB images down to less than 2GB to fit within the github binary file limit.  Within KDE itself, 7zip was the closest and fast also.
-xz -9ezkvv nameofimage.img
+This will be needed if you want to upload your own modified images to github.  This specific command is able to compress the 8GB images down to less than 2GB to fit within the github binary file limit.  Within KDE itself, 7zip was the closest and fast also.  
+xz -9ezkvv nameofimage.img  
 Filter: --lzma2=dict=64MiB,lc=3,lp=0,pb=2,mode=normal,nice=273,mf=bt4,depth=512
