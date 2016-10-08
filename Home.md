@@ -19,4 +19,4 @@ When compared to a typical mobile device:
 
 Read on to find more information.
 
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/System-Requirements)
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/1.-System-Requirements)
