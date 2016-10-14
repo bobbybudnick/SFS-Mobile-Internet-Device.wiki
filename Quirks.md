@@ -5,7 +5,7 @@ Workaround: Use VOIP instead
 Models affected: all
 
 **Title: Rundown power failure**  
-Description: When lcd shows 0% device will not start  
+Description: When LCD shows 0% device will not start  
 Explanation: Power board may track by mah used instead of voltage  
 Workaround: Device must be recharged with micro usb temporarily  
 Models affected: 1 and 3
