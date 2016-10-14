@@ -16,9 +16,9 @@ Explanation: Raspberry Pi 2 lacks a real time clock
 Workaround: Add a real time clock or set up a persistent NTP connection  
 Models affected: all
 
-**Title: Screen startup power surge**
-Description: Screen can remain in unusable state after start up
-Explanation:  Power surge caused by large power supply
-Workaround: Always startup with the screen switched off.
+**Title: Screen startup power surge**   
+Description: Screen can remain in unusable state after start up  
+Explanation:  Power surge caused by large power supply  
+Workaround: Always startup with the screen switched off  
 Models affected: 1/2/3
 
