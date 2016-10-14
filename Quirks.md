@@ -30,5 +30,5 @@ Models affected: 1/2/3
 
 **Title: Phantom power-on**   
 Description: No power-off and unexpected power-on during assembly with micro amplifier and large power supply  
-Explanation: Amplifier signal ground is connected to 3.7v rail ground causing the power supply to partially enable  
+Explanation: signal ground is connected to 3.7v ground causing the power supply to partially enable  
 Workaround: Disconnect headphone jack and hold power button to power off
