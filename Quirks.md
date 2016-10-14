@@ -27,3 +27,8 @@ Description: White screen always or white screen always after a few seconds
 Explanation: Screen Hardware Failure  
 Workaround: Replace screen  
 Models affected: 1/2/3
+
+**Title: Phantom power-on**   
+Description: No power-off available and unexpected power-on during assembly  
+Explanation: Amplifier signal ground is connected to amplifier 3.7v rail ground  
+Workaround: Disconnect headphone jack and power off
