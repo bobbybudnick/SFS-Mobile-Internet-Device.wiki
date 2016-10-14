@@ -29,6 +29,6 @@ Workaround: Replace screen
 Models affected: 1/2/3
 
 **Title: Phantom power-on**   
-Description: No power-off and power-on during assembly with micro amplifier and large power supply  
+Description: No power-off and power-on during build with micro amplifier and large power supply  
 Explanation: Signal ground is connected to 3.7v ground causing power supply to partially enable  
 Workaround: Disconnect headphone jack and hold power button to power off
