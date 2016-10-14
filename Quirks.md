@@ -23,7 +23,7 @@ Workaround: Always startup with the screen switched off
 Models affected: 1/2/3
 
 **Title: White screen**  
-Description: white screen always or white screen always after a few seconds  
+Description: White screen always or white screen always after a few seconds  
 Explanation: Screen Hardware Failure  
 Workaround: Replace screen  
 Models affected: 1/2/3
