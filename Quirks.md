@@ -29,6 +29,6 @@ Workaround: Replace screen
 Models affected: 1/2/3
 
 **Title: Phantom power-on**   
-Description: No power-off available and unexpected power-on during assembly  
-Explanation: Amplifier signal ground is connected to amplifier 3.7v rail ground  
-Workaround: Disconnect headphone jack and power off
+Description: No power-off and unexpected power-on during assembly with micro amplifier and large power supply  
+Explanation: Amplifier signal ground is connected to 3.7v rail ground causing the power supply to partially enable  
+Workaround: Disconnect headphone jack and hold power button on supply to power off
