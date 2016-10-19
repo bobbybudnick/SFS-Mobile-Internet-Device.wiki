@@ -31,7 +31,7 @@
 31. Tape amplifier to top of power supply leaving room for micro SD
 32. Electrical tape over side of battery pack to face pi
 33. Tape speaker to opposite side of power supply from amplifier
-34. Attach 4 1cm square tape double tape stacks at 4 corners roughly from pi CPU
+34. Attach 4 1cm square double tape stacks at 4 corners roughly from pi CPU
 35. Attach battery pack to pi with double stacked tape
 36. Tape cellular device flat against touchscreen and close to power switch
 37. Attach right angle male type a to female type a to pi
