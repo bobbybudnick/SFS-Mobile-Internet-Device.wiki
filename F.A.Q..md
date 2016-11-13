@@ -50,12 +50,3 @@ Filter: --lzma2=dict=64MiB,lc=3,lp=0,pb=2,mode=normal,nice=273,mf=bt4,depth=512
 
 **The included Chromium gives SSL errors.  What can I do to fix?**  
 You can start it with --ignore-certificate-errors until we can do something about the real time clock.  It was just included for HTML5 support anyway.
-
-**What modifications were made for camera support?**  
-git clone https://github.com/raspberrypi/userland.git  
-remove jpeg restart interval check in RaspiStill.c  
-cd userland  
-./buildme  
-echo "/opt/vc/lib" > /etc/ld.so.conf.d/00-vmcs.conf  
-ldconfig  
-run raspistill as root
