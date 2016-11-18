@@ -37,3 +37,4 @@
 37. Attach right angle male type a to female type a to pi
 38. Attach right angle male type a to female type a to cellular device
 39. Secure any excess wiring with tape   
+40. Optional - connect small LED with resistor to gp21 and gnd
