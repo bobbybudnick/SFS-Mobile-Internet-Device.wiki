@@ -42,6 +42,7 @@
 40. Optional - connect small LED with resistor to gp21 and gnd
 
 **Full-featured:**  
+
 build led module with 2 diode/mosfet/led/3 female jumpers  
 build specialized usb splice assembly for flashlight/ADC/cellular device     
 build usb camera assembly by remove case/shorten cable/replace with right angle  
