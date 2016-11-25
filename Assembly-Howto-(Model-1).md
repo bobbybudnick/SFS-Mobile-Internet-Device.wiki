@@ -1,4 +1,5 @@
 **Basic:**  
+
 1. Individually charge lithium ion "cells" to 100% with test leads
 2. Optional - break the plastic side opposite the sim card on the e303 for more room
 3. Cut and strip all wires enough to twist together leaving enough length for errors
