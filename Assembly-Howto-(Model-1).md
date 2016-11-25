@@ -1,3 +1,4 @@
+**Basic:**  
 1. Individually charge lithium ion "cells" to 100% with test leads
 2. Optional - break the plastic side opposite the sim card on the e303 for more room
 3. Cut and strip all wires enough to twist together leaving enough length for errors
@@ -38,3 +39,21 @@
 38. Attach right angle male type a to female type a to cellular device
 39. Secure any excess wiring with tape   
 40. Optional - connect small LED with resistor to gp21 and gnd
+
+**Full-featured:**  
+build led module with 2 diode/mosfet/led/3 female jumpers  
+build specialized usb splice assembly for flashlight/ADC/cellular device     
+build usb camera assembly by remove case/shorten cable/replace with right angle  
+build notification led assembly with led/resistor/2 female jumpers        
+build amplifier assembly with speaker/integral right angle connector  
+build power assembly with batteries/amplifier/connector/ADC sensor/board leads
+attach power board to screen flush with top edge and power switch  
+connect main camera/5 gpio pins/touchscreen/hdmi jumper  
+attach cellular device/attach adc/attach led module  
+connect specialized usb splice assembly/bluetooth/adc power/adc gpio/cellular    
+attach front camera to specialized and bluetooth usb connectors  
+connect power assembly to adc sensor/amplifier  
+attach batteries with heatsink cement/attach connector/attach batteries to pi  
+connect microusb connector and power assembly board leads to power board  
+attach amplifier upside down and over top power board/speaker opposite mic
+
