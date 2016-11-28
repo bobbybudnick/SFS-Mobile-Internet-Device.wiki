@@ -61,11 +61,11 @@ attach amplifier upside down and over top power board/speaker opposite mic
 
 **Wiring notes:**  
 
-battery to amplifier wiring is not optimal
-1. amplifier does not get as much power
+battery to amplifier wiring is not optimal  
+1. amplifier does not get as much power  
 2. triggers phantom power on bug  
-3. may cause hardware failure on medium power board
-4. causes drain when powered off   
-direct to usb is not optimal either because it uses up an entire port
+3. may cause hardware failure on medium power board  
+4. causes drain when powered off  
+direct to usb is not optimal either because it uses up an entire port  
 the best approach is to splice into the existing cable for the cellular device
 
