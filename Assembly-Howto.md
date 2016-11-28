@@ -48,7 +48,7 @@ build specialized usb splice assembly for flashlight/ADC/cellular device/amplifi
 build usb camera assembly by remove case/shorten cable/replace with right angle  
 build notification led assembly with led/resistor/2 female jumpers        
 build amplifier assembly with speaker/integral right angle connector  
-build power assembly with batteries/connector/ADC sensor/board leads
+build power assembly with batteries/connector/ADC sensor/board leads  
 attach power board to screen flush with top edge and power switch  
 connect main camera/5 gpio pins/touchscreen/hdmi jumper  
 attach cellular device/attach adc/attach led module  
