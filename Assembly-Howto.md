@@ -74,3 +74,5 @@ the best approach is to splice into the existing cable for the cellular device
 **Model 1 Basic exploded view**  
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20161013_131853.JPG)
 
+**Model 2 interior view** 
+https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20161127_074002.JPG
