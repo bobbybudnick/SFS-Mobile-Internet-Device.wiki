@@ -69,3 +69,8 @@ battery to amplifier wiring is not optimal
 direct to usb is not optimal either because it uses up an entire port  
 the best approach is to splice into the existing cable for the cellular device
 
+**Model 1 Basic components**  
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20161013_080556.JPG)
+**Model 1 Basic exploded view**  
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20161013_131853.JPG)
+
