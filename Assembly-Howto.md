@@ -43,7 +43,7 @@
 
 **Model 1 Full-featured:**  
 
-build led module with 2 diode/mosfet/led/3 female jumpers  
+build flashlight module with 2 diode/mosfet/led/3 female jumpers  
 build specialized usb splice assembly for flashlight/ADC/cellular device/amplifier  
 build usb camera assembly by remove case/shorten cable/replace with right angle  
 build notification led assembly with led/resistor/2 female jumpers        
