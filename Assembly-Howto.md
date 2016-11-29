@@ -43,15 +43,15 @@
 
 **Model 1 Full-featured:**  
 
-build flashlight module with 2 diode/mosfet/led/3 female jumpers  
+build flashlight module with 2 diode/logic level mosfet/led/3 female jumpers  
 build specialized usb splice assembly for flashlight/ADC/cellular device/amplifier  
 build usb camera assembly by remove case/shorten cable/replace with right angle  
 build notification led assembly with led/resistor/2 female jumpers        
-build amplifier assembly with speaker/integral right angle connector  
+build amplifier assembly with speaker/integral right angle signal connector  
 build power assembly with batteries/connector/ADC sensor/board leads  
 attach power board to screen flush with top edge and power switch  
 connect main camera/5 gpio pins/touchscreen/hdmi jumper  
-attach cellular device/attach adc/attach led module  
+attach cellular device/attach adc/attach flashlight module/attach led assembly  
 connect specialized usb splice assembly/bluetooth/adc power/adc gpio/cellular    
 attach front camera to specialized and bluetooth usb connectors  
 connect power assembly to adc sensor/amplifier  
