@@ -86,3 +86,8 @@ the best approach is to splice into the existing cable for the cellular device
 **Flashlight module wiring diagram** 
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/FLASHLIGHT_WIRING.jpg)
 
+**Specialized USB wiring diagram** 
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/SPECIALIZED_USB_WIRING.jpg)
+
+**Power assembly wiring diagram** 
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/POWER_ASSEMBLY_WIRING.jpg)
