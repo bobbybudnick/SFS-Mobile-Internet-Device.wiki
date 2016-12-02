@@ -53,3 +53,12 @@ You can start it with --ignore-certificate-errors until we can do something abou
 
 **Linphone freezes up while making or receiving a call.  What's going on?**  
 Make sure the dreaded Pulseaudio has not been accidentally chosen in your Linphone multimedia settings.
+
+**How to control the screen backlight by software?**  
+You could use a mosfet to do this by tapping into the screen power switch. But this is ultimately pointless for several reasons:
+loss of reliablity due to increased complexity  
+extra work during the build  
+complicates the build due to less space  
+less space to add additional components          
+switch is already there so it is recreating the wheel  
+screen only uses ~200ma vs ~800ma+ for the Pi
