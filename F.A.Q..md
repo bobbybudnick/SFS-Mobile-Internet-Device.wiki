@@ -55,7 +55,7 @@ You can start it with --ignore-certificate-errors until we can do something abou
 Make sure the dreaded Pulseaudio has not been accidentally chosen in your Linphone multimedia settings.
 
 **How to control the screen backlight by software?**  
-You could use a mosfet to do this by tapping into the screen power switch. But this is ultimately pointless for several reasons:
+You could use a mosfet to do this by tapping into the screen power switch. But this is ultimately pointless for several reasons:  
 loss of reliablity due to increased complexity  
 extra work during the build  
 complicates the build due to less space  
