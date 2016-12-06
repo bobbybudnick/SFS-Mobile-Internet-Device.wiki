@@ -1,6 +1,7 @@
 <html>
 <p align="center">
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WELCOME3.jpg)
+<img src="https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WELCOME3.jpg"
 </p>
 </html>
 
