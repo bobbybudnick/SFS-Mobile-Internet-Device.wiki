@@ -1,6 +1,6 @@
 <html>
 <p align="center">
-<img src="https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WELCOME3.jpg"
+<img src="https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WELCOME4.jpg"
 </p>
 </html>
 
