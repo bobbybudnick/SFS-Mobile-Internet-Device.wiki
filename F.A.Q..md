@@ -61,4 +61,19 @@ extra work during the build
 complicates the build due to less space  
 less space to add additional components          
 switch is already there so it is recreating the wheel  
-screen only uses ~200ma vs ~800ma+ for the Pi
+screen only uses ~150ma vs ~800ma+ for the Pi
+
+**What is the power usage and battery life?**  
+.55A idle with no accessories screen on  
+.40A idle with no accessories screen off  
+.50A idle with keyboard screen on ethernet off  
+.35A idle with keyboard screen off ethernet off  
+.55A idle with keyboard/e303 without sim screen on ethernet off  
+.60A idle with keyboard/e303 with sim screen on ethernet off  
+.65A idle with keyboard/e303 with sim screen on ethernet off data on ping off  
+.75-.85A idle with keyboard/e303 with sim screen on ethernet off data on ping on  
+600ma usage possible while data transfering with screen off minus amp/bt/kb  
+maybe as much as 12 hours life possible with 8000mah  
+usage of keyboard - less than .01 a - less than 10ma  
+usage of canakit wireless keyboard - .03 a - 30ma
+
