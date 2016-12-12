@@ -61,7 +61,7 @@ extra work during the build
 complicates the build due to less space  
 less space to add additional components          
 switch is already there so it is recreating the wheel  
-screen only uses ~150ma vs ~800ma+ for the Pi
+screen only uses ~150ma
 
 **What is the power usage and battery life?**  
 .55A idle with no accessories screen on  
