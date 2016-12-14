@@ -72,6 +72,7 @@ screen only uses ~150ma
 .60A idle with keyboard/e303 with sim screen on ethernet off  
 .65A idle with keyboard/e303 with sim screen on ethernet off data on ping off  
 .75-.85A idle with keyboard/e303 with sim screen on ethernet off data on ping on  
+.87A idle with keyboard/313 with sim screen on ethernet off data on ping on  
 600ma usage possible while data transfering with screen off minus amp/bt/kb  
 maybe as much as 12 hours life possible with 8000mah  
 usage of keyboard - less than .01 a - less than 10ma  
