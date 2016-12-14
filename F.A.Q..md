@@ -80,10 +80,10 @@ usage of canakit wireless keyboard - .03 a - 30ma
 
 **How does Linux cellular data work?**  
 cellular dial up modem - dialup utility handles dhcp through ppp0???  
-(any traditional dialup utility) - huawei e303
-+++++
-cellular direct ip modem - dhclient for dhcp through wwan0 
-(nothing required to connect) - sierra 313 might just work upon boot???
-AT command based connection - sierra 313 might need wvdial jumpstart on /dev/ttyUSB4???
-QMI based connection
+(any traditional dialup utility) - huawei e303  
+/////
+cellular direct ip modem - dhclient for dhcp through wwan0  
+(nothing required to connect) - sierra 313 might just work upon boot???  
+AT command based connection - sierra 313 might need wvdial jumpstart on /dev/ttyUSB4???  
+QMI based connection  
 MBIM based connection - sierra 340u
