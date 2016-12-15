@@ -75,16 +75,15 @@ screen only uses ~150ma
 .87A idle with keyboard/313 with sim screen on ethernet off data on ping on  
 600ma usage possible while data transfering with screen off minus amp/bt/kb  
 maybe as much as 12 hours life possible with 8000mah  
-usage of keyboard - less than .01 a - less than 10ma  
-usage of canakit wireless keyboard - .03 a - 30ma
+usage of keyboard - less than .01a - less than 10ma  
+usage of canakit wireless keyboard - .03a - 30ma
 
 **How does Linux cellular data work?**  
 cellular dial up modem - dialup utility handles dhcp through ppp0  
 (any traditional dialup utility) - huawei e303  
 /////  
 cellular direct ip modem - dhclient for dhcp through wwan0  
-(nothing required to connect) - sierra 313 might just work upon boot???  
-AT command based connection - sierra 313 might need wvdial jumpstart on /dev/ttyUSB4???  
+AT command based connection - sierra 313 needs wvdial (or other) jumpstart with APN on /dev/ttyUSB3
 QMI based connection  
 MBIM based connection - sierra 340u
 
