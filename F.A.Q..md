@@ -83,7 +83,7 @@ cellular dial up modem - dialup utility handles dhcp through ppp0
 (any traditional dialup utility) - huawei e303  
 /////  
 cellular direct ip modem - dhclient for dhcp through wwan0  
-AT command based connection - sierra 313 needs wvdial (or other) jumpstart with APN on /dev/ttyUSB3
+AT command based connection - sierra 313 needs jumpstart with APN on /dev/ttyUSB3
 QMI based connection  
 MBIM based connection - sierra 340u
 
