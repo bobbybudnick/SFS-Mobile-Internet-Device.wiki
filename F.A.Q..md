@@ -73,10 +73,13 @@ screen only uses ~150ma
 .65A idle with keyboard/e303 with sim screen on ethernet off data on ping off  
 .75-.85A idle with keyboard/e303 with sim screen on ethernet off data on ping on  
 .87A idle with keyboard/313 with sim screen on ethernet off data on ping on  
+.62-.77A idle with keyboard/340 with sim screen on ethernet off data on ping on  
 600ma usage possible while data transfering with screen off minus amp/bt/kb  
 maybe as much as 12 hours life possible with 8000mah  
 usage of keyboard - less than .01a - less than 10ma  
-usage of canakit wireless keyboard - .03a - 30ma
+usage of canakit wireless keyboard - .03a - 30ma  
+real world usage of 5" 313 device - 1.4A  
+real world usage of 5" 340 device - 0.9A
 
 **How does Linux cellular data work?**  
 cellular dial up modem - dialup utility handles dhcp through ppp0  
