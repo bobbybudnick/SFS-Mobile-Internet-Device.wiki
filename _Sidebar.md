@@ -1,0 +1,1 @@
+[Assembly Howto](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Assembly-Howto)
