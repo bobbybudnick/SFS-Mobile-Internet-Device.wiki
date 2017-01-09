@@ -97,26 +97,26 @@ The only available 3G/4G "breakouts", which are chips with all required componen
 Thunar does not handle strange file names well.  Try to make the filename more normal looking with no spaces.  This is in contrast with Konqueror which always transfers files properly.
 
 **What changes were made to XFCE?**  
-PRE BOOT:
-libgcrypt from chromium release to home folder
-XVkbd configuration
-MAIN_THREAD_GTK script
-ON_SCREEN_KEYBOARD script
-WEB_BROWSER script
-LOCKER_GTK script
-Pupi high DPI theme
-XFCE .local/share configuration
-XFCE .config configuration
-easystroke source
-easystroke configuration folder
-new gestures tutorial image
-devilspie configuration folder
-Pupi themerc
-.dmrc
-Main Thread.desktop
-POST BOOT:
-easystroke install without parallelization
-g++ libboost-serialization-dev libxtst-dev libdbus-glib-1-dev intltool xserver-xorg-dev
-libgtkmm-2.4-dev
+PRE BOOT:  
+libgcrypt from chromium release to home folder  
+XVkbd configuration  
+MAIN_THREAD_GTK script  
+ON_SCREEN_KEYBOARD script  
+WEB_BROWSER script  
+LOCKER_GTK script  
+Pupi high DPI theme  
+XFCE .local/share configuration  
+XFCE .config configuration  
+easystroke source  
+easystroke configuration folder  
+new gestures tutorial image  
+devilspie configuration folder  
+Pupi themerc  
+.dmrc  
+Main Thread.desktop   
+POST BOOT:  
+easystroke install without parallelization  
+g++ libboost-serialization-dev libxtst-dev libdbus-glib-1-dev intltool xserver-xorg-dev  
+libgtkmm-2.4-dev  
 xfce4 devilspie xfce4-terminal pidgin gvfs-backends zenity
 
