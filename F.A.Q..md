@@ -93,3 +93,5 @@ MBIM based connection - sierra 340u
 **What about dedicated 3G/4G chips?**  
 The only available 3G/4G "breakouts", which are chips with all required components on a board, are the Adafruit Fona boards which have limited data capability of about 4Mbps which is the speed of their onboard serial port.
 
+**Thunar seems broken and will not copy files to a samba server?**  
+Thunar does not handle strange file names well.  Try to make the filename more normal looking with no spaces.  This is in contrast with Konqueror which always transfers files properly.
