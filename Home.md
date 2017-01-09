@@ -1,7 +1,7 @@
 <center><table>
 <tr>
-<td><img src=https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WELCOME4.jpg></td>
-<td><img src=https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WELCOME5.jpg></td>
+<td><img src=https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WELCOME_KDE_SMALL_1.jpg></td>
+<td><img src=https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WELCOME_GTK_SMALL_1.jpg></td>
 </tr>
 </table></center>
 
