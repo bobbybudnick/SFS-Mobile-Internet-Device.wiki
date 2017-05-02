@@ -70,7 +70,7 @@ xz -9ezkvv nameofimage.img
 Filter: --lzma2=dict=64MiB,lc=3,lp=0,pb=2,mode=normal,nice=273,mf=bt4,depth=512
 
 **The included Chromium gives SSL errors.  What can I do to fix?**  
-You can start it with --ignore-certificate-errors until we can do something about the real time clock.  It was just included for HTML5 support anyway.
+You can start it with --ignore-certificate-errors until we can do something about the real time clock.
 
 **Linphone freezes up while making or receiving a call.  What's going on?**  
 Make sure the dreaded Pulseaudio has not been accidentally chosen in your Linphone multimedia settings.
