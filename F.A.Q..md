@@ -11,52 +11,15 @@ I'm not so sure they are.  I don't like the simplified interfaces of current sma
 **What modifications were made to KDE?**  
 remove unnecessary services leaving only timezone/input actions/power management  
 set low display resolution and low cpu  
-add plasma keyboard to panel and increase size  
-setup gestures  
+add xvkbd to panel  
 add script autostart  
 increase window button size  
 increase scrollbar size  
 remove unnecessary tray icons  
 activate auto login  
 remove unnecessary services in /usr/share/autostart  
-force phone and messaging window to fixed size  
-setup kmenu with web mode/terminal/qupzilla/messaging/email/phone/sms/chromium/router
-
-**What modifications were made to XFCE?**  
-PRE BOOT:  
-libgcrypt from chromium release to home folder  
-XVkbd configuration  
-MAIN_THREAD_GTK script  
-ON_SCREEN_KEYBOARD script  
-WEB_BROWSER script  
-LOCKER_GTK script  
-Pupi high DPI theme  
-XFCE .local/share configuration  
-XFCE .config configuration  
-easystroke source  
-easystroke configuration folder  
-new gestures tutorial image  
-devilspie configuration folder  
-Pupi themerc  
-.dmrc  
-Main Thread.desktop   
-POST BOOT:  
-easystroke install without parallelization  
-g++ libboost-serialization-dev libxtst-dev libdbus-glib-1-dev intltool xserver-xorg-dev  
-libgtkmm-2.4-dev  
-xfce4 devilspie xfce4-terminal pidgin gvfs-backends zenity
-
-**What modifications were made to Devuan?**  
-copy scripts     
-copy config.txt to /boot/config.txt  
-edit /etc/shadow to remove root password  
-bootup then fdisk expand partition from original and resize2fs expand filesystem  
-kde-standard build-essential xinput linphone alsa-utils kdesudo usb-modeswitch libxtst-dev automake libx11-dev xinput-calibrator wvdial xdotool kuser qupzilla psmisc  
-add user  
-visudo: pi     ALL=(ALL) NOPASSWD: ALL - must be at very end  
-create /etc/modules-load.d/snd-bcm2835.conf with snd-bcm2835 - start audio  
-edit /etc/network/interfaces and comment out references to eth0 - stop boot hang  
-add user to all groups
+force phone window to fixed size  
+setup kmenu
 
 **Screen resolution and size is poor for desktop use.  How can you do any work?**  
 At the existing resolution you can force window sizes in KDE and adjust browser zoom in qupzilla.  You can even boost the "virtual" framebuffer resolution to practically any you would like at the result of increased blurriness.  Something like 960x540 is a good trade-off.
@@ -83,10 +46,7 @@ switch is already there so it is recreating the wheel
 screen only uses ~150ma
 
 **How does Linux cellular data work?**  
-cellular dial up modem - dialup utility handles dhcp through ppp0  
-(any traditional dialup utility) - huawei e303  
-/////  
-cellular direct ip modem - dhclient for dhcp through wwan0  
+cellular dial up modem - huawei e303  
 AT command based connection - sierra 313 needs jumpstart with APN on /dev/ttyUSB3  
 QMI based connection  
 MBIM based connection - sierra 340u
