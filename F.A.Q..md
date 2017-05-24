@@ -78,9 +78,7 @@ Make sure the dreaded Pulseaudio has not been accidentally chosen in your Linpho
 **How to control the screen backlight by software?**  
 You could use a mosfet to do this by tapping into the screen power switch. But this is ultimately pointless for several reasons:  
 loss of reliablity due to increased complexity  
-extra work during the build  
-complicates the build due to less space  
-less space to add additional components          
+complicates the build due to less space   
 switch is already there so it is recreating the wheel  
 screen only uses ~150ma
 
