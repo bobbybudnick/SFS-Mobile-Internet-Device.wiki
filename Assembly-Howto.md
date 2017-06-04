@@ -66,9 +66,9 @@ battery to amplifier wiring is not optimal
 2. triggers phantom power on bug  
 3. may cause hardware failure on medium power board  
 4. causes drain when powered off  
-direct to usb is not optimal either because it uses up an entire port  
-one approach is to splice into the existing cable for the cellular device  
-another approach is to backfeed power from the screen micro USB connector
+*direct to usb is not optimal either because it uses up an entire port  
+*one approach is to splice into the existing cable for the cellular device  
+*another approach is to backfeed power from the screen micro USB connector
 
 **Model 1 Basic components**  
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20161013_080556.JPG)
