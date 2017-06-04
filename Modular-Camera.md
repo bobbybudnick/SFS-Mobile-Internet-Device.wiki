@@ -4,5 +4,5 @@ This device , hopefully one of many, promises to bring the dream of modular mobi
 
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20170604_051233.JPG)
 
-Base part:
+Base part:  
 https://www.amazon.com/gp/product/B01DRJX8JU/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1
