@@ -14,5 +14,5 @@
 [8f. Model 6](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/8f.-Model-6)  
 [9. Images Download](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/9.-Images-Download)  
 [Assembly Howto](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Assembly-Howto)  
-[FAQ](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/F.A.Q.)
+[FAQ](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/F.A.Q.)  
 [Modular Camera](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Modular-Camera)
