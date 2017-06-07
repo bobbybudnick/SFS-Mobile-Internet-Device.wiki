@@ -94,6 +94,6 @@ Thunar does not handle strange file names well.  Try to make the filename more n
 
 **What are some good anonymous file hosting providers?**  
 ufile.io - 30 days  
-jeodrive - 40 days  
+jeodrive.com - 40 days  
 gofile.io - unlimited
 
