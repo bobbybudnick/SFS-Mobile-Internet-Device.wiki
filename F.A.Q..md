@@ -21,17 +21,17 @@ remove unnecessary services in /usr/share/autostart
 force phone window to fixed size  
 setup kmenu
 
-**what modifications were made to Devuan?**
+**what modifications were made to Devuan (image mastering steps)?**  
 delete /boot directory and replace with ads7846 compatible /boot directory  
 delete old modules in /lib/modules and replace with matching modules  
-/////
+/////  
 edit config.txt  
 copy install script  
-/////
+/////  
 fdisk  
 resize2fs  
 install software  
-/////
+/////  
 deconfigure ethernet  
 copy scripts  
 copy support files-LOCK_STATUS(gtk)/MOVE_NOTIFICATION(gtk)/FIRST_BOOT  
@@ -41,7 +41,7 @@ copy devilspie to .devilspie - gtk
 copy easystroke to .easystroke  
 copy pupi to /usr/share/themes - gtk  
 copy themerc /usr/share/themes/Pupi/xfwm4 - gtk  
-/////
+/////  
 add user with custom script  
 edit sudoers file with pi ALL=(ALL) NOPASSWD: ALL and uncomment allow any  
 change shell to bash  
