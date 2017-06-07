@@ -21,7 +21,7 @@ remove unnecessary services in /usr/share/autostart
 force phone window to fixed size  
 setup kmenu
 
-**what modifications were made to Devuan (image mastering steps)?**  
+**What modifications were made to Devuan (image mastering steps)?**  
 delete /boot directory and replace with ads7846 compatible /boot directory  
 delete old modules in /lib/modules and replace with matching modules  
 /////  
