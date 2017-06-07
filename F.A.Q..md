@@ -91,3 +91,9 @@ The only available 3G/4G "breakouts", which are chips with all required componen
 
 **Thunar seems broken and will not copy files to a samba server?**  
 Thunar does not handle strange file names well.  Try to make the filename more normal looking with no spaces.  This is in contrast with Konqueror which always transfers files properly.
+
+**What are some good anonymous file hosting providers?**  
+ufile.io - 30 days  
+jeodrive - 40 days  
+gofile.io - unlimited
+
