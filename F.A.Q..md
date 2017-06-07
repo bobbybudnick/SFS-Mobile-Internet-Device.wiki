@@ -21,6 +21,41 @@ remove unnecessary services in /usr/share/autostart
 force phone window to fixed size  
 setup kmenu
 
+**what modifications were made to Devuan?**
+delete /boot directory and replace with ads7846 compatible /boot directory  
+delete old modules in /lib/modules and replace with matching modules  
+/////
+edit config.txt  
+copy install script  
+/////
+fdisk  
+resize2fs  
+install software  
+/////
+deconfigure ethernet  
+copy scripts  
+copy support files-LOCK_STATUS(gtk)/MOVE_NOTIFICATION(gtk)/FIRST_BOOT  
+copy folders  
+copy applications (desktop files) to .local/share/  
+copy devilspie to .devilspie - gtk  
+copy easystroke to .easystroke  
+copy pupi to /usr/share/themes - gtk  
+copy themerc /usr/share/themes/Pupi/xfwm4 - gtk  
+/////
+add user with custom script  
+edit sudoers file with pi ALL=(ALL) NOPASSWD: ALL and uncomment allow any  
+change shell to bash  
+change password to raspberry  
+compile hub-ctrl  
+compile and install easystroke  
+login to generate config and manually configure if not fully replacing config  
+copy kde (plasma-desktop-appletsrc/kwinrulesrc/kickoffrc) to .kde - kde  
+copy config to .config - gtk  
+install display manager - gtk  
+setup auto login with display manager  
+set main thread to automatically start on login  
+disable root account with sudo passwd -l root
+
 **Screen resolution and size is poor for desktop use.  How can you do any work?**  
 At the existing resolution you can force window sizes in KDE and adjust browser zoom in qupzilla.  You can even boost the "virtual" framebuffer resolution to practically any you would like at the result of increased blurriness.  Something like 960x540 is a good trade-off.
 
