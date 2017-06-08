@@ -4,7 +4,7 @@
 [3. Hardware Review](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/3.-Hardware-Review)  
 [4. Software Review](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/4.-Software-Review)  
 [5. Touchscreen Systems](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/5.-Touchscreen-Systems)  
-[6. Bootup Process](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/6.-Bootup-Process-%281,-2-and-3%29)  
+[6. Bootup Process](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/6.-Bootup-Process-%281-2-3-5-6%29)  
 [7. Choose Your Model](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/7.-Choose-Your-Model)  
 [8a. Model 1](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/8a.-Model-1)  
 [8b. Model 2](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/8b.-Model-2)  
