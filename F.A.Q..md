@@ -91,3 +91,13 @@ ufile.io - 30 days
 jeodrive.com - 40 days  
 gofile.io - unlimited
 
+**How to upload stuff to github without the web interface?**  
+copy files to folder  
+switch to folder  
+git init SFS-Interstellar  
+git remote add origin https://github.com/bobbybudnick/SFS-Interstellar.git  
+git add --all  
+git commit -m "initial commit"  
+git pull origin master --allow-unrelated-histories  
+git push origin master
+
