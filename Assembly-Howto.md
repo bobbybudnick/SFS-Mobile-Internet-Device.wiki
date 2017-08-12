@@ -61,7 +61,7 @@ attach amplifier upside down and over top power board/speaker opposite mic
 
 **Wiring notes:**  
 
-direct battery to amplifier wiring:
+Direct battery to amplifier wiring:
 1. not optimal because amplifier does not get as much power  
 2. not optimal because triggers phantom power on bug  
 3. not optimal because may cause hardware failure on medium power board  
@@ -76,13 +76,13 @@ Audio without the buzz:
 (this means dc power travels across the ac signal lines)  
 (transformer based isolators avoid this by changing signal ground potential)  
 (an optoisolator also works and is likely what real smart devices use)  
-use amazon basics slimline isolator  
-take apart isolator casing  
-use angled usb cable in direction opposite ethernet  
-plug angled usb cable in bottom left usb port  
-attach isolator to bottom of angled usb cable
-attach right angle audio cable to isolator and pi
-attach amplifier to isolator with right angle audio cable
+1. use amazon basics slimline isolator  
+2. take apart isolator casing  
+3. use angled usb cable in direction opposite ethernet  
+4. plug angled usb cable in bottom left usb port  
+5. attach isolator to bottom of angled usb cable
+6. attach right angle audio cable to isolator and pi
+7. attach amplifier to isolator with right angle audio cable
 
 **Model 1 Basic components**  
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20161013_080556.JPG)
