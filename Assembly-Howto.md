@@ -61,14 +61,28 @@ attach amplifier upside down and over top power board/speaker opposite mic
 
 **Wiring notes:**  
 
-battery to amplifier wiring is not optimal  
-1. amplifier does not get as much power  
-2. triggers phantom power on bug  
-3. may cause hardware failure on medium power board  
-4. causes drain when powered off  
+direct battery to amplifier wiring:
+1. not optimal because amplifier does not get as much power  
+2. not optimal because triggers phantom power on bug  
+3. not optimal because may cause hardware failure on medium power board  
+4. not optimal because causes drain when powered off  
 *direct to usb is not optimal either because it uses up an entire port  
 *one approach is to splice into the existing cable for the cellular device  
 *another approach is to backfeed power from the screen micro USB connector
+
+Audio without the buzz:  
+(problem is a ground loop)  
+(this is because the pi and amplifier share a power source)  
+(this means dc power travels across the ac signal lines)  
+(transformer based isolators avoid this by changing signal ground potential)  
+(an optoisolator also works and is likely what real smart devices use)  
+use amazon basics slimline isolator  
+take apart isolator casing  
+use angled usb cable in direction opposite ethernet  
+plug angled usb cable in bottom left usb port  
+attach isolator to bottom of angled usb cable
+attach right angle audio cable to isolator and pi
+attach amplifier to isolator with right angle audio cable
 
 **Model 1 Basic components**  
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20161013_080556.JPG)
