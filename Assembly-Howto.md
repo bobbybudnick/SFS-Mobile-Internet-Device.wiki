@@ -76,7 +76,7 @@ Audio without the buzz:
 (this means dc power travels across the ac signal lines)  
 (transformer based isolators avoid this by changing signal ground potential)  
 (an optoisolator also works and is likely what real smart devices use)  
-1. use amazon basics slimline isolator  
+1. use "smof" brand slimline isolator  
 2. take apart isolator casing  
 3. use angled usb cable in direction opposite ethernet  
 4. plug angled usb cable in bottom left usb port  
