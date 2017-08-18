@@ -18,4 +18,4 @@
 [Assembly Howto](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Assembly-Howto)  
 [FAQ](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/F.A.Q.)  
 [Modular Camera](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Modular-Camera)  
-[Shell](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Shell)
+[Shell Development](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Shell)
