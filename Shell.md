@@ -1,20 +1,20 @@
 This page tracks development of the shell, or first layer plastic case around the device.  This page mainly covers making a shell with a 3d printer but if you are good with a dremel tool there is nothing stopping you from modifying an existing project box.  If you would like a shell printed or modifications to a shell please create an issue.  For printing yourself I recommend the XYZPrinting Davinci Jr. 1.0 Pro.
 
-Tips:
+Tips:  
 1.keep main power cable as short as possible  
 2.prevent installing any wires near screen edge  
 3.to add an extra battery increase the shell height 2-3mm
 
-Instructions:
+Instructions:  
 1.bend in middle  
 2.slide from bottom to top  
 3.tape or glue at corners
 
-Model Files:
+Model Files:  
 Model 7 (proposed???)  
 Model 8 (tested???)
 
-Changelog:
+Changelog:  
 1 - initial  
 2 - top corners reinforced  
 3 - top extended flush with screen  
