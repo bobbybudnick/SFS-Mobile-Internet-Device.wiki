@@ -11,8 +11,9 @@ Instructions:
 3.tape or glue at corners
 
 Model Files:  
-Model 7 (proposed???)  
-Model 8 (tested???)
+[Model 7 (tested, with right angle power connector)](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/4_INCH_CASE_14.stl)  
+[Model 7 (tested, with straight power connector)](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/4_INCH_CASE_13.stl)  
+[Model 8 (proposed)](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/4_INCH_CASE_5.stl)  
 
 Changelog:  
 1 - initial  
