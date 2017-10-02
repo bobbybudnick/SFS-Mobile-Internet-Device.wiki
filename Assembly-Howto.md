@@ -59,6 +59,15 @@ attach batteries with heatsink cement/attach connector/attach batteries to pi
 connect microusb connector and power assembly board leads to power board  
 attach amplifier upside down and over top power board/speaker opposite mic
 
+**Model 1 Basic components**  
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20161013_080556.JPG)
+**Model 1 Basic exploded view**  
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20161013_131853.JPG)
+
+**Model Zero:**  
+tools:  
+pliers, micro cutting pliers, micro drill bits, soldering gun, zip ties, duct tape, putty knife, silicone, superglue, mounting tape, tweezers
+
 **Wiring notes:**  
 
 Direct battery to amplifier wiring:
@@ -83,14 +92,6 @@ Audio without the buzz:
 5. attach isolator to bottom of angled usb cable
 6. attach right angle audio cable to isolator and pi
 7. attach amplifier to isolator with right angle audio cable
-
-**Model 1 Basic components**  
-![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20161013_080556.JPG)
-**Model 1 Basic exploded view**  
-![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20161013_131853.JPG)
-
-**Model 2 interior view** 
-![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20161127_074002.JPG)
 
 **Flashlight module wide view** 
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20161123_112157.JPG)
