@@ -98,3 +98,27 @@ git commit -m "initial commit"
 git pull origin master --allow-unrelated-histories  
 git push origin master
 
+**What further optimizations were done to enable KDE 4 on the Pi Zero?**  
+1. disable akonadi  
+2. use claws-mail instead of thunderbird  
+3. edit main thread to not start kopete  
+4. remove all applications from /usr/share/autostart except for plasma  
+5. turn every option off in kwin settings
+
+**What changes were made to snes9x included with the Pi Zero images?**  
+https://github.com/otty/snes9x-raspi  
+aoss ./snes9x -sh -f 3 -nt -nw -ne -r 1 -sy ~/NAMEOFROM  
+does segfault though but works anyway  
+needs alsa-oss  
+-lm to LDLIBS in makefile  
+-mfloat-abi=hard to soft or softfp to OPTIMIZATION in makefile  
+does not seem to require raspberry pi development libraries  
+
+**What changes were made to bsnes-classic included with the Pi 3 images?**  
+https://github.com/sharknnth/bsnes-classic  
+O3 mcpu=cortex-a53 mtune=cortex-a53 funsafe-math-optimizations fomit-frame-pointer  
+switch profile to performance  
+does not require raspberry pi development libraries  
+apply "inline" specific portion of changes:  
+https://github.com/libretro/bsnes-mercury/blob/master/changes.diff
+
