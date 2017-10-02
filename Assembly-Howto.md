@@ -65,8 +65,64 @@ attach amplifier upside down and over top power board/speaker opposite mic
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20161013_131853.JPG)
 
 **Model Zero:**  
-tools:  
+Tools:  
 pliers, micro cutting pliers, micro drill bits, soldering gun, zip ties, duct tape, putty knife, silicone, superglue, mounting tape, tweezers
+Notes:  
+screen:  
+use 4 inch SPI screen  
+shorten header screen edge by 0.5mm and pi edge by 1.0mm  
+carefully separate touchscreen from board with putty knife  
+duct tape two parallel zip ties to table edge  
+attach screen to zip ties with holes hanging over edge  
+disassemble header top by pulling plastic top  
+disassemble header bottom by pulling clamps while heating from bottom  
+fix holes with micro drill bits  
+solder shortened header on long side to touchscreen  
+solder pi zero standard with tape supports to combined assembly  
+protect pins on touchscreen with tape  
+rebond touchscreen and board with silicone  
+attach hdmi adapter and trim top flush with E303 and side flush with amplifier  
+cellular:  
+use Huawei E303  
+trim length, sides, side opposite sim as short as possible  
+remove entire case of cellular device  
+tape sim card to cellular device  
+place cellular device wherever possible  
+audio:  
+pi zero lacks analog audio but has i2s audio  
+pi i2s audio lacks digital to analog conversion  
+must use i2s amplifier  
+use adafruit MAX98357  
+use right angle gpio  
+solder speaker directly to amplifier  
+must use 5v power for amplifier because 3.3v is quiet and has static  
+must use a 100k resistor between gain and ground for max volume  
+volume is still noticeably less than the 3w drok analog micro amplifier  
+i2s-mmap-overlay.dts must be compiled and added  
+to compile overlays dtc must be patched  
+comment out snd_bcm2835 in /etc/modules  
+add device tree entries for hifiberry-dac and i2s-mmap in config.txt  
+comment out dtparam entry for audio in config.txt  
+add custom /etc/asound.conf  
+place amplifier wherever possible  
+hub:  
+use 2 port OTG hub  
+remove hub case  
+remove strain reliefs  
+strip hub input to bare connector  
+strip port 1 to bare connector  
+strip port 2 to bare connector or replace with 90 degree female  
+if using original ports trim underside of hdmi adapter for more space  
+place port 1 directly on top of hub to save space  
+place hub wherever possible  
+power:  
+use single battery  
+use Adafruit Powerboost 1000C  
+does not charge properly thus an external charge connector is needed  
+can be used for output and is the only board to come without built in connector  
+directly wire power board to microusb and female dupont  
+superglue instead of tape for better clearance  
+place power board wherever possible
 
 **Wiring notes:**  
 
