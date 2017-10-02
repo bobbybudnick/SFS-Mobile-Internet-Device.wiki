@@ -14,6 +14,8 @@
 [8f. Model 6](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/8f.-Model-6)  
 [8g. Model 7](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/8g.-Model-7)  
 [8h. Model 8](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/8h.-Model-8)  
+[8i. Model 9](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/8i.-Model-9)  
+[8j. Model Zero](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/8j.-Model-Zero)  
 [9. Images Download](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/9.-Images-Download)  
 [Assembly Howto](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Assembly-Howto)  
 [FAQ](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/F.A.Q.)  
