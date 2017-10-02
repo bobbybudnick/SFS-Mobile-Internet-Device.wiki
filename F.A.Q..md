@@ -99,11 +99,11 @@ git pull origin master --allow-unrelated-histories
 git push origin master
 
 **What further optimizations were done to enable KDE 4 on the Pi Zero?**  
-1. disable akonadi  
-2. use claws-mail instead of thunderbird  
-3. edit main thread to not start kopete  
-4. remove all applications from /usr/share/autostart except for plasma  
-5. turn every option off in kwin settings
+disable akonadi  
+use claws-mail instead of thunderbird  
+edit main thread to not start kopete  
+remove all applications from /usr/share/autostart except for plasma  
+turn every option off in kwin settings
 
 **What changes were made to snes9x included with the Pi Zero images?**  
 https://github.com/otty/snes9x-raspi  
