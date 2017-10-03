@@ -5,7 +5,7 @@
 </tr>
 </table></center>-->
 
-![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20170818_142657.JPG)
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20171002_110418.JPG)
 (The image cannot be rotated in the correct way because Github's wiki feature is bugged.)
 
 The era of commercial user customizable personal computers is coming to an end.  This inevitably leads to security risks due to increasing proprietization of software, loss of user choice, and a switching of control from the typical user or administrator to a company with profit driven or surveillance motives.  
