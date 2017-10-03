@@ -5,6 +5,8 @@
 </tr>
 </table></center>-->
 
+**Pursuit of thinness**
+
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20171002_110418.JPG)
 (The image cannot be rotated in the correct way because Github's wiki feature is bugged.)
 
