@@ -1,3 +1,5 @@
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20170818_142657.JPG)
+
 This page tracks development of the shell, or first layer plastic case around the device.  This page mainly covers making a shell with a 3d printer but if you are good with a dremel tool there is nothing stopping you from modifying an existing project box.  If you would like a shell printed or modifications to a shell please create an issue.  For printing yourself I recommend the XYZPrinting Davinci Jr. 1.0 Pro.
 
 Tips:  
