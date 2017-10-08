@@ -114,11 +114,9 @@ needs alsa-oss
 -mfloat-abi=hard to soft or softfp to OPTIMIZATION in makefile  
 does not seem to require raspberry pi development libraries  
 
-**What changes were made to bsnes-classic included with the Pi 3 images?**  
-https://github.com/sharknnth/bsnes-classic  
-O3 mcpu=cortex-a53 mtune=cortex-a53 funsafe-math-optimizations fomit-frame-pointer  
-switch profile to performance  
-does not require raspberry pi development libraries  
-apply "inline" specific portion of changes:  
-https://github.com/libretro/bsnes-mercury/blob/master/changes.diff
+**What hardware is realistically needed to challenge commercial designs?**  
+integrated battery management  
+power management for the Pi SOC  
+capacitive touchscreens  
+Things like more RAM would be just a bonus compared to these.
 
