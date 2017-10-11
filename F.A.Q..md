@@ -114,9 +114,9 @@ needs alsa-oss
 -mfloat-abi=hard to soft or softfp to OPTIMIZATION in makefile  
 does not seem to require raspberry pi development libraries  
 
-**What hardware is realistically needed to challenge commercial designs?**  
-integrated battery management  
-power management for the Pi SOC  
-capacitive touchscreens  
-Things like more RAM would be just a bonus compared to these.
+**What can currently be done to save even more power and increase stability?**  
+Don't leave a wireless keyboard/mouse plugged in - use the touchscreen or Bluetooth  
+Edit the main thread to set the CPU governor to powersave mode  
+Add heatsinks - see below  
+Power usage and stability are heavily related.  Many USB devices plugged in over time waste the most power of all by heatsoaking the board and thereby causing it to draw even more power in a vicious cycle.
 
