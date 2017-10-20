@@ -122,5 +122,5 @@ Power usage and stability are heavily related.  Many USB devices plugged in over
 
 **How to do advanced configuration of Claws Mail?**  
 Claws mail has an easy setup but a few things can be done to improve it for touchscreen use.  
-*Load notification plugin/Set notification tray icon on and to include inbox only and minimize to tray on close  
+*Load notification plugin/Set tray icon on/set include inbox only/set minimize on close  
 *Set the toolbar to icons only to reveal the delete mail icon
