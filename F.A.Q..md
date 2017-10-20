@@ -120,3 +120,7 @@ Edit the main thread to set the CPU governor to powersave mode
 Add heatsinks - see below  
 Power usage and stability are heavily related.  Many USB devices plugged in over time waste the most power of all by heatsoaking the board and thereby causing it to draw even more power in a vicious cycle.
 
+**How to do advanced configuration of Claws Mail?**  
+Claws mail is easy set up at a basic level but a few things can be done to improve it for touchscreen use.  
+*Load notification plugin/Set notification tray icon on and to include inbox only and minimize to tray on close  
+*Set the toolbar to icons only to reveal the delete mail icon
