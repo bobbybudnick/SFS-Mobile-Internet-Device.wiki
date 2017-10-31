@@ -66,6 +66,9 @@ The Pi and all these additional USB devices are not very efficient.  There are a
 This will be needed if you want to upload your own modified images to github.  This specific command is able to compress the 8GB images down to less than 2GB to fit within the github binary file limit.  Within KDE itself, 7zip was the closest and fast also.  
 xz -9ezkvv nameofimage.img  
 Filter: --lzma2=dict=64MiB,lc=3,lp=0,pb=2,mode=normal,nice=273,mf=bt4,depth=512
+This will twin turbocharge your compression by zeroing out free space:  
+dd if=/dev/zero of=/crap bs=20971520  
+rm /crap
 
 **Linphone freezes up while making or receiving a call.  What's going on?**  
 Make sure the dreaded Pulseaudio has not been accidentally chosen in your Linphone multimedia settings.
