@@ -68,7 +68,9 @@ xz -9ezkvv nameofimage.img
 Filter: --lzma2=dict=64MiB,lc=3,lp=0,pb=2,mode=normal,nice=273,mf=bt4,depth=512  
 This will twin turbocharge your compression by zeroing out free space:  
 dd if=/dev/zero of=/crap bs=20971520  
-rm /crap
+rm /crap  
+now dd the image  
+now compress the image
 
 **Linphone freezes up while making or receiving a call.  What's going on?**  
 Make sure the dreaded Pulseaudio has not been accidentally chosen in your Linphone multimedia settings.
