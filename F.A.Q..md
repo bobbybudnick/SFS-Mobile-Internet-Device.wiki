@@ -72,9 +72,6 @@ rm /crap
 now dd the image  
 now compress the image
 
-**Linphone freezes up while making or receiving a call.  What's going on?**  
-Make sure the dreaded Pulseaudio has not been accidentally chosen in your Linphone multimedia settings.
-
 **How to control the screen backlight by software?**  
 You could use a mosfet to do this by tapping into the screen power switch. But this is ultimately pointless for several reasons:  
 loss of reliablity due to increased complexity  
@@ -84,9 +81,6 @@ screen only uses ~150ma
 
 **What about dedicated 3G/4G chips?**  
 The only available 3G/4G "breakouts", which are chips with all required components on a board, are the Adafruit Fona boards which have limited data capability of about 4Mbps which is the speed of their onboard serial port.
-
-**Thunar seems broken and will not copy files to a samba server?**  
-Thunar does not handle strange file names well.  Try to make the filename more normal looking with no spaces.  This is in contrast with Konqueror which always transfers files properly.
 
 **What are some good anonymous file hosting providers?**  
 ufile.io - 30 days  
