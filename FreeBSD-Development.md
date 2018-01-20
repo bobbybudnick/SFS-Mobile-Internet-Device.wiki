@@ -1,56 +1,56 @@
-FreeBSD is a good alternative to Linux for many SBCs.  Unfortunately, KDE does not run as of 1/15/2018.  This means development cannot continue.  See here:
+FreeBSD is a good alternative to Linux for many SBCs.  Unfortunately, KDE does not run as of 1/15/2018.  This means development cannot continue.  See here:  
 https://forums.freebsd.org/threads/64155/
 
-Freebsd image mastering
-install ports tree
-compile pkg
+Freebsd image mastering  
+install ports tree  
+compile pkg  
 install kde-workspace xserver-xorg bash sudo nano
 
-FreeBSD compile natively
-compile portmaster only - do not install anything from packages
+FreeBSD compile natively  
+compile portmaster only - do not install anything from packages  
 portmaster -K -D -b -g x11-wm/xfce4 (optional -G for no make config)
 
-FreeBSD cross compile with poudriere
-(tutorial incoming)
-llvm takes 68 hours to compile on 3 ghz cpu (was using one thread)
-webkit2-gtk3 takes 66 hours to compile on 3 ghz cpu (was using one thread)
+FreeBSD cross compile with poudriere  
+(tutorial incoming)  
+llvm takes 68 hours to compile on 3 ghz cpu (was using one thread)  
+webkit2-gtk3 takes 66 hours to compile on 3 ghz cpu (was using one thread)  
 xfce4 in total takes 146 hours to compile on 3ghz cpu
 
-FreeBSD tips
-kern.cam.boot_delay=10000 for SSD over USB
-RaspBSD too old with ABI issues causing X not to start
-sysctl hw.cpufreq.arm_freq=900000000 run twice for speed
-edit /etc/ttys to turn on more virtual consoles
+FreeBSD tips  
+kern.cam.boot_delay=10000 for SSD over USB  
+RaspBSD too old with ABI issues causing X not to start  
+sysctl hw.cpufreq.arm_freq=900000000 run twice for speed  
+edit /etc/ttys to turn on more virtual consoles  
 armv7 packages not available - edit pkg.conf to use armv6
 
-Freebsd 11 to 12-CURRENT
-done with source because there is no binary way
-svnlite co https://svn.freebsd.org/base/head
-cd head
-su root
-make buildworld
-make buildkernel
-make installkernel
-make installworld
+Freebsd 11 to 12-CURRENT  
+done with source because there is no binary way  
+svnlite co https://svn.freebsd.org/base/head  
+cd head  
+su root  
+make buildworld  
+make buildkernel  
+make installkernel  
+make installworld  
 reboot
 
-FreeBSD bugs
-hdmi does not work with pi 2 version 1.2
-crash when plugging ethernet
-11 and 12 need boot delay to mount root with USB SSD
-12 does not work with a USB flash drive - no boot at all
+FreeBSD bugs  
+hdmi does not work with pi 2 version 1.2  
+crash when plugging ethernet  
+11 and 12 need boot delay to mount root with USB SSD  
+12 does not work with a USB flash drive - no boot at all  
 12 has UFS corruption on unclean boot saying UFS checksum failed
 
-Freebsd SMS options
-modemmanager is not available
-gammu can be scripted
+Freebsd SMS options  
+modemmanager is not available  
+gammu can be scripted  
 gnokii has frontend xgnokii
 
-FreeBSD and KDE Dbus errors
-error: Could not start D-Bus. Can you call qdbus?
-must start dbus once before starting kde
-dbus can be shutdown once it creates machine-id
-/etc/machine-id
-/var/db/dbus/machine-id
+FreeBSD and KDE Dbus errors  
+error: Could not start D-Bus. Can you call qdbus?  
+must start dbus once before starting kde  
+dbus can be shutdown once it creates machine-id  
+/etc/machine-id  
+/var/db/dbus/machine-id  
 /var/lib/dbus/machine-id
 
