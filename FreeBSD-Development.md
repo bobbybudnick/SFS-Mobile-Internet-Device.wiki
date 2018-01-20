@@ -1,4 +1,6 @@
-FreeBSD is a good alternative to Linux for many SBCs.  Unfortunately, KDE does not run as of 1/15/2018.  This means development cannot continue.  See here:  
+FreeBSD is a good alternative to Linux for many SBCs.  
+
+Unfortunately, KDE does not run as of 1/15/2018.  This means development cannot continue.  See here:  
 https://forums.freebsd.org/threads/64155/
 
 Freebsd image mastering  
