@@ -113,13 +113,11 @@ needs alsa-oss
 -mfloat-abi=hard to soft or softfp to OPTIMIZATION in makefile  
 does not seem to require raspberry pi development libraries  
 
-**What can currently be done to save even more power and increase stability?**  
-Don't leave a wireless keyboard/mouse plugged in - use the touchscreen or Bluetooth  
-Edit the main thread to set the CPU governor to powersave mode  
-Add heatsinks - see below  
-Power usage and stability are heavily related.  Many USB devices plugged in over time waste the most power of all by heatsoaking the board and thereby causing it to draw even more power in a vicious cycle.
-
 **How to do advanced configuration of Claws Mail?**  
 Claws mail has an easy setup but a few things can be done to improve it for touchscreen use.  
 *Load notification plugin/Set tray icon on/set include inbox only/set minimize on close  
 *Set the toolbar to icons only to reveal the delete mail icon
+
+**What tricks do smartphone manufacturers use to save battery life?**  
+One trick is to switch to using wifi instead of cellular because a wifi radio can use 10x less power.  I prefer not to use wifi at all so will not be using this approach.  Another trick is to put the phone CPU into a special sleep mode that wakes up when signaled by an incoming call from the baseband processor.  This is not possible to do with a USB cellular device because it requires the host CPU to be running at all times.  This means that, for the same size and type of device, our battery must be larger.  If an Iphone running data all day lasts 12 hours then our device at 1.2A will need over a 12000mah battery which is quite impractical.  The only solution is to keep a charger close or optimize for power.
+
