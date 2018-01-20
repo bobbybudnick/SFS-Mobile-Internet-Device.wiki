@@ -13,7 +13,8 @@ compile portmaster only - do not install anything from packages
 portmaster -K -D -b -g x11-wm/xfce4 (optional -G for no make config)
 
 FreeBSD cross compile with poudriere  
-(tutorial incoming)  
+tutorial requires precise copy and paste so is made into a file:  
+https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/releases/download/R17-Extra/POUDRIERE  
 llvm takes 68 hours to compile on 3 ghz cpu (was using one thread)  
 webkit2-gtk3 takes 66 hours to compile on 3 ghz cpu (was using one thread)  
 xfce4 in total takes 146 hours to compile on 3ghz cpu
