@@ -124,5 +124,5 @@ One trick is to switch to using wifi instead of cellular because a wifi radio ca
 **I am using Debian without systemd and modemmanager needs polkit to work
 and polkit needs modemmanager and/or I get an error like "policykit
 authorization failed..." when running mmcli.  How can I fix this?**  
-Recompile the Debian modemmanager source package and change the line for polkit in the rules file to with --with-polkit=no.  Did you think you were finished?  Now edit modemmanager.install and remove the polkit line to prevent errors during the compile.  Now compile with dpkg-buildpackage -us -uc.  Now only the modemmanager package needs to be reinstalled.
+Install the build dependencies for modemmanager with sudo apt-get build-dep modemmanager.  Install the modemmanager source with sudo apt-get source modemmanager.  Change the line for polkit in the rules file to with --with-polkit=no.  Did you think you were finished?  Now edit modemmanager.install and remove the polkit line to prevent errors during the compile.  Now compile with dpkg-buildpackage -us -uc.  Now only the modemmanager package needs to be reinstalled.
 
