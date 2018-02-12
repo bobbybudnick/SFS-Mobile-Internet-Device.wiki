@@ -57,3 +57,7 @@ dbus can be shutdown once it creates machine-id
 /var/db/dbus/machine-id  
 /var/lib/dbus/machine-id
 
+Knemo  
+knemo network monitor is broken on FreeBSD 11  
+you can install knemo-0.7.6_5.txz from FreeBSD 10  
+http://cb.spb.ru/FreeBSD/PKG/freebsd:10:x86:64/release_2/All/
