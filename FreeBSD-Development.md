@@ -63,7 +63,7 @@ you can install knemo-0.7.6_5.txz from FreeBSD 10
 http://cb.spb.ru/FreeBSD/PKG/freebsd:10:x86:64/release_2/All/
 
 Samba on Freebsd 10  
-Cannot install Samba with packages because it deletes many others  
+cannot install Samba with packages because it deletes many others  
 Version 4.7 in ports has build errors  
 Version 4.4 builds but will not install, with this error:  
 samba44-4.4.16 conflicts with samba36-libsmbclient-3.6.25_2  
