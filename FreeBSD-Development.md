@@ -61,3 +61,31 @@ Knemo
 knemo network monitor is broken on FreeBSD 11  
 you can install knemo-0.7.6_5.txz from FreeBSD 10  
 http://cb.spb.ru/FreeBSD/PKG/freebsd:10:x86:64/release_2/All/
+
+Samba on Freebsd 10  
+Cannot install Samba with packages because it deletes many others  
+Version 4.7 in ports has build errors  
+Version 4.4 builds but will not install, with this error:  
+samba44-4.4.16 conflicts with samba36-libsmbclient-3.6.25_2  
+pkg delete smbclient wants to remove kde4-runtime  
+make deinstall reinstall to overwrite has the same conflict error  
+make  
+make package  
+find package at /usr/ports/port_name/work/pkg/  
+pkg install -f nameofpackage to force overwrite all conflicting files  
+server cannot access itself with graphical tools but smbclient works  
+map to guest in config is important for not displaying authentication  
+[config]  
+workgroup = WORKGROUP  
+server string = Samba Server Version %v  
+netbios name = ExampleMachine  
+wins support = No  
+security = user  
+Map to Guest = Bad User  
+[MISC]  
+        path = /home/jason/MISC  
+        public = yes  
+        only guest = yes  
+        writable = yes  
+[/config]
+
