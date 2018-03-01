@@ -141,5 +141,10 @@ set lan ip network different than wan ip network
 add bridged virtual interface with desired repeater ssid  
 set wireless mode to repeater  
 specify ssid and security for router as client  
-may need to set basic rate in advanced wireless settings
+may need to set basic rate in advanced wireless settings  
+may need to disable telnet and wan counter  
+may need to setup scheduled reboot if all else fails???
+
+**What is the way forward in terms of software support?**  
+For now Debian Jessie and Jessie-based distributions are best because they include KDE 4 by default.  Ubuntu has dropped KDE 4.  We have to hope for a KDE 4 preservation effort or more small SBCs with more RAM.
 
