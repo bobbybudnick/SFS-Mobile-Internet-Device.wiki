@@ -135,3 +135,11 @@ apt-get remove --purge --auto-remove systemd
 **What is the deal with alsa configuration?**  
 Like a virus, /var/lib/alsa/asound.state can be almost impossible to reset.  The only way is to stop alsa, remove the file as root and then immediately emergency sync and reboot.  Any settings read from any user's .asoundrc are put into this file.  .asoundrc is usually read immediately.  Though, sometimes speaker-test or a sound needs to be played to reset the configuration.
 
+**How to setup repeater mode with a dd-wrt router?**  
+set wan ip as appropriate for router as client  
+set lan ip network different than wan ip network  
+add bridged virtual interface with desired repeater ssid  
+set wireless mode to repeater  
+specify ssid and security for router as client  
+may need to set basic rate in advanced wireless settings
+
