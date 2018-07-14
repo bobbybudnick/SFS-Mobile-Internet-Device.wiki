@@ -1,0 +1,38 @@
+Tested with a resistive single touch screen.
+
+ltris tetris - uses osk for menu and gestures for game
+LTRIS/LEFT.ltris/RIGHT.ltris
+uses default config file
+script copies custom left and right scripts
+needs kwin rules set to 0x0 position and 480x880 size
+
+numpty physics - uses osk for menu and native mouse in game
+NUMPTYPHYSICS
+uses default config file
+script kills and restarts easystroke because of gesture interference
+script sets screen geometry at each start
+press m on osk and then dismiss osk to choose level and avoid crashes
+
+emilia pinball - uses osk for menu and game
+PINBALL/PINBALL_CONFIG
+script copies config into dotfolder
+script kills and restarts easystroke because of osk spacebar interference
+config sets both paddles to space
+config sets bumpers to up/down/backspace
+config sets to 512x384 with fire effects on
+
+extremetuxracer - uses osk for menu and gestures for game
+ETRACER/ETRACER_CONFIG/LEFT.etracer/RIGHT.etracer
+script copies config into dotfolder
+script copies custom left and right scripts
+config does heavy tuning in configuration file for performance
+
+wolf4sdl - uses gestures for menu and game
+WOLF4SDL/WOLF4SDL_CONFIG/LEFT.wolf4sdl/RIGHT.wolf4sdl
+RIGHT_CLICK.wolf4sdl/KILL_GTK.wolf4sdl
+needs wolf3d-data-wl1_37_all.deb or download with game-data-packager
+script sets resolution, windowing and mouse use at each start
+script copies config into dotfolder
+script copies custom left, right, right click, and kill scripts
+config configures mouse to fire with left and open with right
+hold down on screen until weapon fires
