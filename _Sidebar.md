@@ -23,3 +23,5 @@
 [Shell Development](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Shell-Development)  
 [FreeBSD Development](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/FreeBSD-Development)
 [Touchscreen friendly games](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Touchscreen-friendly-games)
+[Alternate SBC Development](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Alternate-SBC-Development)
+
