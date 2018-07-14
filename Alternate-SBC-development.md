@@ -1,18 +1,18 @@
 Hardware revisions of the Raspberry Pi have stagnated compared to competitors.  In addition, there were a number of additional problems related to the interaction between the Pi and accessories:
 
-mystery linux restarts
+1. mystery linux restarts
 
-mystery xorg restarts
+2. mystery xorg restarts
 
-cellular device Huawei 308 overheating/power draw/unreliability
+3. cellular device Huawei 308 overheating/power draw/unreliability
 
-cellular device Huawei 303 unreliability
+4. cellular device Huawei 303 unreliability
 
-SPI touch failure
+5. SPI touch failure
 
-poor battery life
+6. poor battery life
 
-overheating with Pi 3
+7. overheating with Pi 3
 
 A number of competitors were evaluated:
 
