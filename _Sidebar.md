@@ -23,6 +23,6 @@
 [Modular Camera](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Modular-Camera)  
 [Shell Development](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Shell-Development)  
 [FreeBSD Development](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/FreeBSD-Development)
-[Touchscreen friendly games](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Touchscreen-friendly-games)
+[Touchscreen friendly games](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Touchscreen-Friendly-Games)
 [Alternate SBC Development](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Alternate-SBC-Development)
 
