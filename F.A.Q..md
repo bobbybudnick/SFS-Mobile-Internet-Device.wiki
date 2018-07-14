@@ -148,3 +148,15 @@ may need to setup scheduled reboot if all else fails???
 **What is the way forward in terms of software support?**  
 For now Debian Jessie and Jessie-based distributions are best because they include KDE 4 by default.  Ubuntu has dropped KDE 4.  We have to hope for a KDE 4 preservation effort or more small SBCs with more RAM.
 
+**How is kickoff (application launcher) setup by default?**  
+Kickoff configuration includes ~/.kde/share/config/kickoffrc and .local/share/applications.  
+The following are the list of default applications.  
+qupzilla  
+terminal  
+silence/clamor  
+extremetuxracer  
+wolf4sdl  
+numpty physics  
+ltris  
+pinball
+
