@@ -1,0 +1,148 @@
+Hardware revisions of the Raspberry Pi have stagnated compared to competitors.  In addition, there were a number of additional problems related to the interaction between the Pi and accessories:
+
+mystery linux restarts
+
+mystery xorg restarts
+
+cellular device Huawei 308 overheating/power draw/unreliability
+
+cellular device Huawei 303 unreliability
+
+SPI touch failure
+
+poor battery life
+
+overheating with Pi 3
+
+A number of competitors were evaluated:
+
+1. Libre Board AML-S905X-CC (tested)  
+no debian jessie images available  
+no vesa resolution support for 800x480
+
+2. wand pi (upcoming)  
+previous boards supported freebsd
+
+3. nano pi 2 - out of production  
+
+4. nano pi s2 - in production/china post shipping
+
+The Odroid series of SBC boards were chosen based on many factors as will hopefully be evidenced in the notes here.
+
+Odroid general tips
+-----
+7z fails with ark creating corrupt 192mb images  
+use xz on file directly instead
+
+screen rotation - old method - no acceleration  
+Modified /etc/X11/xorg.conf file.  
+In Section "Device"...  
+Replac: Driver "armsoc" with Driver "fbdev"  
+Comment out: Option "fbdev" "/dev/fb0"  
+and add: Option "Rotate" "CW"
+
+screen rotation - new method - acceleration  
+Section "Device"  
+Identifier "Mali FBDEV"  
+Driver "fbturbo"  
+Option "fbdev" "/dev/fb0"  
+Option "Rotate" "CCW"  
+Option "SwapbuffersWait" "true"  
+EndSection
+
+2 ADC input ports on the 40-pin header:  
+ADC.AIN0 : Pin #40  
+ADC.AIN1 : Pin #37  
+Access the ADC inputs via sysfs nodes:  
+/sys/class/saradc/ch0  
+/sys/class/saradc/ch1  
+1.8 volt max with 0-1023 steps
+
+adafruit max98357 > odroid i2s  
+LRC > I2S_LRCLK  
+BCLK > I2S_SCLK  
+DIN > I2S_DATA_OUTPUT
+
+Odroid C0 tips
+-----
+power usage is near zero after shutdown  
+compare to pi which uses 200ma or more after shutdown
+
+removing odroid_hdmi driver in boot.ini does not work  
+so .asoundrc must make the i2s device the primary device
+
+large software support with odroid c1 images  
+could be used for thinnest possible 5" design  
+unsoldered USB for more flexibility  
+battery connector with 2a charging  
+onboard adc tied into battery connector  
+built in power switch  
+full size hdmi so no adapters needed  
+smaller than pi 2/3  
+no ethernet to save power  
+i2s for audio  
+one USB for hub with mic/cellular/open port  
+one USB for screen
+
+GTK_FIX - red herring - see below  
+some gtk applications on kde have black screen elements  
+modemmanager:  
+.config/gtk-3.0/settings.ini with gtk3-engines-oxygen  
+fixes some screen elements  
+this also allows it to obey (some) kde color rules  
+other gtk applications:  
+.gtkrc-2.0 with gtk2-engines-oxygen  
+fixes some screen elements  
+these obey (some) kde color rules by default  
+(better workaround may be to set color to 16 bit instead of 32 bit)
+
+dynamic hdmi control without cec  
+hdmi can be controlled with xset provided boot.ini is setup  
+toggle the monitor_onoff setting for hdmi phy
+
+7" waveshare capacitive screen interaction  
+screen flickers on external power  
+screen flickers on battery power  
+may not affect stability because of dedicated bus  
+maybe bad soldering or maybe weak bus voltage
+
+charger quality  
+charger input is very sensitive  
+appears to switch to using 5v source instead of battery  
+cannot use usb extension cables  
+may need to use ac extension to get close enough
+
+software rendering  
+with fbdev certain 3d features will not work because they are not exposed by driver  
+installing libgl1-mesa-swx11 works around the problem
+
+Odroid C2 tips
+-----
+armbian-next hdmi fails with waveshare devices  
+this configuration was not enough to work  
+setenv display_autodetect "false"  
+setenv m "800x480p60hz"  
+setenv vout "dvi"
+
+touchscreen resolution support  
+older images must uncomment 800x480 mode in boot.ini  
+newer images have setenv display_autodetect "true"
+
+touchscreen electrical support  
+screen causes a USB power surge which shuts down ports  
+on odroid power this happens - display does not work  
+on external or y power this happens also - display works  
+the way to fix is to prevent power draw from odroid USB  
+connect external power connector to power supply  
+connect touch connector to green and white wires only  
+the screen and odroid may need to share a common ground
+
+debian package irregularities  
+install kdm  
+install xserver-xorg  
+install wvdial individually with "modem" at end of wvdial.conf
+
+usb otg  
+can be used as 5th usb port  
+for keyboard with usb audio/microphone/screen/cellular
+
