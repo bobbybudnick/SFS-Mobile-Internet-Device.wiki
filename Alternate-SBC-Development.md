@@ -116,6 +116,11 @@ software rendering
 with fbdev certain 3d features will not work because they are not exposed by driver  
 installing libgl1-mesa-swx11 works around the problem
 
+build remarks  
+bad dupont cable caused i2s failure  
+Sandisk U3 A1 Pixtor 32GB gold noticeably faster than basic Sandisk 8GB ultra  
+model 15 shows noticeable cellular signal increase
+
 Odroid C2 tips
 -----
 armbian-next hdmi fails with waveshare devices  
