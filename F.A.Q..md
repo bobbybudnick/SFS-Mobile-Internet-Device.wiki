@@ -160,3 +160,6 @@ numpty physics
 ltris  
 pinball
 
+**Why does linphone not respect silence mode and/or volume controls?**  
+Linphone appears to drive the audio device directly without respect to the mixer when the device is specifically chosen.  Choosing the default device causes Linphone to defer to the mixer.  This also means Linphone can have
+different call behavior depending on the chosen audio device.  Ideally, only the ringer should be set to the default device to allow the user to still make and take phone calls while in silence mode.
