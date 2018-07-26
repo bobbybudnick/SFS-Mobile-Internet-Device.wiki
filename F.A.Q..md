@@ -2,9 +2,6 @@
 Commercial computers are just some crap somebody has soldered together. This project is represenative of significant design time put it into making a series of working and practical pocketable devices.  This has tangible value so I am asking to be credited through an open source hardware and software attribution license.  The specific licenses are referenced on the software
 release page and the hardware designs page.
 
-**How did you get into doing this?**  
-I have been working on this project for a year but thinking about it for about 3 years now.  I have a background in Android and Windows Mobile and followed some of the first smartphones and PDAs in the 90s.
-
 **Other smartphones are way better so why bother doing this?**  
 I'm not so sure they are.  I don't like the simplified interfaces of current smartphones along with the security issues and heavy focus on social media.  Anyway you already have your super smartphone so why criticize this project?
 
@@ -163,3 +160,4 @@ pinball
 **Why does Linphone not respect silence mode and/or volume controls?**  
 Linphone appears to drive the audio device directly without respect to the mixer when the device is specifically chosen.  Choosing the default device causes Linphone to defer to the mixer.  This also means Linphone can have
 different call behavior depending on the chosen audio device.  Ideally, only the ringer should be set to the default device to allow the user to still make and take phone calls while in silence mode.
+
