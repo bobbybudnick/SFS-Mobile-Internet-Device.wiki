@@ -164,3 +164,5 @@ different call behavior depending on the chosen audio device.  Ideally, only the
 **How to configure CUPS to print working color from an HP laser printer?**  
 Set the printer up as a "Generic PostScript Printer".
 
+**How to do USB tethering (internet connection sharing) without running into power/stability trouble?**  
+On Odroid C0 devices having many USB devices connected overloads the onboard 5V regulator.  You can use a powered USB hub as one option.  Another option is to disconnect the touchscreen power and use an external power adapter to reduce the load on the device itself.  You will lose the touchscreen but you can just attach a USB keyboard/mouse to your USB hub along with your USB ethernet adapter.  Then you simply run the custom ROUTER application.
