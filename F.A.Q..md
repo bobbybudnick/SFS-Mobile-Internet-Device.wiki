@@ -164,5 +164,151 @@ different call behavior depending on the chosen audio device.  Ideally, only the
 **How to configure CUPS to print working color from an HP laser printer?**  
 Set the printer up as a "Generic PostScript Printer".
 
+**How to print with no drivers at all?**  
+sed 's/$'"/`echo -e \\\r`/" LAPTOP_NETWORKING | nc 192.168.1.233 9100
+
 **How to do USB tethering (internet connection sharing) without running into power/stability trouble?**  
 On Odroid C0 devices having many USB devices connected overloads the onboard 5V regulator.  You can use a powered USB hub as one option.  Another option is to disconnect the touchscreen power and use an external power adapter to reduce the load on the device itself.  You will lose the touchscreen but you can just attach a USB keyboard/mouse to your USB hub along with your USB ethernet adapter.  Then you simply run the custom ROUTER application.
+
+**How to setup Ekiga for voip.ms from scratch?**  
+Basic SIP  
+Install Ekiga  
+Forward port 5060  
+match codecs on ekiga with voip.ms sub account  
+device type must be ata, ip or softphone with voip.ms  
+server is the name of a voip.ms sip server  
+user and user authentication are the same  
+user is the sub account without @voip.ms  
+password is the sub account  
+DID  
+match codecs on ekiga with voip.ms sub account  
+device type must be ata, ip or softphone with voip.ms  
+did must be correctly routed to sub account  
+did point of presence must match registered sip server  
+caller id number must be correctly set with voip.ms
+
+**How to setup a simple IDS (Intrusion Detection System)?**   
+Try Etherape and try a filter like this to reduce noise  
+the mentioned ip addresses are devices that make a lot of normal traffic  
+ip and ((not src net 192.168.1.10) and (not dst net 192.168.1.10)) and ((not src net 192.168.1.16) and (not dst net 192.168.1.16)) and ((not src net 192.168.1.12) and (not dst net 192.168.1.12))
+
+**Some Debian VLC Streaming Tips?**  
+debian multimedia ffmpeg because of crippled debian ffmpeg  
+non-jpg webcam errors abound  
+a file name must be specified or streaming will not work  
+GUI to CLI conversion  
+1. :sout to --sout  
+2. '(NIX) "(Windows) around output MRL  
+3. If NIX, then " to '  
+Mplayer Friendly  
+v4l2:///dev/video0  
+file - stream  
+http - 8080 and /  
+transcode - mpeg ts / mpeg-4 / 320x240 / no scale / no audio  
+Windows Mobile must use -fps 15 and wait for some time  
+WMP Friendly  
+v4l2:///dev/video0  
+file - stream  
+http - 8080 and /  
+transcode - asf / wmv1 / 320x240 / no scale / no audio  
+Stream to all Windows Media Player  
+cvlc v4l2:///dev/video0 :input-slave=alsa:// :v4l2-standard=0 
+:file-caching=300 
+--sout='#transcode{vcodec=WMV1,vb=800,width=320,height=240,acodec=none}:duplicate{dst=file{mux=asf,dst=stream},dst=http{mux=asf,dst=:8080/}}' 
+:no-sout-rtp-sap :no-sout-standard-sap :sout-keep  
+Stream to VLC  
+cvlc v4l2:///dev/video0 :input-slave=alsa:// :v4l2-standard=0 
+:file-caching=300 
+--sout='#transcode{vcodec=mp4v,vb=800,width=320,height=240,acodec=none}:duplicate{dst=file{mux=ts,dst=stream},dst=http{mux=ts,dst=:8080/}}' 
+:no-sout-rtp-sap :no-sout-standard-sap :sout-keep  
+Authentication  
+cvlc v4l2:///dev/video0 :input-slave=alsa:// :v4l2-standard=0 
+:file-caching=300 --sout-http-user=jason --sout-http-pwd=test 
+--sout='#transcode{vcodec=mp4v,vb=800,width=320,height=240,acodec=none}:duplicate{dst=file{mux=ts,dst=stream},dst=http{mux=ts,dst=:8080/}}' 
+:no-sout-rtp-sap :no-sout-standard-sap :sout-keep
+
+**How to setup WPA on the command line without writing a script or using wpa_supplicant.conf?**  
+auto eth1  
+iface eth1 inet dhcp  
+wpa-passphrase mysecretpassphrase  
+wpa-ssid Name_of_my_Wireless_AP  
+wireless-channel 11
+
+**Fix for a very annoying old KDE 4 black screen problem?**  
+PROBLEM  
+Screensaver turns on when set to off  
+Usually happens after watching a movie 
+TESTING  
+qdbus org.kde.screensaver /ScreenSaver org.freedesktop.ScreenSaver.SetActive true  
+will activate the screensaver  
+/usr/local/kde4/lib/kde4/libexec/kscreenlocker  
+will also activate the screensaver  
+SOLUTION  
+move /usr/local/kde4/lib/kde4/libexec/kscreenlocker to somewhere else
+
+**ATI TV Wonder (analog TV tuner) troubleshooting tips?**  
+I just went through getting these set up again.  I used a dual tuner 
+system with these from 2009-2010 with mythtv on Debian with no problems 
+once it was set up.
+Challenges we have with this card right now:  
+1.  Reception.  Being in a place that still receives analog cable or 
+over the air broadcasts.  
+2.  Wear and tear.  The cards are physically getting old and things like 
+capacitors may be wearing out.  One of my two cards does not work at all 
+anymore and can only tune to a green screen.  
+3.  Audio issues  
+A.  Analog sound capture (line in, working in 2009-10 host hardware: 
+nvidia nforce 2)  
+Pulseaudio - Line-in and microphone capture rarely works.  This results 
+in (usually) no analog sound from the card.  I can make it work 
+temporarily as follows:  
+1.  Mute line-in/set all volume levels to max/switch capture device to 
+line-in  
+2.  Set mythbackend capture card audio device to "ALSA:plughw:0,0"  
+3.  Start mythfrontend and watch live tv  
+4.  Start audacity and record a few seconds from from device: "NVidia 
+nForce 2: - (hw:0,0): Line:0"  
+5.  Leave live tv  
+6.  Enter live tv  
+7.  Leave tive tv  
+8.  Enter live tv  - proper audio should be working  
+B.  Digital sound capture (cx88-alsa module, also working in 2009-10) - 
+This module is not loaded at startup and modprobing it causes it to fail 
+to create an ALSA device.  This results in no digital sound from the 
+card.  
+Alsa - Working fine once you remove the garbage that is pulseaudio  
+4.  Memory usage.  The documentation claims that with 512MB of RAM you 
+can watch 2 streams at once.  This may have used to be possible, but now 
+this system almost is struggling with one stream.  
+5.  Confusing interface.  There are at least 2 channel frequency 
+settings.  
+6.  Poor Documentation.  It seems like documentation was actually better 
+a few years ago.  There is almost no ATI TV wonder information out 
+there.  Doing a search for "mythtv audio" "mythtv sound" "mythbuntu 
+audio" "mythbuntu sound" - these possibly relevant pages come up:
+http://www.mythtv.org/wiki/PCI_TV_audio - PCI audio wiki page - says 
+this does not work on "cheaper" cards but this card was not cheap when 
+new, and it used to work anyway.  So now you get to feel bad about 
+having something "cheap" when it's really just bad programming causing 
+the problem.  
+http://www.mythtv.org/wiki/Sound_Troubleshooting - Sound fixes wiki 
+pages - Is stunningly short and unhelpful.  
+Time wasters on this project:  
+Bad memory stick (fix: replace) - 1 hour  
+Bad tuner card hardware (fix: replace) - 2 hours  
+Pulseaudio bugs (fix: removal) - 10 hours  
+General Settings channel frequency problem (fix: set to us-cable instead 
+of us-bcast) - 2 hours  
+Conclusion  
+It is working like it used to now.
+
+**How to work one of those Honeywell IOT thermostats?**  
+query the thermostat  
+curl http://192.168.1.22/tstat  
+turn fan on  
+curl http://192.168.1.22/tstat -d '{"fmode":2}'  
+set target temp to 72  
+curl http://192.168.1.22/tstat -d '{"t_cool":72}'  
+see daily runtime values  
+curl http://192.168.1.22/tstat/datalog
+
