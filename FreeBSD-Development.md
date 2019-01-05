@@ -89,3 +89,9 @@ Map to Guest = Bad User
         writable = yes  
 [/config]
 
+FreeBSD NFS Tips  
+showmount -e ipofserver  
+must mount exact path showmount says  
+linux will mount a looser path but freebsd must be exact  
+a working internet connection may be required for name server resolution
+
