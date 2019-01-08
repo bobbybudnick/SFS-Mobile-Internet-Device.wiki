@@ -19,12 +19,22 @@ llvm takes 68 hours to compile on 3 ghz cpu (was using one thread)
 webkit2-gtk3 takes 66 hours to compile on 3 ghz cpu (was using one thread)  
 xfce4 in total takes 146 hours to compile on 3ghz cpu
 
-FreeBSD tips  
-kern.cam.boot_delay=10000 for SSD over USB  
+FreeBSD ARM tips  
 RaspBSD too old with ABI issues causing X not to start  
 sysctl hw.cpufreq.arm_freq=900000000 run twice for speed  
 edit /etc/ttys to turn on more virtual consoles  
 armv7 packages not available - edit pkg.conf to use armv6
+
+FreeBSD general tips  
+kern.cam.boot_delay=10000 for SSD over USB  
+gpart show to list disk divisions  
+disk divisions will be marked with a p for partition with GPT  
+disk divisions will be marked with a s for slice with MBR  
+newfs for format  
+pkg install to install packages  
+xorg rsync screen knemo kde-workspace ark qupzilla  
+portsnap fetch to fetch latest ports tree  
+portsnap extract to extract ports tree
 
 Freebsd 11 to 12-CURRENT  
 done with source because there is no binary way  
