@@ -60,9 +60,7 @@ newfs for format
 pkg install to install packages  
 xorg rsync screen knemo kde-workspace ark qupzilla  
 portsnap fetch to fetch latest ports tree  
-portsnap extract to extract ports tree  
-hw.sdhci.enable_msi=0 in /boot/loader.conf to bypass emmc timeouts  
-set hw.sdhci.enable_msi=0 at boot loader to bypass emmc timeouts
+portsnap extract to extract ports tree
 
 Freebsd 11 to 12-CURRENT  
 done with source because there is no binary way  
