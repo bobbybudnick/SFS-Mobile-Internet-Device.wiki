@@ -3,7 +3,23 @@ FreeBSD is a good alternative to Linux for many SBCs.
 Unfortunately, KDE does not run as of 1/15/2018.  This means development cannot continue.  See here:  
 https://forums.freebsd.org/threads/64155/
 
-FreeBSD ZFS tips???
+FreeBSD ZFS tips  
+zfs can use whole disk and be bootable solaris-style  
+this is not as good for specialty configurations  
+but this is better for quick disk replacement  
+otherwise it needs a gpt configuration with zfs partition  
+/////  
+setup zfs mirror on second drive  
+step 1 - setup partitions  
+reformat drive with 2 gpt partitions (boot/zfs)  
+or  
+gpart backup ada0 | gpart restore -F ada1  
+step 2 - setup freebsd-zfs partition as mirror in zfs  
+zpool attach zroot originaldeviceorpartition newdeviceorpartition  
+step 3 - setup bootcode  
+gpart bootcode -b /boot/pmbr    -p /boot/gptzfsboot -i 1 ada0  
+or  
+gpart bootcode -p /boot/gptzfsboot -i 1 ada0
 
 FreeBSD xorg tips???
 
@@ -29,16 +45,24 @@ sysctl hw.cpufreq.arm_freq=900000000 run twice for speed
 edit /etc/ttys to turn on more virtual consoles  
 armv7 packages not available - edit pkg.conf to use armv6
 
-FreeBSD general tips  
-kern.cam.boot_delay=10000 for SSD over USB  
-gpart show to list disk divisions  
+FreeBSD gpart tips  
+gpart show  - list disk divisions  
 disk divisions will be marked with a p for partition with GPT  
-disk divisions will be marked with a s for slice with MBR  
+disk divisions will be marked with a s for slice with MBR
+gpart destroy -F nameofdevice - completely wipes drive
+gpart create -s GPT nameofdevice - sets up drivr
+gpart add -t freebsd-zfs nameofdevice - add a zfs slice on whole drive
+gpart add -t freebsd-ufs nameofdevice -s 32G - add a ufs slice of 32G
+
+FreeBSD general tips  
+kern.cam.boot_delay=10000 for SSD over USB    
 newfs for format  
 pkg install to install packages  
 xorg rsync screen knemo kde-workspace ark qupzilla  
 portsnap fetch to fetch latest ports tree  
-portsnap extract to extract ports tree
+portsnap extract to extract ports tree  
+hw.sdhci.enable_msi=0 in /boot/loader.conf to bypass emmc timeouts  
+set hw.sdhci.enable_msi=0 at boot loader to bypass emmc timeouts
 
 Freebsd 11 to 12-CURRENT  
 done with source because there is no binary way  
