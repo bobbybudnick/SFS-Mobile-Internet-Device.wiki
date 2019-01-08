@@ -3,6 +3,10 @@ FreeBSD is a good alternative to Linux for many SBCs.
 Unfortunately, KDE does not run as of 1/15/2018.  This means development cannot continue.  See here:  
 https://forums.freebsd.org/threads/64155/
 
+FreeBSD ZFS tips???
+
+FreeBSD xorg tips???
+
 Freebsd image mastering  
 install ports tree  
 compile pkg  
@@ -67,12 +71,12 @@ dbus can be shutdown once it creates machine-id
 /var/db/dbus/machine-id  
 /var/lib/dbus/machine-id
 
-Knemo  
+FreeBSD and Knemo  
 knemo network monitor is broken on FreeBSD 11  
 you can install knemo-0.7.6_5.txz from FreeBSD 10  
 http://cb.spb.ru/FreeBSD/PKG/freebsd:10:x86:64/release_2/All/
 
-Samba on Freebsd 10  
+Freebsd 10 with Samba  
 cannot install Samba with packages because it deletes many others  
 Version 4.7 in ports has build errors  
 Version 4.4 builds but will not install, with this error:  
