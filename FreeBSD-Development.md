@@ -48,10 +48,10 @@ armv7 packages not available - edit pkg.conf to use armv6
 FreeBSD gpart tips  
 gpart show  - list disk divisions  
 disk divisions will be marked with a p for partition with GPT  
-disk divisions will be marked with a s for slice with MBR
-gpart destroy -F nameofdevice - completely wipes drive
-gpart create -s GPT nameofdevice - sets up drivr
-gpart add -t freebsd-zfs nameofdevice - add a zfs slice on whole drive
+disk divisions will be marked with a s for slice with MBR  
+gpart destroy -F nameofdevice - completely wipes drive  
+gpart create -s GPT nameofdevice - sets up drive  
+gpart add -t freebsd-zfs nameofdevice - add a zfs slice on whole drive  
 gpart add -t freebsd-ufs nameofdevice -s 32G - add a ufs slice of 32G
 
 FreeBSD general tips  
