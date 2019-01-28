@@ -1,5 +1,5 @@
 [Home](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki)  
-[1. System Requirements](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/1.-System-Requirements)  
+[1. System Requirements](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/1.-Requirements)  
 [2. Start](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/2.-Start)  
 [3. Hardware Review](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/3.-Hardware-Review)  
 [4. Software Review](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/4.-Software-Review)  
