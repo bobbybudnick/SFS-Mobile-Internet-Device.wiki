@@ -228,3 +228,29 @@ alternatives:
 up board  
 untested arm boards - no odroid c2 because awkward sd location
 
+-----
+
+Lattepanda (original) tips
+
+bios level issues  
+remove windows to make troubleshooting easier  
+lower usb 2 port causes bios 9c error with screen  
+usb 3 port causes bios 9c error with screen  
+upper usb 2 port causes kernel enumeration error with screen  
+fixes:  
+change bios settings??? - probably not possible  
+or  
+change ports around??? - errors on all three  
+or  
+reset hub in software??? - problem is on screen end  
+or  
+add power switch to power lines on screen???  
+only possible solution except for manual cycle  
+has nothing to do with power surge  
+is caused by screen getting power but no usb signal  
+screen decides to give up on usb communication  
+it works on arm because they start data and power at once  
+switching ground fails because it goes through hdmi  
+power line (red wire) must be switched after bootup  
+the enumeration error remains at first but screen works after switch
+
