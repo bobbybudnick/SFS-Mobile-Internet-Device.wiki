@@ -170,6 +170,7 @@ this points to power delivery failures with c0
 
 -----
 
+General design issues  
 fundamentally the problem relates to voltage drop  
 the external unpowered hub is connected to a large device  
 the other bus is connected to another large device  
@@ -178,6 +179,7 @@ those that do use large gauge wires/circuit boards/voltage boosts
 
 -----
 
+Model 15 design issues  
 problem: voltage drop with battery connector  
 problem: voltage drop with barrel connector only  
 problem: fundamental system limitations on usb  
