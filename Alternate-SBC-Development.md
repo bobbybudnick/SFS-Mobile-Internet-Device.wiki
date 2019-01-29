@@ -1,3 +1,6 @@
+Phase 1
+-----
+
 Hardware revisions of the Raspberry Pi have stagnated compared to competitors.  In addition, there were a number of additional problems related to the interaction between the Pi and accessories:
 
 1. mystery linux restarts
@@ -29,8 +32,10 @@ previous boards supported freebsd
 
 The Odroid series of SBC boards were chosen based on many factors as will hopefully be evidenced in the notes here.
 
-Odroid general tips
 -----
+
+Odroid general tips
+
 7z fails with ark creating corrupt 192mb images  
 use xz on file directly instead
 
@@ -63,8 +68,10 @@ LRC > I2S_LRCLK
 BCLK > I2S_SCLK  
 DIN > I2S_DATA_OUTPUT
 
-Odroid C0 tips
 -----
+
+Odroid C0 tips
+
 power usage is near zero after shutdown  
 compare to pi which uses 200ma or more after shutdown
 
