@@ -128,8 +128,10 @@ bad dupont cable caused i2s failure
 Sandisk U3 A1 Pixtor 32GB gold noticeably faster than basic Sandisk 8GB ultra  
 model 15 shows noticeable cellular signal increase
 
-Odroid C2 tips
 -----
+
+Odroid C2 tips
+
 armbian-next hdmi fails with waveshare devices  
 this configuration was not enough to work  
 setenv display_autodetect "false"  
@@ -157,4 +159,9 @@ install wvdial individually with "modem" at end of wvdial.conf
 usb otg  
 can be used as 5th usb port  
 for keyboard with usb audio/microphone/screen/cellular
+
+Phase 2
+-----
+
+
 
