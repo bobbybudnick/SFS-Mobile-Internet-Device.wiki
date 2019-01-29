@@ -163,67 +163,66 @@ for keyboard with usb audio/microphone/screen/cellular
 Phase 2
 -----
 
-pursuit of thinness and new wave failure
-e303 too unreliable - could be due to voltage drops
-also
-usb low voltage failure with 340 when connecting
+pursuit of thinness and new wave failure  
+e303 too unreliable - could be due to voltage drops also  
+usb low voltage failure with 340 when connecting  
 this points to power delivery failures with c0
 
 -----
 
-fundamentally the problem relates to voltage drop
-the external unpowered hub is connected to a large device
-the other bus is connected to another large device
-this is a situation many computers probably cannot tolerate
+fundamentally the problem relates to voltage drop  
+the external unpowered hub is connected to a large device  
+the other bus is connected to another large device  
+this is a situation many computers probably cannot tolerate  
 those that do use large gauge wires/circuit boards/voltage boosts
 
 -----
 
-problem: voltage drop with battery connector
-problem: voltage drop with barrel connector only
-problem: fundamental system limitations on usb
-problem: hub may be heavily contributing to voltage drop
-problem: soldering straight to power gpio is tedious
-problem: soldering straight to power gpio is unreliable
-problem: power switch will need to be added with gpio
-problem: soldering hub and screen to board is tedious
-problem: entire design is only 1cm thinner than pi size
+problem: voltage drop with battery connector  
+problem: voltage drop with barrel connector only  
+problem: fundamental system limitations on usb  
+problem: hub may be heavily contributing to voltage drop  
+problem: soldering straight to power gpio is tedious  
+problem: soldering straight to power gpio is unreliable  
+problem: power switch will need to be added with gpio  
+problem: soldering hub and screen to board is tedious  
+problem: entire design is only 1cm thinner than pi size  
 problem: entire design is fairly wide for a 5" screen
 
 -----
 
-The ARM dilemma
-failure - USB implementation
-failure - power usage
-failure - standardization
-failure - bar to entry
-The only advantage is that they are cheap?
-typical arm sbc cost - $25
-typical x86 sbc cost - $100
-average us rent - $1400/month
-Controversial conclusion:
+The ARM dilemma  
+failure - USB implementation  
+failure - power usage  
+failure - standardization  
+failure - bar to entry  
+The only advantage is that they are cheap?  
+typical arm sbc cost - $25  
+typical x86 sbc cost - $100  
+average us rent - $1400/month  
+Controversial conclusion:  
 ARM systems have no value unless you are near homeless
 
 -----
 
-how do smartphone manufacturers make devices so thin and reliable?
-the overall power footprint for the device is smaller
-everything is on a single board and traces are better than wires
+how do smartphone manufacturers make devices so thin and reliable?  
+the overall power footprint for the device is smaller  
+everything is on a single board and traces are better than wires  
 furthermore the distances between critical components are shorter
 
 -----
 
-where do we go from here - a wasteland of failed parts and broken dreams?
-a pi size device would be good because we know we can build off of it
-a pi size device also has the potential for strong usb connections
-we also know that pi size devices have higher power requirements
-if we have to deal with higher power than we should consider x86
+where do we go from here - a wasteland of failed parts and broken dreams?  
+a pi size device would be good because we know we can build off of it  
+a pi size device also has the potential for strong usb connections  
+we also know that pi size devices have higher power requirements  
+if we have to deal with higher power than we should consider x86  
 we should also consider using hdmi audio or waveshare 4.3" with same
 
 -----
 
-chosen device - lattepanda (original)
-alternatives:
-up board
+chosen device - lattepanda (original)  
+alternatives:  
+up board  
 untested arm boards - no odroid c2 because awkward sd location
 
