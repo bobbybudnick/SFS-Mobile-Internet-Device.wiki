@@ -17,6 +17,8 @@ Hardware revisions of the Raspberry Pi have stagnated compared to competitors.  
 
 7. overheating with Pi 3
 
+-----
+
 A number of competitors were evaluated:
 
 1. Libre Board AML-S905X-CC (tested)  
@@ -30,10 +32,14 @@ previous boards supported freebsd
 
 4. nano pi s2 - in production/china post shipping
 
-What tricks do smartphone manufacturers use to save battery life?  
-One trick is to switch to using wifi instead of cellular because a wifi radio can use 10x less power. I prefer not to use wifi at all so will not be using this approach. Another trick is to put the phone CPU into a special sleep mode that wakes up when signaled by an incoming call from the baseband processor. This is not possible to do with a USB cellular device because it requires the host CPU to be running at all times. This means that, for the same size and type of device, our battery must be larger. If an Iphone running data all day lasts 12 hours then our device at 1.2A will need over a 12000mah battery which is quite impractical. The only solution is to keep a charger close or optimize for power.
+-----
 
 The Odroid series of SBC boards were chosen based on many factors as will hopefully be evidenced in the notes here.
+
+-----
+
+What tricks do smartphone manufacturers use to save battery life?  
+One trick is to switch to using wifi instead of cellular because a wifi radio can use 10x less power. I prefer not to use wifi at all so will not be using this approach. Another trick is to put the phone CPU into a special sleep mode that wakes up when signaled by an incoming call from the baseband processor. This is not possible to do with a USB cellular device because it requires the host CPU to be running at all times. This means that, for the same size and type of device, our battery must be larger. If an Iphone running data all day lasts 12 hours then our device at 1.2A will need over a 12000mah battery which is quite impractical. The only solution is to keep a charger close or optimize for power.
 
 -----
 
