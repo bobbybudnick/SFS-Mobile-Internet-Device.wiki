@@ -158,8 +158,14 @@ pinball
 Linphone appears to drive the audio device directly without respect to the mixer when the device is specifically chosen.  Choosing the default device causes Linphone to defer to the mixer.  This also means Linphone can have
 different call behavior depending on the chosen audio device.  Ideally, only the ringer should be set to the default device to allow the user to still make and take phone calls while in silence mode.
 
+**What is the CUPS address?**  
+Try port 631.
+
 **How to configure CUPS to print working color from an HP laser printer?**  
 Set the printer up as a "Generic PostScript Printer".
+
+**CUPS does not print?**  
+Try installing the cups-filters package and restarting CUPS.
 
 **How to print with no drivers at all?**  
 sed 's/$'"/`echo -e \\\r`/" LAPTOP_NETWORKING | nc 192.168.1.233 9100
