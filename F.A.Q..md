@@ -56,9 +56,6 @@ disable root account with sudo passwd -l root
 **Screen resolution and size is poor for desktop use.  How can you do any work?**  
 At the existing resolution you can force window sizes in KDE and adjust browser zoom in qupzilla.  You can even boost the "virtual" framebuffer resolution to practically any you would like at the result of increased blurriness.  Something like 960x540 is a good trade-off.
 
-**Why not use MicroUSB like everything else?**  
-The Pi and all these additional USB devices are not very efficient.  There are also not many off the shelf MicroUSB power output boards that support charging while the device is actually running.  One such example, Adafruit Powerboost 1000C is unreliable when run with such a large load.  Another option is to use separate power and charging boards but investigation has revealed that it takes up too much additional space.
-
 **What compression do you use for the images?**  
 This will be needed if you want to upload your own modified images to github.  This specific command is able to compress the 8GB images down to less than 2GB to fit within the github binary file limit.  Within KDE itself, 7zip was the closest and fast also.  
 xz -9ezkvv nameofimage.img  
@@ -125,9 +122,6 @@ apt-get install sysvinit-core sysvinit-utils
 cp /usr/share/sysvinit/inittab /etc/inittab  
 reboot  
 apt-get remove --purge --auto-remove systemd
-
-**What is the deal with alsa configuration?**  
-Like a virus, /var/lib/alsa/asound.state can be almost impossible to reset.  The only way is to stop alsa, remove the file as root and then immediately emergency sync and reboot.  Any settings read from any user's .asoundrc are put into this file.  .asoundrc is usually read immediately.  Though, sometimes speaker-test or a sound needs to be played to reset the configuration.
 
 **How to setup repeater mode with a dd-wrt router?**  
 set wan ip as appropriate for router as client  
