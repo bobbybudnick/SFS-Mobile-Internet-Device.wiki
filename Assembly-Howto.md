@@ -185,7 +185,7 @@ type a to right angle connected to microphone/hub and lower usb2
 type a to left angle connected to cellular device on usb3  
 mini speaker taped to screen microusb connector  
 
-**make parallel 3x18650 battery pack:**  
+**parallel 3x18650 battery pack:**  
   
 cut 3x6 inch lengths of 18 gauge speaker wire  
 crimp .187" female spade connectors to speaker wire ends  
