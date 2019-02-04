@@ -15,29 +15,3 @@ add notches
 move button access hole towards tail 15mm  
 add sleep switch access hole
 
------
-
-Old shell and printer  
-XYZPrinting Davinci Jr. 1.0 Pro - this printer ended up with a clogged print nozzle  
-
-Model Files:  
-[Model 7 (tested, with right angle power connector)](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/4_INCH_CASE_14.stl)  
-[Model 7 (tested, with straight power connector)](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/4_INCH_CASE_13.stl)  
-[Model 8 (proposed)](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/4_INCH_CASE_5.stl)  
-
-Changelog:  
-1 - initial  
-2 - top corners reinforced  
-3 - top extended flush with screen  
-4 - one side of corners cut off  
-5 - other side of corners cut off (proposed for model 8)  
-6 - top changed for battery asymmetry/cutout for cellular device  
-7 - increase height by 1mm/increase strength of top supports  
-8 - add cutouts for audio cables  
-9 - add cutout for cellular device  
-10 - 2cm length trim on right and 1mm trim on bottom  
-11 - 3mm trim on right side top  
-12 - 5mm length add and 1mm trim on right side top  
-13 - overall 2cm length add at top  
-14 - 2cm trim on left side for charger
-
