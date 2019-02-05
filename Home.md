@@ -5,9 +5,9 @@
 </tr>
 </table></center>-->
 
-**New wave - Model 14 and 15 pictured**
+**Turning point - Model 16 pictured**
 
-![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20180714_173837.JPG)
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20190204_201020.JPG)
 (The image cannot be rotated in the correct way because Github's wiki feature is bugged.)
 
 The era of commercial user customizable personal computers is coming to an end.  This inevitably leads to security risks due to increasing proprietization of software, loss of user choice, and a switching of control from the typical user or administrator to a company with profit driven or surveillance motives.  
