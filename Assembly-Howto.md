@@ -1,45 +1,45 @@
 **Model 1 Basic:**  
 
-1. Individually charge lithium ion "cells" to 100% with test leads
-2. Optional - break the plastic side opposite the sim card on the e303 for more room
-3. Cut and strip all wires enough to twist together leaving enough length for errors
-4. Twist all positive "cell" leads together
-5. Twist all negative "cell" leads together
-6. Bond lithium polymer (flat) batteries with silicone base heat sink compound
-7. Twist positive power supply lead together with positive leads
-8. Twist negative power supply lead together with negative leads
-9. Twist female barrel plug positive lead together with positive leads
-10. Twist female barrel plug negative lead together with negative leads
-11. Locate amplifier power wire and twist negative together with negative leads
-12. Locate amplifier power wire and twist positive together with positive leads
-13. Solder and electrical tape all positive leads
-14. Solder and electrical tape all negative leads
-15. Locate amplifier signal wire and twist red and white leads together
-16. Twist amplifier signal wires together with 3.5mm cable red and white leads
-17. Twist amplifier signal black wire with raw or black wire in 3.5mm cable
-18. Locate amplifier speaker wire and twist positive with speaker positive
-19. Locate amplifier speaker wire and twist negative with speaker negative
-20. Solder and electrical tape all signal wires
-21. Solder and electrical tape all speaker wires
-22. Attach pi GPIO to touchscreen GPIO
-23. Attach HDMI jumper to pi and touchscreen
-24. Attach USB microphone    
-25. Attach right angle type a to right angle micro USB to right side of power supply
-26. Tape both USB ports on power supply and install tightly to touchscreen
-27. Attach right angle micro USB to pi    
-28. Turn power supply off by holding button down for a few seconds
-29. Plug in amplifier to speaker
-30. Plug in amplifier to power supply    
-31. Tape amplifier to top of power supply leaving room for micro SD
-32. Electrical tape over side of battery pack to face pi
-33. Tape speaker to opposite side of power supply from amplifier
-34. Attach 4 1cm square double tape stacks at 4 corners roughly from pi CPU
-35. Attach battery pack to pi with double stacked tape
-36. Tape cellular device flat against touchscreen and close to power switch
-37. Attach right angle male type a to female type a to pi
-38. Attach right angle male type a to female type a to cellular device
-39. Secure any excess wiring with tape   
-40. Optional - connect small LED with resistor to gp21 and gnd
+Individually charge lithium ion "cells" to 100% with test leads
+Optional - break the plastic side opposite the sim card on the e303 for more room
+Cut and strip all wires enough to twist together leaving enough length for errors
+Twist all positive "cell" leads together
+Twist all negative "cell" leads together
+Bond lithium polymer (flat) batteries with silicone base heat sink compound
+Twist positive power supply lead together with positive leads
+Twist negative power supply lead together with negative leads
+Twist female barrel plug positive lead together with positive leads
+Twist female barrel plug negative lead together with negative leads
+Locate amplifier power wire and twist negative together with negative leads
+Locate amplifier power wire and twist positive together with positive leads
+Solder and electrical tape all positive leads
+Solder and electrical tape all negative leads
+Locate amplifier signal wire and twist red and white leads together
+Twist amplifier signal wires together with 3.5mm cable red and white leads
+Twist amplifier signal black wire with raw or black wire in 3.5mm cable
+Locate amplifier speaker wire and twist positive with speaker positive
+Locate amplifier speaker wire and twist negative with speaker negative
+Solder and electrical tape all signal wires
+Solder and electrical tape all speaker wires
+Attach pi GPIO to touchscreen GPIO
+Attach HDMI jumper to pi and touchscreen
+Attach USB microphone    
+Attach right angle type a to right angle micro USB to right side of power supply
+Tape both USB ports on power supply and install tightly to touchscreen
+Attach right angle micro USB to pi    
+Turn power supply off by holding button down for a few seconds
+Plug in amplifier to speaker
+Plug in amplifier to power supply    
+Tape amplifier to top of power supply leaving room for micro SD
+Electrical tape over side of battery pack to face pi
+Tape speaker to opposite side of power supply from amplifier
+ttach 4 1cm square double tape stacks at 4 corners roughly from pi CPU
+Attach battery pack to pi with double stacked tape
+Tape cellular device flat against touchscreen and close to power switch
+Attach right angle male type a to female type a to pi
+Attach right angle male type a to female type a to cellular device
+Secure any excess wiring with tape   
+Optional - connect small LED with resistor to gp21 and gnd
 
 **Model 1 Full-featured:**  
 
@@ -58,11 +58,6 @@ connect power assembly to adc sensor/amplifier
 attach batteries with heatsink cement/attach connector/attach batteries to pi  
 connect microusb connector and power assembly board leads to power board  
 attach amplifier upside down and over top power board/speaker opposite mic
-
-**Model 1 Basic components**  
-![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20161013_080556.JPG)
-**Model 1 Basic exploded view**  
-![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20161013_131853.JPG)
 
 **Model Zero:**  
 Tools:  
@@ -127,10 +122,10 @@ place power board wherever possible
 **Wiring notes:**  
 
 Direct battery to amplifier wiring:
-1. not optimal because amplifier does not get as much power  
-2. not optimal because triggers phantom power on bug  
-3. not optimal because may cause hardware failure on medium power board  
-4. not optimal because causes drain when powered off  
+not optimal because amplifier does not get as much power  
+not optimal because triggers phantom power on bug  
+not optimal because may cause hardware failure on medium power board  
+not optimal because causes drain when powered off  
 *direct to usb is not optimal either because it uses up an entire port  
 *one approach is to splice into the existing cable for the cellular device  
 *another approach is to backfeed power from the screen micro USB connector
@@ -141,13 +136,13 @@ Audio without the buzz:
 (this means dc power travels across the ac signal lines)  
 (transformer based isolators avoid this by changing signal ground potential)  
 (an optoisolator also works and is likely what real smart devices use)  
-1. use "smof" brand slimline isolator  
-2. take apart isolator casing  
-3. use angled usb cable in direction opposite ethernet  
-4. plug angled usb cable in bottom left usb port  
-5. attach isolator to bottom of angled usb cable
-6. attach right angle audio cable to isolator and pi
-7. attach amplifier to isolator with right angle audio cable
+use "smof" brand slimline isolator  
+take apart isolator casing  
+use angled usb cable in direction opposite ethernet  
+plug angled usb cable in bottom left usb port  
+attach isolator to bottom of angled usb cable
+attach right angle audio cable to isolator and pi
+attach amplifier to isolator with right angle audio cable
 
 **Flashlight module wide view** 
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20161123_112157.JPG)
