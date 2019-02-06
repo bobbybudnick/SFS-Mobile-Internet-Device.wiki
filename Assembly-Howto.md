@@ -1,44 +1,44 @@
 **Model 1 Basic:**  
 
-Individually charge lithium ion "cells" to 100% with test leads
-Optional - break the plastic side opposite the sim card on the e303 for more room
-Cut and strip all wires enough to twist together leaving enough length for errors
-Twist all positive "cell" leads together
-Twist all negative "cell" leads together
-Bond lithium polymer (flat) batteries with silicone base heat sink compound
-Twist positive power supply lead together with positive leads
-Twist negative power supply lead together with negative leads
-Twist female barrel plug positive lead together with positive leads
-Twist female barrel plug negative lead together with negative leads
-Locate amplifier power wire and twist negative together with negative leads
-Locate amplifier power wire and twist positive together with positive leads
-Solder and electrical tape all positive leads
-Solder and electrical tape all negative leads
-Locate amplifier signal wire and twist red and white leads together
-Twist amplifier signal wires together with 3.5mm cable red and white leads
-Twist amplifier signal black wire with raw or black wire in 3.5mm cable
-Locate amplifier speaker wire and twist positive with speaker positive
-Locate amplifier speaker wire and twist negative with speaker negative
-Solder and electrical tape all signal wires
-Solder and electrical tape all speaker wires
-Attach pi GPIO to touchscreen GPIO
-Attach HDMI jumper to pi and touchscreen
-Attach USB microphone    
-Attach right angle type a to right angle micro USB to right side of power supply
-Tape both USB ports on power supply and install tightly to touchscreen
-Attach right angle micro USB to pi    
-Turn power supply off by holding button down for a few seconds
-Plug in amplifier to speaker
-Plug in amplifier to power supply    
-Tape amplifier to top of power supply leaving room for micro SD
-Electrical tape over side of battery pack to face pi
-Tape speaker to opposite side of power supply from amplifier
-ttach 4 1cm square double tape stacks at 4 corners roughly from pi CPU
-Attach battery pack to pi with double stacked tape
-Tape cellular device flat against touchscreen and close to power switch
-Attach right angle male type a to female type a to pi
-Attach right angle male type a to female type a to cellular device
-Secure any excess wiring with tape   
+Individually charge lithium ion "cells" to 100% with test leads  
+Optional - break the plastic side opposite the sim card on the e303 for more room  
+Cut and strip all wires enough to twist together leaving enough length for errors  
+Twist all positive "cell" leads together  
+Twist all negative "cell" leads together  
+Bond lithium polymer (flat) batteries with silicone base heat sink compound  
+Twist positive power supply lead together with positive leads  
+Twist negative power supply lead together with negative leads  
+Twist female barrel plug positive lead together with positive leads  
+Twist female barrel plug negative lead together with negative leads  
+Locate amplifier power wire and twist negative together with negative leads  
+Locate amplifier power wire and twist positive together with positive leads  
+Solder and electrical tape all positive leads  
+Solder and electrical tape all negative leads  
+Locate amplifier signal wire and twist red and white leads together  
+Twist amplifier signal wires together with 3.5mm cable red and white leads  
+Twist amplifier signal black wire with raw or black wire in 3.5mm cable  
+Locate amplifier speaker wire and twist positive with speaker positive  
+Locate amplifier speaker wire and twist negative with speaker negative  
+Solder and electrical tape all signal wires  
+Solder and electrical tape all speaker wires  
+Attach pi GPIO to touchscreen GPIO  
+Attach HDMI jumper to pi and touchscreen  
+Attach USB microphone  
+Attach right angle type a to right angle micro USB to right side of power supply  
+Tape both USB ports on power supply and install tightly to touchscreen  
+Attach right angle micro USB to pi  
+Turn power supply off by holding button down for a few seconds  
+Plug in amplifier to speaker  
+Plug in amplifier to power supply  
+Tape amplifier to top of power supply leaving room for micro SD  
+Electrical tape over side of battery pack to face pi  
+Tape speaker to opposite side of power supply from amplifier  
+ttach 4 1cm square double tape stacks at 4 corners roughly from pi CPU  
+Attach battery pack to pi with double stacked tape  
+Tape cellular device flat against touchscreen and close to power switch  
+Attach right angle male type a to female type a to pi  
+Attach right angle male type a to female type a to cellular device  
+Secure any excess wiring with tape  
 Optional - connect small LED with resistor to gp21 and gnd
 
 **Model 1 Full-featured:**  
