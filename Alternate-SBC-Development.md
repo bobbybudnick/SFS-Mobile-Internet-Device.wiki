@@ -258,3 +258,29 @@ switching ground fails because it goes through hdmi
 power line (red wire) must be switched after bootup  
 the enumeration error remains at first but screen works after switch
 
+5" screen USB power issues  
+screen cuts out when cpu and cellular used heavily  
+cannot reproduce with external power  
+voltage drop at screen after switch is likely unacceptable  
+this is made worse by onboard amplifier  
+this is in no way a detriment to the USB power of the device  
+very few devices could tolerate such a long USB chain  
+possible fixes:  
+adjust screen brightness knob - need to take apart - not good  
+replace screen with 5" resistive - lacks amplifier - not good  
+wire screen power directly to power supply  
+/////  
+wiring proposal 1 - working  
+switch terminal 1 to power supply positive  
+switch terminal 2 to screen main positive  
+screen type a connector with disconnected positive  
+ground connections normal  
+the idea being that screen will take power direct from supply  
+/////  
+wiring proposal 2 - theorized  
+switch terminal 1 to power supply positive  
+switch terminal 2 to screen main and alternate positive  
+screen type a connector with disconnected positive  
+ground connections normal  
+the idea being that alternate connection could have less resistance
+
