@@ -236,6 +236,9 @@ wpa-passphrase mysecretpassphrase
 wpa-ssid Name_of_my_Wireless_AP  
 wireless-channel 11
 
+**What is the deal with alsa configuration?**  
+Like a virus, /var/lib/alsa/asound.state can be almost impossible to reset. The only way is to stop alsa, remove the file as root and then immediately emergency sync and reboot. Any settings read from any user's .asoundrc are put into this file. .asoundrc is usually read immediately. Though, sometimes speaker-test or a sound needs to be played to reset the configuration.
+
 **Fix for a very annoying old KDE 4 black screen problem?**  
 PROBLEM  
 Screensaver turns on when set to off  
