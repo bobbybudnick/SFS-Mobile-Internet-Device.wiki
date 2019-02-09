@@ -161,6 +161,9 @@ attach amplifier to isolator with right angle audio cable
 
 **Model 16:**  
 
+Please refer to the Alternate SBC development page if your screen suffers power brownouts:  
+https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Alternate-SBC-Development
+
 cut ethernet/usb mounting ears so board will lie more flat on screen  
 thermal tape attached to screen  
 board aligned 2cm from screen bottom left and just off left edge  
