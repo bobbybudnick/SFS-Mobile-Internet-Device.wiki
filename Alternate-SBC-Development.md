@@ -27,8 +27,6 @@ nano pi 2 - out of production
 
 nano pi s2 - in production/china post shipping
 
------
-
 The Odroid series of SBC boards were chosen based on many factors as will hopefully be evidenced in the notes here.
 
 -----
