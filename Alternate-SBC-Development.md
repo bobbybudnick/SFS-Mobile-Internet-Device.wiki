@@ -281,7 +281,6 @@ the idea being that alternate connection could have less resistance
 wiring proposal 3 - theorized  
 micro usb input may be fundamentally incompatible with usb devices  
 micro usb is worse than even one type a connector  
-thus it may be incompatible with any and every usb device  
 odroid c0 was better because it avoided micro usb  
 odroid c0 was worse because it used a weak onboard 5v regulator  
 with raspberry pi even direct 5v is irrelevant due to poor usb logic  
