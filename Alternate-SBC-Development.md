@@ -3,34 +3,29 @@ Phase 1
 
 Hardware revisions of the Raspberry Pi have stagnated compared to competitors.  In addition, there were a number of additional problems related to the interaction between the Pi and accessories:
 
-1. mystery linux restarts
-
-2. mystery xorg restarts
-
-3. cellular device Huawei 308 overheating/power draw/unreliability
-
-4. cellular device Huawei 303 unreliability
-
-5. SPI touch failure
-
-6. poor battery life
-
-7. overheating with Pi 3
+failures include:  
+mystery linux restarts  
+mystery xorg restarts  
+cellular device Huawei 308 overheating/power draw/unreliability  
+cellular device Huawei 303 unreliability  
+SPI touch failure  
+poor battery life  
+overheating with Pi 3
 
 -----
 
 A number of competitors were evaluated:
 
-1. Libre Board AML-S905X-CC (tested)  
+Libre Board AML-S905X-CC (tested)  
 no debian jessie images available  
 no vesa resolution support for 800x480
 
-2. wand pi (upcoming)  
+wand pi (upcoming)  
 previous boards supported freebsd
 
-3. nano pi 2 - out of production  
+nano pi 2 - out of production  
 
-4. nano pi s2 - in production/china post shipping
+nano pi s2 - in production/china post shipping
 
 -----
 
@@ -268,9 +263,8 @@ very few devices could tolerate such a long USB chain
 possible fixes:  
 adjust screen brightness knob - need to take apart - not good  
 replace screen with 5" resistive - lacks amplifier - not good  
-wire screen power directly to power supply  
 /////  
-wiring proposal 1 - implemented  
+wiring proposal 1 - implemented - failure  
 switch terminal 1 to power supply positive  
 switch terminal 2 to screen main positive  
 screen type a connector with disconnected positive  
