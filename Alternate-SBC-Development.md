@@ -282,7 +282,7 @@ switch terminal 1 to power supply positive
 switch terminal 2 to screen main and alternate positive  
 screen type a connector with disconnected positive  
 ground connections normal  
-the idea being that alternate connection could have less resistance
+the idea being that alternate connection could have less resistance  
 /////  
 wiring proposal 3 - theorized  
 micro usb input may be fundamentally incompatible with usb devices  
