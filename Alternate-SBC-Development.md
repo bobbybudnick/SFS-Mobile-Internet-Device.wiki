@@ -276,7 +276,7 @@ use odroid c0, odroid c2 or lattepanda with direct 5v connection
 36 awg - 0.127mm  
 24 awg - 0.508mm  
 huge difference in wire gauge size  
-voltage drop at 3.7 volts and 2 amps  
+voltage drop at 3.7 volts and 2 amps on 1 foot cable length
 36:  
 Voltage drop: 1.66  
 Voltage drop percentage: 44.85%  
