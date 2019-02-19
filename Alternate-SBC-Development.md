@@ -270,7 +270,7 @@ adjust screen brightness knob - need to take apart - not good
 replace screen with 5" resistive - lacks amplifier - not good  
 wire screen power directly to power supply  
 /////  
-wiring proposal 1 - working  
+wiring proposal 1 - implemented  
 switch terminal 1 to power supply positive  
 switch terminal 2 to screen main positive  
 screen type a connector with disconnected positive  
@@ -283,4 +283,30 @@ switch terminal 2 to screen main and alternate positive
 screen type a connector with disconnected positive  
 ground connections normal  
 the idea being that alternate connection could have less resistance
+/////  
+wiring proposal 3 - theorized  
+micro usb input may be fundamentally incompatible with usb devices  
+micro usb is worse than even one type a connector  
+thus it may be incompatible with any and every usb device  
+odroid c0 was better because it avoided micro usb  
+odroid c0 was worse because it used a weak onboard 5v regulator  
+with raspberry pi even direct 5v is irrelevant due to poor usb logic  
+use odroid c0, odroid c2 or lattepanda with direct 5v connection  
+36 awg - standard jumper wire gauge  
+32 awg??? - gauge of cable connected to micro usb connected to lattepanda  
+24 awg - best/maximum possible jumper wire gauge  
+36 awg - 0.127mm  
+24 awg - 0.508mm  
+huge difference in wire gauge size  
+voltage drop at 3.7 volts and 2 amps  
+36:  
+Voltage drop: 1.66  
+Voltage drop percentage: 44.85%  
+Voltage at the end: 2.04  
+24:  
+Voltage drop: 0.10  
+Voltage drop percentage: 2.78%  
+Voltage at the end: 3.6  
+hardware 1: premade 24 awg jumper cable soldered to type a  
+hardware 2: female dupont pin crimped to 24 awg cable soldered to type a
 
