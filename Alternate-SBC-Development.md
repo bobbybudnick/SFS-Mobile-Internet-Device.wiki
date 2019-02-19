@@ -172,7 +172,6 @@ those that do use large gauge wires/circuit boards/voltage boosts
 Specific model 15 issues  
 problem: voltage drop with battery connector  
 problem: voltage drop with barrel connector only  
-problem: fundamental system limitations on usb  
 problem: hub may be heavily contributing to voltage drop  
 problem: soldering straight to power gpio is tedious  
 problem: soldering straight to power gpio is unreliable  
