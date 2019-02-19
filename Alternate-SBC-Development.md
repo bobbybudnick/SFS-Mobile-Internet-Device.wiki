@@ -170,17 +170,17 @@ this is a situation many computers probably cannot tolerate
 those that do use large gauge wires/circuit boards/voltage boosts
 
 Specific model 15 issues  
-problem: voltage drop with battery connector  
-problem: voltage drop with barrel connector only  
-problem: hub may be heavily contributing to voltage drop  
-problem: soldering straight to power gpio is tedious  
-problem: soldering straight to power gpio is unreliable  
-problem: power switch will need to be added with gpio  
-problem: soldering hub and screen to board is tedious  
-problem: entire design is only 1cm thinner than pi size  
-problem: entire design is fairly wide for a 5" screen  
-problem: usb low voltage failure with 340 when connecting  
-problem: e303 unreliability
+voltage drop with battery connector  
+voltage drop with barrel connector only  
+hub may be heavily contributing to voltage drop  
+soldering straight to power gpio is tedious  
+soldering straight to power gpio is unreliable  
+power switch will need to be added with gpio  
+soldering hub and screen to board is tedious  
+entire design is only 1cm thinner than pi size  
+entire design is fairly wide for a 5" screen  
+usb brownout with 340 when connecting  
+e303 unreliability
 
 -----
 
