@@ -169,8 +169,6 @@ the other bus is connected to another large device
 this is a situation many computers probably cannot tolerate  
 those that do use large gauge wires/circuit boards/voltage boosts
 
------
-
 Specific model 15 issues  
 problem: voltage drop with battery connector  
 problem: voltage drop with barrel connector only  
@@ -187,6 +185,23 @@ problem: e303 unreliability
 
 -----
 
+A number of competitors were evaluated:
+
+up board  
+
+untested arm boards - no odroid c2 because awkward sd location
+
+The Lattepanda (original) series of SBC boards were chosen based on many factors as will hopefully be evidenced in the notes here.
+
+-----
+
+How do smartphone manufacturers make devices so thin and reliable?  
+the overall power footprint for the device is smaller  
+everything is on a single board and traces are better than wires  
+furthermore the distances between critical components are shorter
+
+-----
+
 The ARM dilemma  
 failure - USB implementation  
 failure - power usage  
@@ -198,29 +213,6 @@ typical x86 sbc cost - $100
 average us rent - $1400/month  
 Controversial conclusion:  
 ARM systems have no value unless you are near homeless
-
------
-
-how do smartphone manufacturers make devices so thin and reliable?  
-the overall power footprint for the device is smaller  
-everything is on a single board and traces are better than wires  
-furthermore the distances between critical components are shorter
-
------
-
-where do we go from here - a wasteland of failed parts and broken dreams?  
-a pi size device would be good because we know we can build off of it  
-a pi size device also has the potential for strong usb connections  
-we also know that pi size devices have higher power requirements  
-if we have to deal with higher power than we should consider x86  
-we should also consider using hdmi audio or waveshare 4.3" with same
-
------
-
-chosen device - lattepanda (original)  
-alternatives:  
-up board  
-untested arm boards - no odroid c2 because awkward sd location
 
 -----
 
