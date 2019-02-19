@@ -160,14 +160,9 @@ for keyboard with usb audio/microphone/screen/cellular
 Phase 2
 -----
 
-pursuit of thinness and new wave failure  
-e303 too unreliable - could be due to voltage drops also  
-usb low voltage failure with 340 when connecting  
-this points to power delivery failures with c0
+Pursuit of Thinness and New Wave failure
 
------
-
-General design issues  
+General model 15 issues  
 fundamentally the problem relates to voltage drop  
 the external unpowered hub is connected to a large device  
 the other bus is connected to another large device  
@@ -176,7 +171,7 @@ those that do use large gauge wires/circuit boards/voltage boosts
 
 -----
 
-Model 15 design issues  
+Specific model 15 issues  
 problem: voltage drop with battery connector  
 problem: voltage drop with barrel connector only  
 problem: fundamental system limitations on usb  
@@ -186,7 +181,9 @@ problem: soldering straight to power gpio is unreliable
 problem: power switch will need to be added with gpio  
 problem: soldering hub and screen to board is tedious  
 problem: entire design is only 1cm thinner than pi size  
-problem: entire design is fairly wide for a 5" screen
+problem: entire design is fairly wide for a 5" screen  
+problem: usb low voltage failure with 340 when connecting  
+problem: e303 unreliability
 
 -----
 
