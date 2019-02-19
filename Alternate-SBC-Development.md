@@ -279,7 +279,6 @@ ground connections normal
 the idea being that alternate connection could have less resistance  
 /////  
 wiring proposal 3 - theorized  
-micro usb input may be fundamentally incompatible with usb devices  
 micro usb is worse than even one type a connector  
 odroid c0 was better because it avoided micro usb  
 odroid c0 was worse because it used a weak onboard 5v regulator  
