@@ -287,6 +287,8 @@ Voltage drop percentage: 2.78%
 Voltage at the end: 3.6  
 hardware 1: premade 24 awg jumper cable soldered to type a  
 hardware 2: female dupont pin crimped to 24 awg cable soldered to type a  
+usb 3.0 cable may have better conductors  
+many type a connectors have small gauge wire  
+many type a connectors use aluminum which is 60% as conductive  
 connect directly to 5v power pins  
-should be no need for any additional power wiring
-
+should only need screen power switch - try without power switch
