@@ -159,31 +159,6 @@ attach amplifier to isolator with right angle audio cable
 **Power assembly wiring diagram** 
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/POWER_ASSEMBLY_WIRING.jpg)
 
-**Model 16:**  
-
-Please refer to the development page if your screen suffers power brownouts:  
-https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Alternate-SBC-Development
-
-set screen volume to max  
-cut ethernet/usb mounting ears so board will lie more flat on screen  
-thermal tape attached to screen  
-board aligned 2cm from screen bottom left and just off left edge  
-mini zip ties between board and screen mounting holes  
-3d printed platform taped above screen buttons for battery  
-3x18650 batteries soldered to power supply and charge connector  
-3x18650 batteries in parallel attached to platform  
-power supply taped to board away from main heatsink  
-charge connector zip tied to upper left screen ear  
-cellular device on top of battery flush with screen edge  
-screen audio connector trimmed to fit standard jst connector  
-connect jst connector on inside pins with red inside  
-jst connector lightly superglued in place  
-mini speaker soldered to jst connector  
-switched micro usb to right angle connected to screen and upper usb2  
-type a to right angle connected to microphone/hub and lower usb2  
-type a to left angle connected to cellular device on usb3  
-mini speaker taped to screen microusb connector  
-
 **parallel 3x18650 battery pack:**  
   
 cut 3x6 inch lengths of 18 gauge speaker wire  
