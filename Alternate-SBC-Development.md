@@ -308,7 +308,7 @@ Voltage drop: 0.10
 Voltage drop percentage: 2.78%  
 Voltage at the end: 3.6  
 hardware 1: premade 24 awg jumper cable soldered to type a  
-hardware 2: female dupont pin crimped to 24 awg cable soldered to type a
+hardware 2: female dupont pin crimped to 24 awg cable soldered to type a  
 connect directly to 5v power pins  
 should be no need for any additional power wiring
 
