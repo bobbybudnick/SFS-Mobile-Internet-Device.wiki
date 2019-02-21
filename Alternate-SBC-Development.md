@@ -239,3 +239,43 @@ switching ground fails because it goes through hdmi
 power line (red wire) must be switched after bootup  
 the enumeration error remains at first but screen works after switch
 
+New Device Proposal
+-----
+
+summary:
+model 15 unreliable because 1 amp regulator overloaded around 1.3 amp
+a single mini power supply would have no problem with this load
+model 16 branched off but these are "what if" plans in vein of model 15
+
+-----
+
+advantages:
+thinner
+more efficient
+less hot
+
+-----
+
+proposed build improvements:
+the sbc could be oriented with the hdmi connector at top to reduce width
+the sbc could also forgo i2s audio and use hdmi sound
+the cellular device could be mounted closer in with more reliable power
+
+-----
+
+using the odroid c0 a number of negatives would arise:
+having to maintain a kde4 and a kde5 codebase simultaneously
+going back to manual soldering of power and usb pins     
+going back to usb logic unknowns
+going back to a slower speed processor
+going back to 1gb ram
+forgoing of battery monitoring
+
+-----
+
+wishlist items:
+no usb connectors as the odroid c0
+2gb ram
+powerful and easy to use battery charging
+working power management
+
