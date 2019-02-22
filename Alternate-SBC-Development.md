@@ -157,6 +157,60 @@ usb otg
 can be used as 5th usb port  
 for keyboard with usb audio/microphone/screen/cellular
 
+-----
+
+Power usage figures
+
+C2 power audit with 5 inch screen (amps)  
+.90 light on with keyboard  
+.85 light on without keyboard  
+.68 light off without keyboard  
+.72 light on with keyboard no jumper  
+.67 light on without keyboard no jumper  
+.51 light off without keyboard no jumper  
+.74 light on with keyboard no jumper mic  
+.80 light on with keyboard no jumper mic cellular no sim  
+.85 light on with keyboard no jumper mic cellular no sim audio  
+the following with keyboard, cellular, microphone, USB audio, screen:  
+the following also with ethernet disabled, added amplifier, full CPU:  
+.87 connected and idle screen on  
+1.02 connected and transmitting screen on  
+.71 connected and idle screen off  
+.87 connected and transmitting screen off  
+1.46 peak loading kde transmitting screen on  
+disabling ethernet only saves 30-40ma so barely worth it  
+underclocking CPU only saves 10ma so not worth it
+
+C0 power audit with 5 inch screen (amps)  
+.20 idle  
+.24 idle with hub  
+.29 idle with hub/keyboard  
+.30 idle with hub/keyboard/amplifier  
+.68 idle with hub/keyboard/screen on  
+.78 idle with hub/keyboard/screen on/cellular on/conservative  
+.56 idle with hub/keyboard/screen on/cellular on/conservative/hdmi off  
+.41 idle with hub/keyboard/screen off/cellular on/conservative/hdmi off  
+.36 idle with hub/no keyboard/screen off/cellular on/conservative/hdmi off  
+3800/360 = ~10.5 hours
+
+C0 power audit with 5 inch capacitive screen (amps)  
+no power usage change with hardware color controls  
+xrandr brightness control cannot work because framebuffer driver lacks randr support  
+xbacklight requires randr support also  
+.76 idle with hub/keyboard/screen on  
+.77 idle with hub/keyboard/screen on/cellular on  
+.46 idle with hub/keyboard/screen on/cellular on/locked/screen off  
+.41 idle with hub/no keyboard/screen on/cellular on/locked/screen off  
+3800/410=~9.25 hours
+
+C0 power audit with 7 inch screen (amps)  
+1.06 idle screen on cellular off performance  
+1.00 idle screen on cellular off conservative  
+0.81 idle screen off cellular off conservative  
+0.85 idle hdmi off cellular on conservative no battery  
+0.37 idle hdmi off cellular on conservative no battery backlight off  
+0.33 idle hdmi off cellular on conservative no battery backlight off no keyboard
+
 Phase 2
 -----
 
@@ -238,6 +292,47 @@ it works on arm because they start data and power at once
 switching ground fails because it goes through hdmi  
 power line (red wire) must be switched after bootup  
 the enumeration error remains at first but screen works after switch
+
+-----
+
+Power usage figures
+
+device testing  
+.2 amps cellular physical disconnect/screen off/shutdown  
+1.28 amps cellular physical disconnect/screen on/performance  
+1.7 amps idle cellular data/screen on/performance (313)???  
+1.75 amps in call (313)???  
+test usage cellular data/screen off/powersave (sleep mode)???  
+test usage cellular physical disconnect/idling/screen off/powersave (manually enabled)
+
+308 testing  
+device may get hot enough to affect operation in a pocket  
+indicative of how much power it uses  
+may use an early inefficient chipset  
+2.1 amps usage idling and 2.25+ while in a call  
+linphone performance is abysmal  
+cellular extender on: bandwidth consistently good, latency sometimes bad  
+cellular extender off: latency still the same  
+cellular extender reset: latency still the same  
+all antenna testing failed  
+in this area this 3g device does not have good latency
+
+e303 testing  
+was barely able to connect under same conditions  
+somewhat worse latency with a consistent .3 connection in linphone  
+minimal extra power usage  
+in this area this 3g device does not have good latency or performance
+
+313 testing  
+perfect linphone performance with consistent 4.7 connection  
+.45 amps used  
+miracle device
+
+-----
+
+future improvements  
+remove shields and install heatsinks  
+try adafruit powerboost x 2 power supply
 
 New Device Proposal
 -----
