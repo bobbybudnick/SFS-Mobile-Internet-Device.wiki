@@ -321,7 +321,12 @@ e303 testing
 was barely able to connect under same conditions  
 somewhat worse latency with a consistent .3 connection in linphone  
 minimal extra power usage  
-in this area this 3g device does not have good latency or performance
+main device was unusable during most testing  
+yet the main device has maintained a perfect connection before with e303  
+yet the backup device connection is perfect as well  
+this demonstrates performance is highly variable  
+at other sites the performance has been great or terrible  
+the takeaway is that if you want something absolutely reliable this is not it
 
 313 testing  
 perfect linphone performance with consistent 4.7 connection  
