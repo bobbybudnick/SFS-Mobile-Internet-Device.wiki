@@ -335,9 +335,10 @@ miracle device
 
 -----
 
-future improvements  
+future improvements - 1 brief black flash was noticed in testing  
 remove shields and install heatsinks  
-try adafruit powerboost x 2 power supply
+try adafruit powerboost x 2 power supply  
+try yeeco medium x 1 power supply
 
 New Device Proposal
 -----
