@@ -315,7 +315,8 @@ cellular extender on: bandwidth consistently good, latency sometimes bad
 cellular extender off: latency still the same  
 cellular extender reset: latency still the same  
 all antenna testing failed  
-in this area this 3g device does not have good latency
+in this area this device does not have good latency  
+summary: reliable/high power/high latency
 
 e303 testing  
 was barely able to connect under same conditions  
@@ -326,12 +327,13 @@ yet the main device has maintained a perfect connection before with e303
 yet the backup device connection is perfect as well  
 this demonstrates performance is highly variable  
 at other sites the performance has been great or terrible  
-the takeaway is that if you want something absolutely reliable this is not it
+summary: unreliable/low power/high latency
 
 313 testing  
 perfect linphone performance with consistent 4.7 connection  
 .45 amps used  
-miracle device
+miracle device  
+summary: reliable/low power/low latency
 
 New Device Proposal
 -----
