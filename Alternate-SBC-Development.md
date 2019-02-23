@@ -298,16 +298,16 @@ the enumeration error remains at first but screen works after switch
 Power usage figures
 
 device testing  
+all figures with 50-200ma usage hub and wireless keyboard plugged in  
 .2 amps cellular physical disconnect/screen off/shutdown  
 1.28 amps cellular physical disconnect/screen on/performance  
-1.7 amps idle cellular data/screen on/performance (313)???  
-1.75 amps in call (313)???  
-test usage cellular data/screen off/powersave (sleep mode)???  
-test usage cellular physical disconnect/idling/screen off/powersave (manually enabled)
+1.80-1.85 amps idle cellular data/screen on/performance (313)  
+1.85-1.90 amps in call (313)  
+1.05-1.10 amps cellular data/screen off/powersave (sleep mode)  
+.60 amps idling/cellular physical disconnect/screen off/powersave (manually enabled)
 
 308 testing  
 device may get hot enough to affect operation in a pocket  
-indicative of how much power it uses  
 may use an early inefficient chipset  
 2.1 amps usage idling and 2.25+ while in a call  
 linphone performance is abysmal  
@@ -360,12 +360,13 @@ the cellular device could be mounted closer in with more reliable power
 -----
 
 using the odroid c0 a number of negatives would arise:  
-having to maintain a kde4 and a kde5 codebase simultaneously  
+going back to kde 4  
 going back to manual soldering of power and usb pins  
 going back to usb logic unknowns  
 going back to a slower speed processor  
 going back to 1gb ram  
-forgoing of battery monitoring
+(battery input adc still works in parallel with external supply)  
+(should not charge because testing shows this works from connector only)
 
 -----
 
