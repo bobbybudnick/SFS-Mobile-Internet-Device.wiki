@@ -169,7 +169,7 @@ secure connectors flush with battery sides with tape and glue
 attach positive leads together  
 attach negative leads together
 
-**Model 16 build instructions:**  
+**Model 16:**  
 
 screen volume to max  
 ethernet/usb mounting ears cut so board will lie more flat on screen  
