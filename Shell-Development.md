@@ -16,3 +16,15 @@ add notches
 move button access hole towards tail 15mm  
 add sleep switch access hole
 
+Device thickness audit  
+model 1 (historical) - 1.25 inch  
+model 9 - 1 inch  
+model 9b - 1.25 inch  
+model zero - .75 inch  
+model 11 - 1.5 inch  
+model 12 - 1 inch  
+model 13 - .6 inch  
+model 14 - .7 inch  
+model 15 - .8 inch  
+model 16 - 1.5 inch
+
