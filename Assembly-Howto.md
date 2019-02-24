@@ -169,3 +169,27 @@ secure connectors flush with battery sides with tape and glue
 attach positive leads together  
 attach negative leads together
 
+**Model 16 build instructions:**  
+
+screen volume to max  
+ethernet/usb mounting ears cut so board will lie more flat on screen  
+thermal tape attached to screen  
+board aligned 2cm from screen bottom left and just off left edge  
+mini zip ties between board and screen mounting holes  
+3d printed platform taped above screen buttons for battery  
+3 x 18650 batteries soldered to power supply and charge connector  
+3 x 18650 batteries attached to platform  
+2 x power supply taped to board away from main heatsink  
+main power cable plugged into power supply and attached to power pins  
+charge connector zip tied to upper left screen ear  
+cellular device on top of battery flush with screen edge  
+screen audio connector trimmed to fit standard jst connector  
+connect jst connector on inside pins with red inside  
+jst connector lightly superglued in place  
+mini speaker soldered to jst connector  
+switched micro usb to right angle connected to screen and upper usb2  
+tape screen switch on top of type a connector at top of device  
+right angle to straight type a connected to microphone/hub and lower usb2  
+right angle to right angle type a connected to cellular device on usb3  
+mini speaker taped to screen microusb connector
+
