@@ -345,28 +345,12 @@ model 16 branched off but these are "what if" plans in vein of model 15
 
 -----
 
-advantages:  
-thinner  
-more efficient  
-less hot
-
------
-
-proposed build improvements:  
-the sbc could be oriented with the hdmi connector at top to reduce width  
-the sbc could also forgo i2s audio and use hdmi sound  
-the cellular device could be mounted closer in with more reliable power
-
------
-
 using the odroid c0 a number of negatives would arise:  
 going back to kde 4  
 going back to manual soldering of power and usb pins  
 going back to usb logic unknowns  
 going back to a slower speed processor  
 going back to 1gb ram  
-(battery input adc still works in parallel with external supply)  
-(should not charge because testing shows this works from connector only)
 
 -----
 
