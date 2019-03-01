@@ -335,28 +335,3 @@ perfect linphone performance with consistent 4.7 connection
 miracle device  
 summary: reliable/low power/low latency
 
-New Device Proposal
------
-
-summary:  
-model 15 unreliable because 1 amp regulator overloaded around 1.3 amp  
-a single mini power supply would have no problem with this load  
-model 16 branched off but these are "what if" plans in vein of model 15
-
------
-
-using the odroid c0 a number of negatives would arise:  
-going back to kde 4  
-going back to manual soldering of power and usb pins  
-going back to usb logic unknowns  
-going back to a slower speed processor  
-going back to 1gb ram  
-
------
-
-wishlist items:  
-no usb connectors as the odroid c0  
-2gb ram  
-powerful and easy to use battery charging  
-working power management
-
