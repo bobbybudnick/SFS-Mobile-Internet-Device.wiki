@@ -5,6 +5,10 @@ This page tracks development of the shell, or first layer plastic case around th
 New shell and printer  
 Instone 3D Inventer Pro
 
+Slic3r tips  
+rotate 90 degrees for device shells  
+change support to rectilinear for easier removal
+
 Model Files:  
 https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/Shell-3-3.stl
 
