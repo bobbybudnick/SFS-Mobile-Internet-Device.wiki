@@ -10,9 +10,9 @@ rotate 90 degrees for device shells
 change support to rectilinear for easier removal
 
 Model Files:  
-https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/Shell-3-3.stl
+Model 16 - https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/Shell-3-3.stl
 
-Changelog:  
+Model 16 Changelog:  
 original design  
 /////  
 add notches  
