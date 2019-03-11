@@ -367,6 +367,32 @@ working power management - fulfilled by Odroid c0
 
 -----
 
+lock screen/sleep mode ideas evaluated
+
+conventional  
+no switch used  
+sleep/lock and slow down cpu after gesture  
+only negative is that capacitive screen will not sleep without switch
+
+historical  
+use built in screen switch  
+speed cpu up only when web browser running - cannot detect switch  
+only negative is that screen still picks up touch input
+
+current  
+use custom made switch  
+slow down cpu when switch is off - can detect custom switch  
+only negative is that audio does not work when sleeping  
+
+for model 16 current technique is required because of usb quirk
+
+for model 17 historical is best because of single action/no wiring
+
+How does a regular smartphone sleep function work?  
+It works most like the "current" method described here but with a momentary type switch instead of an on/off type switch.  The momentary switch sends a signal to the microcontroller that handles power management and various devices are switched to a low power state.  This has the additional benefit of not having to put the audio amplifier to sleep so notifications will come through as expected.
+
+-----
+
 design imperatives for model 17  
 cellular device must sit at edge because of offset connector  
 cellular device has no room at top  
