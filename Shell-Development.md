@@ -15,7 +15,12 @@ colored tape can be used to match the filament color and fill in gaps
 for better cellular performance/cooling the bottom can be left untaped
 
 Model Files:  
-Model 16 - https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/Shell-3-3.stl
+Model 16:  
+https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/Shell-3-3.stl  
+Model 17 alternate (unfinished):  
+https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/Shell-4-2.stl  
+Model 17:  
+https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/Shell-5-3.stl
 
 Model 16 Changelog:  
 original design  
@@ -24,6 +29,26 @@ add notches
 /////  
 move button access hole towards tail 15mm  
 add sleep switch access hole
+
+Model 17 Changelog:  
+/////  
+original  
+/////  
+move microphone hole to bottom 1cm  
+increase width 5mm  
+/////  
+increase wing size from 6mm to 10mm  
+increase length from 170.5mm to 175mm
+
+Model 17 Alternate Changelog:  
+/////  
+original  
+/////  
+power connector space increased by 10mm  
+right usb connector space increased by 5mm  
+left usb connector space opened 30 to 45mm from bottom  
+length increased 5mm  
+width increased 5mm
 
 Device thickness audit  
 model 1 (historical) - 1.25 inch  
