@@ -196,6 +196,7 @@ mini speaker taped to screen microusb connector
 
 **Model 17:**
 
+screen volume to max  
 solder secondary power supply to battery wires  
 solder charge connector to battery wires  
 solder mini jst connector to battery wires  
@@ -214,3 +215,4 @@ attach right angle micro usb from power supply to screen power
 solder speaker wires to normal jst connector  
 attach speaker jst connector to screen innermost pins  
 attach speaker to screen micro usb cable
+
