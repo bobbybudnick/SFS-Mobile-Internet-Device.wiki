@@ -1,6 +1,10 @@
 <center><table>
 <tr>
-<td><img src=https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WELCOME_KDE_SMALL_1.jpg></td>
+<td>
+This is a test.
+This is a test.
+This is a test.
+</td>
 <td><img src=https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20161006_074420.JPG></td>
 </tr>
 </table></center>
