@@ -28,7 +28,8 @@ When compared to a typical mobile device:
 +True multitasking  
 +Fully customizable  
 
-**Resurrection - models 16 and 17 pictured** 
+**Resurrection - models 16 and 17 pictured:** 
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20190311_135925.JPG)
 
 Model 16 could be described as powerful and raw.  It is faster, easier to build, highly compatible and has more potential for expansion and modification. It is also thick, heavy, hot, inefficient and rough around the edges.  
 Model 17 could be described as sleek and refined.  It is smart, thin, cool running and efficient like a modern mobile device. It is also purpose built with little room in the design for error or elaboration.
