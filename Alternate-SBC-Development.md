@@ -339,17 +339,17 @@ Phase 3
 Recognizing the advantages and continued utility of model 16.  
 All the while trying to find contemporary usefulness in past designs.
 
-summary hypothesis  
+Summary hypothesis  
 model 15 unreliable because 1 amp regulator overloaded around 1.3 amp  
 a single mini power supply would have no problem with this load  
 model 16 branched off but these are "what if" plans in vein of model 15
 
-summary conclusion  
+Summary conclusion  
 unreliability had more to do with internal power distribution and soldering  
 power can be direct wired from a secondary power supply to components  
 instead of running power through sbc we run power around it
 
-odroid c0 disadvantages  
+Odroid c0 disadvantages  
 going back to kde 4  
 going back to manual soldering of power and usb pins  
 going back to usb logic unknowns  
@@ -367,7 +367,7 @@ working power management - fulfilled by Odroid c0
 
 -----
 
-lock screen/sleep mode ideas evaluated
+Lock screen/sleep mode ideas evaluated
 
 conventional  
 no switch used  
@@ -384,16 +384,16 @@ use custom made switch
 slow down cpu when switch is off - can detect custom switch  
 only negative is that audio does not work when sleeping  
 
-for model 16 current technique is required because of usb quirk
+model 16 - current technique is required because of usb quirk
 
-for model 17 historical is best because of single action/no wiring
+model 17 - historical is best because of single action/no wiring
 
 How does a regular smartphone sleep function work?  
 It works most like the "current" method described here but with a momentary type switch instead of an on/off type switch.  The momentary switch sends a signal to the microcontroller that handles power management and various devices are switched to a low power state.  This has the additional benefit of not having to put the audio amplifier to sleep so notifications will come through as expected.
 
 -----
 
-design imperatives for model 17  
+Design imperatives for model 17  
 cellular device must sit at edge because of offset connector  
 cellular device has no room at top  
 cellular device turned vertically sticks out 3cm at bottom  
@@ -409,7 +409,7 @@ battery vertical is past tabs 1cm on left
 thus height has been traded for width  
 less height gives the device more standard proportions
 
-model 17 vs model 17 alternate compared  
+Model 17 vs model 17 alternate compared  
 (-) loss of rounded corners  
 (-) 15mm more width  
 (-) headphone connector no longer exposed  
@@ -437,7 +437,7 @@ idc ribbon, floppy power, or jmt sm can be used for pin headers
 
 -----
 
-sierra 313 tips  
+Sierra 313 tips  
 urb enqueue had been killed - may be red herring  
 solid blue power - no computer connection  
 flashing orange power - invalid sim or defective device  
