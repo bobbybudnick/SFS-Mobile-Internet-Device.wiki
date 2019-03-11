@@ -9,6 +9,11 @@ Slic3r tips
 rotate 90 degrees for device shells  
 change support to rectilinear for easier removal
 
+Finishing tips  
+carefully slide the device into the shell  
+colored tape can be used to match the filament color and fill in gaps  
+for better cellular performance/cooling the bottom can be left untaped
+
 Model Files:  
 Model 16 - https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/Shell-3-3.stl
 
