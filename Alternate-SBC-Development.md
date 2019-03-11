@@ -342,8 +342,8 @@ All the while trying to find contemporary usefulness in past designs.
 summary hypothesis  
 model 15 unreliable because 1 amp regulator overloaded around 1.3 amp  
 a single mini power supply would have no problem with this load  
-model 16 branched off but these are "what if" plans in vein of model 15  
-/////  
+model 16 branched off but these are "what if" plans in vein of model 15
+
 summary conclusion  
 unreliability had more to do with internal power distribution and soldering  
 power can be direct wired from a secondary power supply to components  
@@ -411,9 +411,9 @@ idc ribbon, floppy power, or jmt sm can be used for pin headers
 
 -----
 
-sierra 313 tips
-urb enqueue had been killed - may be red herring
-solid blue power - no computer connection
-flashing orange power - invalid sim or defective device
+sierra 313 tips  
+urb enqueue had been killed - may be red herring  
+solid blue power - no computer connection  
+flashing orange power - invalid sim or defective device  
 flashing/solid blue data (3g) - choose 4g in windows application
 
