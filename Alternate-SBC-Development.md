@@ -269,9 +269,7 @@ ARM systems have no value unless you are near homeless
 
 -----
 
-Lattepanda (original) tips
-
-bios level issues  
+Lattepanda (original) tips 
 remove windows to make troubleshooting easier  
 lower usb 2 port causes bios 9c error with screen  
 usb 3 port causes bios 9c error with screen  
@@ -334,4 +332,88 @@ perfect linphone performance with consistent 4.7 connection
 .45 amps used  
 miracle device  
 summary: reliable/low power/low latency
+
+Phase 3
+-----
+
+Recognizing the advantages and continued utility of model 16.  
+All the while trying to find contemporary usefulness in past designs.
+
+summary hypothesis  
+model 15 unreliable because 1 amp regulator overloaded around 1.3 amp  
+a single mini power supply would have no problem with this load  
+model 16 branched off but these are "what if" plans in vein of model 15  
+/////  
+summary conclusion  
+unreliability had more to do with internal power distribution and soldering  
+power can be direct wired from a secondary power supply to components  
+instead of running power through sbc we run power around it
+
+odroid c0 disadvantages  
+going back to kde 4  
+going back to manual soldering of power and usb pins  
+going back to usb logic unknowns  
+going back to a slower speed processor  
+going back to 1gb ram
+
+-----  
+
+No competitor devices were available that met the redesign requirements.
+
+no usb connectors - fulfilled by Odroid c0  
+powerful and easy to use battery charging - fulfilled by Odroid c0  
+working power management - fulfilled by Odroid c0  
+2gb ram - unfulfilled
+
+-----
+
+design imperatives for model 17  
+cellular device must sit at edge because of offset connector  
+cellular device has no room at top  
+cellular device turned vertically sticks out 3cm at bottom  
+battery will increase device width regardless  
+cellular device has no room on sides because of battery  
+horizontal at bottom allows for some device to be covered  
+uncovered part of device includes usb connector  
+usb connector can drop and tuck around screen microusb  
+battery sideways is past tabs 1mm each side  
+battery sideways causes cellular device to stick out 3cm  
+battery vertical causes cellular device to stick out 2cm  
+battery vertical is past tabs 1cm on left  
+thus height has been traded for width  
+less height gives the device more standard proportions
+
+model 17 vs model 17 alternate compared  
+(-) loss of rounded corners  
+(-) 15mm more width  
+(-) headphone connector no longer exposed  
+() possibly direct soldering required instead of pin headers:  
+stacked pin headers may or may not be too high  
+(+) 1cm less length  
+(+) built in charge connector exposed  
+(+) less conspicuous openings  
+(+) internal space freed up  
+() depth similar despite 2 batteries:  
+Whether this is due to intrinsic design or attention to detail is unknown
+
+-----
+
+Odroid c0 tips  
+old (secondary power supply wired to sbc and screen):  
+onboard 5v regulator still works in parallel with secondary power supply  
+device starts up as soon as power is applied to power pins  
+to startup from shutdown cycle usb connector and power switch  
+new (secondary power supply wired to screen only):  
+onboard battery input adc still works in parallel with secondary supply  
+onboard charge connector/circuitry still works as secondary usb charger  
+parasitic current is .18 amps from screen/secondary power supply  
+idc ribbon, floppy power, or jmt sm can be used for pin headers
+
+-----
+
+sierra 313 tips
+urb enqueue had been killed - may be red herring
+solid blue power - no computer connection
+flashing orange power - invalid sim or defective device
+flashing/solid blue data (3g) - choose 4g in windows application
 
