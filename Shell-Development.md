@@ -30,16 +30,6 @@ add notches
 move button access hole towards tail 15mm  
 add sleep switch access hole
 
-Model 17 Changelog:  
-/////  
-original  
-/////  
-move microphone hole to bottom 1cm  
-increase width 5mm  
-/////  
-increase wing size from 6mm to 10mm  
-increase length from 170.5mm to 175mm
-
 Model 17 Alternate Changelog:  
 /////  
 original  
@@ -49,6 +39,16 @@ right usb connector space increased by 5mm
 left usb connector space opened 30 to 45mm from bottom  
 length increased 5mm  
 width increased 5mm
+
+Model 17 Changelog:  
+/////  
+original  
+/////  
+move microphone hole to bottom 1cm  
+increase width 5mm  
+/////  
+increase wing size from 6mm to 10mm  
+increase length from 170.5mm to 175mm
 
 Device thickness audit  
 model 1 (historical) - 1.25 inch  
