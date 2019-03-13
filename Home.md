@@ -21,13 +21,11 @@ Fortunately, single board computers like the Raspberry Pi and products based on 
 With support from hobbyist touchscreen manufacturers and some free time it is now possible to assemble a roughly pocketable device using a single board computer.  
 
 When compared to a typical mobile device:  
--Thicker  
 -Less attractive  
 -Less battery life  
 -No access to Google Play or the App Store  
 
 +No kind of user hostile software  
-+Good performance  
 +True multitasking  
 +Fully customizable  
 
