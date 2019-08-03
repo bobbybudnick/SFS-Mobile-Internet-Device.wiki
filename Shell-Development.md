@@ -50,6 +50,42 @@ increase width 5mm
 increase wing size from 6mm to 10mm  
 increase length from 170.5mm to 175mm
 
+model 22 changelog  
+original  
+/////  
+expand width by 5mm  
+equalize wing widths  
+move cellular hole down 10mm  
+expand sd/reset hole down 10mm  
+add charging hole  
+/////  
+add screen power button hole  
+add cooling holes  
+expand charging hole
+
+model 20 changelog  
+original  
+/////  
+increase width by 8mm  
+decrease wing width by 20mm  
+/////  
+increase width by 5mm  
+increase length by 5mm
+
+model 21 and 23 changelog  
+original  
+/////  
+reduce wing widths by 6mm  
+reduce top hole height by 10mm and increase width by 10mm  
+increase overall width by 5mm  
+reduce side hole length by 20mm and reduce height by 5mm  
+/////  
+increase side hole length by 19mm  
+increase top hole height by 10mm  
+/////  
+(proposed) increase top hole width by 20mm  
+(proposed) add hdmi notch for model 23
+
 Device thickness audit  
 model 1 (historical) - 1.25 inch  
 model 9 - 1 inch  
