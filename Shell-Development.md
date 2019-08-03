@@ -14,6 +14,20 @@ carefully slide the device into the shell
 colored tape can be used to match the filament color and fill in gaps  
 for better cellular performance/cooling the bottom can be left untaped
 
+Troubleshooting  
+stringy prints/sometimes bad layer adhesion/extruder clunking  
+/////  
+spool naturally becomes more difficult to unspool when low on filament  
+/////  
+fixes  
+change to 205c for second layer - no effect  
+adjust speed - 35% fixes problem - make speed proportional to spool remaining  
+change nozzle  
+z-axis calibration - should only be for first layer problems  
+/////  
+some clunking may be acceptable for higher speeds  
+separation starts with supports so speed can be adjusted to only print weak supports
+
 Model Files:  
 Model 16:  
 https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/Shell-3-3.stl  
