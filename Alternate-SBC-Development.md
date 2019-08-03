@@ -477,6 +477,37 @@ important to place sbc flat on battery for access and cooling
 
 -----
 
+Odroid c0 Specific
+
+cpufreq instability  
+whatever routine speeds up cpu for qupzilla is unstable  
+system can freeze when qupzilla is launched  
+there has been mention of cpufreq related instability on odroid forums
+
+power usage on 5v  
+as little as 380ma when fully asleep  
+as much as 1280ma when charging with powerboost 1000c  
+820ma to 1100ma when in use
+
+memory usage  
+2 yahoo tabs are enough to make oom killer take out xorg  
+try to disable all akonadi instances to save memory  
+this seems to bring memory usage down from 512 to 256 at boot
+
+cellular failure 2  
+no internet connection  
+no response from script  
+this is because /sys/class/net/wwan0 carrier check does not work  
+carrier check changed to route check and some possible alternatives added
+
+instability at idle  
+crashed once after bootup  
+once in afternoon  
+play with cpufreq  
+if not it is a hardware/wiring problem
+
+-----
+
 Pi 4 Specific
 
 pi 4 and lattepanda (original) compared  
