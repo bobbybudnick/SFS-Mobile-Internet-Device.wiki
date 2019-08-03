@@ -448,8 +448,8 @@ Phase 4
 
 Letting go of the past and moving towards a 2GB future.
 
-Designing with modern hardware devices.
-Design imperatives for Model 20-forward.
+Designing with modern hardware devices:  
+Design imperatives for Model 20-forward
 
 getting away from odroid c0  
 deadend for power savings because future odroids seems to be focused on desktop use  
