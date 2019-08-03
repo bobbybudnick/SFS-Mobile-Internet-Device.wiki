@@ -50,7 +50,7 @@ increase width 5mm
 increase wing size from 6mm to 10mm  
 increase length from 170.5mm to 175mm
 
-model 22 changelog  
+Model 22 Changelog:  
 original  
 /////  
 expand width by 5mm  
@@ -63,7 +63,7 @@ add screen power button hole
 add cooling holes  
 expand charging hole
 
-model 20 changelog  
+Model 20 Changelog:  
 original  
 /////  
 increase width by 8mm  
@@ -72,7 +72,7 @@ decrease wing width by 20mm
 increase width by 5mm  
 increase length by 5mm
 
-model 21 and 23 changelog  
+Model 21 and 23 Changelog:  
 original  
 /////  
 reduce wing widths by 6mm  
