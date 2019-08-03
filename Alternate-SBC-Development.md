@@ -443,3 +443,33 @@ solid blue power - no computer connection
 flashing orange power - invalid sim or defective device  
 flashing/solid blue data (3g) - choose 4g in windows application
 
+Phase 4
+-----
+
+Letting go of the past and moving towards a 2GB future.
+
+Designing with modern hardware devices.
+Design imperatives for Model 20-forward.
+
+getting away from odroid c0  
+deadend for power savings because future odroids seems to be focused on desktop use  
+moderate slowness  
+moderate instability  
+moderate soldering required  
+lattepanda/pi 4 are the way forward
+
+4g lte design directives  
+the 4g usb devices on hand are oversized compared to 3g devices  
+there is no need to have constant access to screen or status lights on 4g devices  
+this means that to place the 4g screen above main screen is wasted space  
+it also results in an awkward vertically assymetrical design  
+there is a need to occasionally view the screen or status lights on 4g devices  
+this means they cannot be hidden between the device and screen or device and battery
+
+screen/battery/sbc design directives  
+there is no room at all for round batteries with the 4.3" screen  
+moderate thickness devices can be built with round batteries with 5" screen  
+best to put batteries between screen and sbc for sbc access and cooling  
+thin devices can be built with flat batteries side by side sbc - model 17  
+important to place sbc flat on battery for access and cooling
+
