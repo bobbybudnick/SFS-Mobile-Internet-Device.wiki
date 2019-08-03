@@ -448,6 +448,8 @@ Phase 4
 
 Letting go of the past and moving towards a 2GB future.
 
+-----
+
 Designing with modern hardware devices:  
 Design imperatives for Model 20-forward
 
@@ -472,4 +474,143 @@ moderate thickness devices can be built with round batteries with 5" screen
 best to put batteries between screen and sbc for sbc access and cooling  
 thin devices can be built with flat batteries side by side sbc - model 17  
 important to place sbc flat on battery for access and cooling
+
+-----
+
+Pi 4 Specific
+
+pi 4 and lattepanda (original) compared  
+pi 4  
++pricing  
++future availability  
++support  
++no 9c error requiring special wiring for screen  
++smaller board size allowing side by side cellular configuration  
++4 usb ports  
+lattepanda  
++compatibility  
++power consumption  
++cooler running making for sleeker design  
++cooler running making for better performance under load  
++easier startup and reset  
++better 3d performance
+
+pi 4 reset  
+touch square pin and pin immediately beside it  
+square pin is called global_en  
+pin beside square pin is ground
+
+model 22 image mastering steps  
+1 - add pi 4 support to devuan jessie pi 2 with pi 2  
+2 - add repository software  
+3 - add custom software  
+4 - apply patch 1 / run custom software setup  
+5 - apply patch 2 / disable akonadi  
+6 - apply patch 3
+
+model 20 software differences  
+model 20 can be serviced with model 22 image  
+config.txt should be changed to match screen  
+99-calibration.conf should be changed to match screen  
+should be the same as model 22 in all other ways
+
+hdmi port 1 failure  
+5" hdmi screen with spi touch works at boot  
+other screens work when hotplugged after boot with previous screen  
+port 0 is required to have a reliable boot with all screens
+
+hdmi port 0 quirks  
+5" screens work without modification  
+4.3" screen requires hdmi_ignore_edid
+
+pi 4 dpms  
+true dpms is unimplemented on pi 4 which means no screen blanking - issue 3050  
+tvservice can probably take the image off the screen which will cause monitor to sleep  
+this would be the same kind of power usage as just using the screen power button  
+this makes the screen locker fairly redundant for now
+
+vc4-fkms-v3d quirks  
+this driver does not support display_rotate - instead it uses randr  
+it may not support custom hdmi timing modes either  
+one of these is why it causes screen blanking and refresh issues when specified at boot  
+when not specified a non-randr fallback driver is used
+
+-----
+
+Lattepanda Specific
+
+notes on screen orientation  
+some sbc like raspberry pi set orientation at boot in a system specific config file  
+some sbc like odroid c0 set orientation with special directives in xorg.conf  
+some sbc like lattepanda set orientation like pc with xrandr and gui equivalents
+
+notes on touch orientation  
+it is best practice to use xinput_calibrator even on capacitive screens  
+this gives 99-calibration.conf data for xorg so touch works at boot  
+if script sets up touch this gives less flexibility because it is dependent on script
+
+waveshare 5" and 4.3" capacitive screen evdev notes  
+5" - xinput 244:1 242:1/0 required before running xinput_calibrator  
+4.3" - 250:1 248:0/1 required before running xinput_calibrator  
+audio connector is 2mm pin pitch 4 pin female jst  
+
+newer kernels and touchscreens  
+libinput is used instead of evdev  
+this means calibration and touchscreen orientation setup is different  
+xinput_calibrator is now redundant as it should be with capacitive screens  
+both should setup touch at start with xorg.conf.d configuration files  
+however libinput is not working properly at start this way  
+evdev can be installed and used instead of libinput  
+also libinput can be setup with udev  
+also libinput can set setup through a startup script with kde  
+also libinput can be setup with .xsessionrc - add 10 second sleep before xinput
+
+power usage comparisons at 4.25v  
+model 22 (backlight on, cellular connected, no script) - 1.6 to 1.7a  
+model 22 (backlight off, cellular connected, no script) - 1.28a  
+model 22 (backlight on, cellular connected, script) - 2.0a  
+model 22 (backlight on, cellular connected, script) - 1.55a  
+model 20 (backlight on, cellular connected, no script) - 1.43a  
+???  
+model 20 (backlight on, cellular connected, script) - 1.6a (1.72a transmitting)  
+???  
+model 21 (backlight on, cellular connected, no script) - 1.25a  
+?  
+?  
+?  
+model 23 (backlight on, cellular connected, no script) - 1.15a  
+
+model 21 and 23 size comparison  
+they are almost the exact same size despite the screen difference  
+model 23 would seem to be pointless but it is lower power  
+widthwise they are the same because of width of board and battery  
+depthwise they are the same because of depth of battery/screen/board/cellular  
+lengthwise they are the same more from random influence  
+
+model 23 notes  
+4.3" may not have 9c/unresponsive screen bug  
+will need logical or for main thread screen off check - only if bug is present
+
+programmatic differences between waveshare 4.3" and 5"  
+main issue on 4.3" is evtest ABS_MT_POSITION_X and Y Max do not match screen resolution  
+on 5" max is 800 for x and 480 for y  
+another issue on 4.3" is the driver issues screen releases (-1) on subsequent presses  
+on 5" only ABS_MT_POSITION_X and Y are updated and no releases are sent
+
+340 vs 313 compared  
+313 seems to use more power  
+1.5a vs 1.3a even with smaller 4.3" screen  
+340 restarts under certain conditions  
+takes a minute or so to restart  
+340 signal marginal at site 1
+
+touchscreen restoration is slow when awaking  
+seems like it should only take 5 seconds but takes much more time  
+in testing it is perfectly fast???
+
+main thread renovations  
+synchronize 340 reconnect routine with 313 and 308 - patch 0  
+add screen-relative script references for restoring touch - patch 0  
+add chromium and retroarch gesture exceptions - patch 1  
+cellular enumeration fixes - patch 1
 
