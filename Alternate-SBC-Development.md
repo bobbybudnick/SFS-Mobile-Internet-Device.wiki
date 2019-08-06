@@ -633,7 +633,10 @@ on 5" only ABS_MT_POSITION_X and Y are updated and no releases are sent
 1.5a vs 1.3a even with smaller 4.3" screen  
 340 restarts under certain conditions  
 takes a minute or so to restart  
-340 signal marginal at site 1
+340 signal marginal at site 1  
+340 signal very marginal at site 2  
+try antenna with model 21  
+try model 23
 
 touchscreen restoration is slow when awaking  
 seems like it should only take 5 seconds but takes much more time  
