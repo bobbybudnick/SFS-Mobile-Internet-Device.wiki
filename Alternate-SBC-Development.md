@@ -637,7 +637,9 @@ takes a minute or so to restart
 
 touchscreen restoration is slow when awaking  
 seems like it should only take 5 seconds but takes much more time  
-in testing it is perfectly fast???
+in testing it is perfectly fast  
+the problem seems to be that easystroke hides the pointer when the device is gone  
+a single gesture after sleep should restore the pointer
 
 main thread renovations  
 synchronize 340 reconnect routine with 313 and 308 - patch 0  
