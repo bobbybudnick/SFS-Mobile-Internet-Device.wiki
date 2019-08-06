@@ -644,10 +644,3 @@ in testing it is perfectly fast
 the problem seems to be that easystroke hides the pointer when the device is gone  
 a single gesture after sleep should restore the pointer
 
-main thread renovations  
-synchronize 340 reconnect routine with 313 and 308 - patch 0  
-add screen-relative script references for restoring touch - patch 0  
-add chromium and retroarch gesture exceptions - patch 1  
-cellular enumeration fixes - patch 1  
-fix broken kdialog connection reset message - patch 2
-
