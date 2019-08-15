@@ -634,3 +634,8 @@ in testing it is perfectly fast
 the problem seems to be that easystroke hides the pointer when the device is gone  
 a single gesture after sleep should restore the pointer
 
+measurement of true power consumption  
+is either device really at the charger voltage when measuring?  
+the extra power is heat lost in the wire as voltage drop  
+meaning 4.15v for all is more likely as a reference voltage for power
+
