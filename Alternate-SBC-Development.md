@@ -613,7 +613,7 @@ model 23 (backlight on, cellular connected, no script) - 1.15a
 
 model 21 and 23 size comparison  
 they are almost the exact same size despite the screen difference  
-model 23 would seem to be pointless but it is lower power  
+model 23 would seem to be pointless but has the potential to be lower power  
 widthwise they are the same because of width of board and battery  
 depthwise they are the same because of depth of battery/screen/board/cellular  
 lengthwise they are the same more from random influence  
@@ -627,16 +627,6 @@ main issue on 4.3" is evtest ABS_MT_POSITION_X and Y Max do not match screen res
 on 5" max is 800 for x and 480 for y  
 another issue on 4.3" is the driver issues screen releases (-1) on subsequent presses  
 on 5" only ABS_MT_POSITION_X and Y are updated and no releases are sent
-
-340 vs 313 compared  
-313 seems to use more power  
-1.5a vs 1.3a even with smaller 4.3" screen  
-340 restarts under certain conditions  
-takes a minute or so to restart  
-340 signal marginal at site 1  
-340 signal very marginal at site 2  
-try antenna with model 21  
-try model 23
 
 touchscreen restoration is slow when awaking  
 seems like it should only take 5 seconds but takes much more time  
