@@ -15,11 +15,11 @@ colored tape can be used to match the filament color and fill in gaps
 for better cellular performance/cooling the bottom can be left untaped
 
 Troubleshooting  
+
 stringy prints/sometimes bad layer adhesion/extruder clunking  
 /////  
 spool naturally becomes more difficult to unspool when low on filament  
 /////  
-fixes  
 change to 205c for second layer - no effect  
 adjust speed - 35% fixes problem - make speed proportional to spool remaining  
 change nozzle  
@@ -28,13 +28,23 @@ z-axis calibration - should only be for first layer problems
 some clunking may be acceptable for higher speeds  
 separation starts with supports so speed can be adjusted to only print weak supports
 
-Model Files:  
+prints balling up at print head  
+/////  
+clean nozzle and bed with alcohol - did not work  
+try brim - worked well  
+try raft - not tried  
+try 25% speed - improved but not enough  
+height calibration - improved but not enough  
+adhesive on bed - not ideal  
+new filament due to water contamination - expensive
+
+Model Files  
 Model 16:  
 https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/Shell-3-3.stl  
 Model 21/23:  
 https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/Shell-9-3.stl
 
-Model 16 Changelog:  
+Model 16 Changelog  
 original design  
 /////  
 add notches  
@@ -42,7 +52,7 @@ add notches
 move button access hole towards tail 15mm  
 add sleep switch access hole
 
-Model 22 Changelog:  
+Model 22 Changelog  
 original  
 /////  
 expand width by 5mm  
@@ -55,7 +65,7 @@ add screen power button hole
 add cooling holes  
 expand charging hole
 
-Model 20 Changelog:  
+Model 20 Changelog  
 original  
 /////  
 increase width by 8mm  
@@ -64,7 +74,7 @@ decrease wing width by 20mm
 increase width by 5mm  
 increase length by 5mm
 
-Model 21 and 23 Changelog:  
+Model 21 and 23 Changelog  
 original  
 /////  
 reduce wing widths by 6mm  
