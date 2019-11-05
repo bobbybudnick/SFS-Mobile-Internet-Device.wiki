@@ -22,7 +22,7 @@ spool naturally becomes more difficult to unspool when low on filament
 /////  
 change to 205c for second layer - no effect  
 adjust speed - 35% fixes problem - make speed proportional to spool remaining  
-change nozzle  
+change nozzle - not tried  
 z-axis calibration - should only be for first layer problems  
 /////  
 some clunking may be acceptable for higher speeds  
