@@ -890,7 +890,7 @@ Device 2
 this device is more brick shaped to accomodate a colossal battery  
 subject to standby limitation and battery danger concerns
 
-general layout  
+device 1 general layout  
 board flat against screen is ultimately best  
 board on same plane as cellular  
 more space saved vs screen then battery  
