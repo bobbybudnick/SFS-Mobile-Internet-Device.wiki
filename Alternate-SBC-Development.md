@@ -911,11 +911,12 @@ current flow is unreadable in sleep
 
 hdmi autodetect did not work with 4"  
 barely worked with 7"  
+first test  
 1080p60hz worked with 4" at least with tv plugged in at boot  
 720p60hz works with tv plugged in at boot  
 480p60hz works with tv plugged in at boot  
 800x480p60hz works with tv plugged in at boot
----
+second test  
 800x480p60hz did not work with 4" plugged in at boot  
 1080p60hz did work with 4" plugged in at boot  
 720p60hz did work with 4" plugged in at boot  
