@@ -639,3 +639,101 @@ is either device really at the charger voltage when measuring?
 the extra power is heat lost in the wire as voltage drop  
 meaning 4.15v for all is more likely as a reference voltage for power
 
+Phase 5
+-----
+
+Divergent Paths
+
+-----
+
+Ultimately the SBC technology only exists to make a device with a specific role.  A device that fulfills every engineering goal at once is not currently attainable.  The goal in this project is to proceed along two paths of development on what would be sometimes result in conflicting goals in a single device.  The first path is one of compatability and gaming performance.  The second path is one of efficiency and size.  Obviously an x86 device would fulfill the goals of the first path in the best way.  A PC stick was chosen based on on the small profile and available RAM.  To fulfill the goals of the second path would seem to require power management or PMIC support with some way to enter a low power state.  The Khadas VIM3 SBC was chosen based on the advertised ability to suspend to RAM.
+
+-----
+
+Some More Notes On Odroid c0 Development From The Interim Period
+
+(Skip below if you want to see the more interesting newer stuff)  
+(Looking back you can see how important it was starting to become to investigate low power states)  
+(From this older testing you can see that it looks like odroid c0 and Lattepanda have poor low power state behavior)  
+(odroid does not support this at all and who knows what Lattepanda supports)
+
+mid - .530ma at 4.25 screen switched off and 160ma entire unit off  
+android phone - 2500mah battery and only 3ma usage at idle
+
+try freeze standby mem disk on lattepanda  
+bottom button wakes from low power states  
+freeze - 350 to 400ma on 4.2v - investigate further with more sensitive power supply  
+mem - 350 to 400ma on 4.2v - investigate further with more sensitive power supply  
+disk - needs swap and is not relevant
+
+an sbc would need a power button connected directly to a pmic or cpu to awaken from sleep  
+a pmic without button like nanopi a64 is not enough
+
+take a look at odroid c0 idle power again  
+75+ hours at 200ma on 16000 mah battery  
+c0 hdmi switched off conservative no keyboard no cellular - 140ma at 5v  
+c0 conservative keyboard attached no cellular - 230ma at 5v  
+freeze/mem - shuts down them immediately starts again  
+c0 conservative 313 no sim - 330ma at 5v  
+c0 conservative 340 no sim - 280ma at 5v  
+c0 conservative 308 no sim - 350ma at 5v  
+c0 conservative 303 no sim - 290ma at 5v  
+c0 conservative 313 sim - 330ma at 5v  
+c0 conservative 340 sim - 280ma at 5v  
+c0 conservative 308 sim - 370ma at 5v - larger  
+c0 conservative 303 sim - 290ma at 5v  
+c0 conservative 313 script running - 550ma at 5v  
+c0 conservative 340 script running - 290 to 470ma (320ma average) at 5v  
+c0 conservative 308 script running - 380 to 830ma (670ma average) at 5v  
+c0 conservative 303 sim - 300 to 510ma (400ma average) at 5v  
+compare power usage to device with no hub - should solder connectors first  
+add screen power usage to power figures when device is assembled  
+power must be supplied to touch usb port for touch functionality
+
+may need a makeswap script to make a 512mb swap space if browsing is a problem
+
+model 19 notes  
+needs barrel connector - check  
+needs 313 changed to 340 to save power  
+onboard powerboost 1000c does not charge correctly  
+onboard powerboost 1000c wastes a small amount of power  
+onboard powerboost 1000c should boost stability  
+instability could come from from keyboard unplugging  
+instability could come from unshielded usb wiring  
+instability could come from using the built in charger
+
+model 19 - usable  
+odroid c0  
+10000mah battery  
+powerboost 1000c tied to screen power switch  
+screen data lines tied to odroid c0  
+soldered hub  
+313  
+4" screen
+
+model 24 - too many brownouts - built in charger not problem - usb wiring is  
+odroid c0  
+16000mah battery  
+custom screen switch cable attached to hub port  
+soldered screen microusb unused  
+soldered hub  
+340  
+5" screen
+
+testing of 5" screen with external power boards  
+micro step up - .58a at 4.2v  
+powerboost 1000c - .55a at 4.2v  
+powerboost 1000c being slightly larger but more efficient with a backup charger
+
+viability testing  
+running with script on screen on no keyboard - 910ma to 1130ma with 950ma average  
+initial after sleep - 270ma to 510ma with 330ma average - 9:15  
+35ma - off current  
+330ma with 16000mah battery is about 48 hours battery life
+
+getting away from odroid c0  
+deadend for power savings because future odroids seems to be focused on desktop use  
+moderate slowness  
+moderate instability  
+moderate soldering required
+
