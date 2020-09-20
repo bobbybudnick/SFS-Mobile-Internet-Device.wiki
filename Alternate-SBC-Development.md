@@ -878,3 +878,80 @@ as much as 220ma additional power is used at screen external usb connector
 custom usb wiring without switch seems to have fixed it  
 still uses a lot of power compared to device 2 - could be cellular device
 
+-----
+
+VIM3 Development
+
+Device 1  
+this device has a more conventional smartphone like shape and is much thinner  
+subject to standby limitation and battery voltage drop concerns
+
+Device 2  
+this device is more brick shaped to accomodate a colossal battery  
+subject to standby limitation and battery danger concerns
+
+general layout  
+board flat against screen is ultimately best  
+board on same plane as cellular  
+more space saved vs screen then battery  
+allows for regular slim hdmi cable  
+allows for regular screen microusb  
+logically makes space for side by side cellular configuration
+
+usb configuration  
+one strategy is to use a hub and slim down and place on board  
+another strategy is to power 5v only by vin connector and use usb-c as third
+
+sleep mode works in android  
+sleeps instantly with power button  
+awakens in 3 seconds  
+cellular device takes about 15 seconds to awaken  
+current flow is unreadable in sleep  
+.80a-.85a on 5v read at android idle
+
+hdmi autodetect did not work with 4"  
+barely worked with 7"  
+1080p60hz worked with 4" at least with tv plugged in at boot  
+720p60hz works with tv plugged in at boot  
+480p60hz works with tv plugged in at boot  
+800x480p60hz works with tv plugged in at boot
+---
+800x480p60hz did not work with 4" plugged in at boot  
+1080p60hz did work with 4" plugged in at boot  
+720p60hz did work with 4" plugged in at boot  
+480p60hz did work with 4" plugged in at boot  
+culprit seems to be the autodetected or specified 800x480p60hz mode
+
+device 1 power figures  
+4.25v  
+0.70-.78a - freeze mode - usb still powered - no recovery  
+0.027a - shutdown with device plugged into power supply  
+0.019a - shutdown with device unplugged from power supply  
+0.075a/.065a - sleep = 53 hours standby time with 4000 mah  
+4.33v  
+0.980a - linux idle/minimum cpu  
+0.806a - monitor button off/linux idle/minimum cpu  
+android phone - 4ma sleep/120ma idle
+
+touchscreen problems  
+touchscreen needs hid-multitouch not included in fenix debian kernel 4.9  
+recompile inside docker container with hid-multitouch using make kernel-deb  
+touching screen within console always causes usb disconnect even when working
+
+fenix kernel compilation problems  
+editing .config or using make menuconfig causes changes to be overwritten  
+edit arch/arm64/configs/kvims_defconfig to make lasting changes
+
+function key  
+single tapping this key allows for sending a key input  
+could be used for bringing up the phone or switching the flashlight
+
+kscreen  
+this time let kscreen handle the xrandr -s 1 needed to rotate within kde  
+this may work better with recovering from suspend
+
+optimal 4" monitor settings  
+0 brightness for lowest power  
+70 contrast for enough brightness but not washed out  
+70 saturation as default
+
