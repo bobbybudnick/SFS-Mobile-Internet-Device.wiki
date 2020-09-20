@@ -749,7 +749,7 @@ device 2
 this device is more brick shaped to accomodate an oversized battery  
 meant to be used standalone or with a wireless keyboard
 
-device 1  
+device 1 power figures  
 5v - 5.10v  
 1.00a - windows 10 idle with 5" screen on/hub/keyboard/performance  
 .750a - windows 10 idle with 5" screen off/hub/keyboard/performance  
