@@ -778,9 +778,59 @@ freeze - instant crash
 mem - instant crash  
 disk - instant crash
 
-remarks  
+power saving remarks  
 power usage falls by 100ma when irq #180 is automatically disabled  
 new cellular device only uses 35ma when idle  
 we are only seeing about 100ma more than the control comparison  
 this is remarkable given the increased specifications
+
+768x1026 shown in xrandr bug  
+caused by xrandr framebuffer change by scaling  
+use panning instead of scaling to fix
+
+mouse movement bug  
+scaling required to free mouse on device 1 - not required on device 2  
+hdmi names are slightly different between devices  
+panning option can be used instead to keep 1x1 scaling  
+xrandr runs and sets panning area larger than current resolution  
+xdotool focuses mouse on the bugged and or expanded area  
+xrandr runs again and disables panning  
+the mouse becomes unlocked  
+device 2 started at first with intel  - not seeing that now  
+device 1 started at first with modesetting  
+this explains why only device 1 had buggy behavior
+
+differences between device 1 and 2  
+freezes device2 - xorg option noaccel or change kwin to xrender or change driver  
+irq errors device2 - no fixes appear to be needed  
+broken shutdown device2 - hold to force shutdown  
+power button functionality device2 - hold to start  
+mouse movement bug device1 - fixed by xdotool and xrandr panning  
+screen initialization bug device2 - fixed by screen power switch  
+usb powerdown more temperamental device1 - fixed by waiting a few minutes
+
+voltage drop running on batteries  
+converter efficiency is not a factor - voltage would not drop much at first  
+wire gauge is not a factor - minimal losses calculated  
+drop is coming from the batteries themselves
+
+sb powerdown/screen initialization investigation first device  
+startup from usb poweroff but not cold boot - screen initialized
+shutdown from initialization - pulling keyboard cuts usb power immediately
+startup from usb poweroff again - screen initialized
+same behavior on next shutdown from initialization
+always works
+sometimes will not power down usb immediately - wait 10+ minutes to try again
+
+sb powerdown/screen initialization investigation second device  
+any shutdown will cause initialization failure  
+any device connecting or disconnecting when shutdown will power down usb  
+can get into a state where nothing works to clear initialization failures  
+thus a power switch is needed  
+was this caused by the device or the screen???  
+power switch added  
+code 92 at startup can hopefully be overcome by waiting for about 1 minute  
+this happens when powering screen down and back up again when shutdown  
+current idea is that software fixes for this problem will not be made  
+hardware reset is done before bootup assuming code 92 will not be a problem
 
