@@ -646,7 +646,7 @@ Divergent Paths
 
 -----
 
-Ultimately the SBC technology only exists to make a device with a specific role.  A device that fulfills every engineering goal at once is not currently attainable.  The goal in this project is to proceed along two paths of development on what would be sometimes result in conflicting goals in a single device.  The first path is one of compatability and gaming performance.  The second path is one of efficiency and size.  Obviously an x86 device would fulfill the goals of the first path in the best way.  A PC stick was chosen based on on the small profile and available RAM.  To fulfill the goals of the second path would seem to require power management or PMIC support with some way to enter a low power state.  The Khadas VIM3 SBC was chosen based on the advertised ability to suspend to RAM.
+Ultimately the SBC technology only exists to make a device with a specific role.  A device that fulfills every engineering goal at once is not currently attainable.  The goal in this project is to proceed along two paths of development on what would sometimes result in conflicting goals in a single device.  The first path is one of compatability and gaming performance.  The second path is one of efficiency and size.  Obviously an x86 device would fulfill the goals of the first path in the best way.  A PC stick was chosen based on on the small profile and available RAM.  To fulfill the goals of the second path would seem to require power management or PMIC support with some way to enter a low power state.  The Khadas VIM3 SBC was chosen based on the advertised ability to suspend to RAM.
 
 -----
 
