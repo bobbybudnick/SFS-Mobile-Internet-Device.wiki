@@ -973,3 +973,59 @@ optimal 4" monitor settings
 70 contrast for enough brightness but not washed out  
 70 saturation as default
 
+modified files  
+backup setup phase 1  
+backup setup phase 2  
+backup kde 64 applications  
+backup modified kernel for multitouch  
+backup logind.conf for power button ignore  
+backup xorg.conf for vertical  
+backup main thread  
+backup xsession  
+backup debug menu  
+backup lightdm.conf for autologin  
+backup on screen keyboard  
+backup blacklist  
+backup easystroke main.cc  
+backup modified kernels
+
+limitations of small 3.7v batteries  
+4000mah battery is a little too overloaded  
+really 4000mahx2 is still slightly overloaded  
+that is the source of the large voltage drop when on battery  
+4000mah with 1 amp load is like a 100ah with a 25amp load  
+android phone only uses ~120ma running so incurs smaller voltage drop  
+battery voltage is important because more voltage means less current  
+less current is less immediate load on the battery which is more efficient  
+the future is clearly with higher voltage batteries
+
+easystroke failed  
+make clean first  
+edit main.cc of easystroke
+
+modemmanager failed  
+problem was no kernel support for mbim/sierra devices  
+no more need for main thread to manually setup modemmanager
+
+try to disable wireless to save power  
+include enhanced kernel with multitouch and sierra/mbim  
+include stripped kernel with no wifi
+
+bluetooth testing  
+no configuration was necessary  
+seems to work and finds lg phone
+
+reconnection failures  
+route/carrier check - change check to 2 instead of 1???  
+ip existence check - change check to 3 instead of 2???  
+this was a problem that caused a failure to reconnect overnight  
+however changing these values caused constant reconnects when restarted  
+related to eth0 obtaining a ghost ip throwing off checks
+
+uuid problems  
+first device did not boot fully after flashing complaining of uuid mismatch  
+blkid showed actual uuid did not match uuid in env.cfg  
+image needed a last stage rebuild after changing uuid in env.cfg in root.img  
+second device booted without incident even with no changes  
+suspect it has something to do with nonstandard flashing process of device 1
+
