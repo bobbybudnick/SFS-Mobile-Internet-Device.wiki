@@ -741,15 +741,15 @@ moderate soldering required
 
 PC Stick Development
 
-article 1  
+device 1  
 this device has a more conventional smartphone like shape and is slightly thinner  
 however it can be housed in a utility shell with a steel slider keyboard accessory
 
-article 2  
+device 2  
 this device is more brick shaped to accomodate an oversized battery  
 meant to be used standalone or with a wireless keyboard
 
-article 1  
+device 1  
 5v - 5.10v  
 1.00a - windows 10 idle with 5" screen on/hub/keyboard/performance  
 .750a - windows 10 idle with 5" screen off/hub/keyboard/performance  
@@ -762,12 +762,12 @@ c0 4.30v 1.15a - linux idle 5" screen on/hub/keyboard/performance
 c0 4.30v 1.10a - linux idle 5" screen on/hub/keyboard/conservative  
 c0 4.30v 1.10a to 1.15 - linux script 5" screen on/hub/keyboard
 
-new batteries for article 1  
+new batteries for device 1  
 4.30v 1.10a - linux idle with 5" screen on/keyboard/powersave governor mode (4.19-4.20)  
 4.30v 1.15a to 1.55 with 1.25 average - linux script with 5" screen on/keyboard (4.18)  
 4.25v 0.02a - shutdown with usb powered off
 
-article 2  
+device 2  
 4.33v 1.07a - linux idle with 5" screen on/keyboard/data connected  
 4.33v 0.93a - linux idle with 5" screen on/data connected  
 .93a idle - .25a screen off = .68a <> 20000mah / 680ma = 29.4 hours runtime
