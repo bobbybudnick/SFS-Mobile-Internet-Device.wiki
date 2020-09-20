@@ -898,6 +898,23 @@ allows for regular slim hdmi cable
 allows for regular screen microusb  
 logically makes space for side by side cellular configuration
 
+notification limitations  
+suspend mode puts the cpu completely to sleep  
+the cpu then apparently can only wake via the power button  
+suspend also shuts off usb power  
+this means the cellular device is turned off and cannot transceive  
+the net result is notifications are impossible when in deep sleep
+
+linphone data sms testing  
+for devices or plans without sms support  
+linphone sms send broken  
+linphone sms receive working
+
+phone preparation steps  
+add did  
+add callerid  
+setup call forwarding
+
 usb configuration  
 one strategy is to use a hub and slim down and place on board  
 another strategy is to power 5v only by vin connector and use usb-c as third
