@@ -743,11 +743,11 @@ PC Stick Development
 
 article 1  
 this device has a more conventional smartphone like shape and is slightly thinner  
-however it can be housed a utility shell with a steel slider keyboard accessory
+however it can be housed in a utility shell with a steel slider keyboard accessory
 
 article 2  
 this device is more brick shaped to accomodate an oversized battery  
-meant to be used standalone or with an wireless keyboard
+meant to be used standalone or with a wireless keyboard
 
 article 1  
 5v - 5.10v  
