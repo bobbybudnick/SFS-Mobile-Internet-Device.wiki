@@ -834,3 +834,47 @@ this happens when powering screen down and back up again when shutdown
 current idea is that software fixes for this problem will not be made  
 hardware reset is done before bootup assuming code 92 will not be a problem
 
+irq errors and semaphore kernel log errors on device 2  
+reboot without removing modules - wait for kernel errors - semaphore errors  
+reboot and remove axp288_fuel_gauge crap - irq errors but not semaphore errors  
+reboot and remove i2c designware crap - working  
+device 1 - same power draw and works when i2c removed - worked with i2c also
+
+flightgear investigation  
+this will only work well with an actual joystick  
+runs slow also
+
+gaming layout fundamentals  
+device 1 should be optimized for widescreen use with physical keyboard  
+device 2 should be optimized for portrait use with onscreen keyboard  
+these are the least awkward positions given the device traits  
+this means only one keyboard configuration needs to be used - portrait 720x1280  
+easystroke should run in standard configuration alongside ksp  
+ksp lighting needs to be boosted by 50 percent  
+slowness - so click downres a few times/apply or accept/add title bar  
+slowness fix was definitely just apply or accept  
+not much difference between fullscreen and window  
+not much difference between driver vsync or not  
+not much difference between modesetting and intel  
+hdmi-x or hdmix caused by modeset or intel
+
+landscape mode concerns  
+if 1280x720 is too slow edit debug mode for "max performance" 720x400  
+apply and accept helped framerate at 1280x720 as well  
+after apply window changed to 4:3 and slower but still faster than not applying  
+filling screen was somewhat slower but still faster than not applying  
+takes up more room stowed and unstowed and takes up usb  
+
+portrait mode concerns  
+something potentially needs to be done about up down left right and zoom  
+only needs + and - mapped to zoom and they are on onscreen keyboard  
+720x1280 with ksp window should have ok peformance because small ksp resolution  
+720x768 is the forced resolution for portrait to allow onscreen keyboard  
+limitation of no click and drag so no building without keyboard
+
+device 1 gaming stability concerns  
+voltage drop is too high at screen without custom usb wiring like device 2  
+as much as 220ma additional power is used at screen external usb connector  
+custom usb wiring without switch seems to have fixed it  
+still uses a lot of power compared to device 2 - could be cellular device
+
