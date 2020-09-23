@@ -815,11 +815,11 @@ wire gauge is not a factor - minimal losses calculated
 drop is coming from the batteries themselves
 
 sb powerdown/screen initialization investigation first device  
-startup from usb poweroff but not cold boot - screen initialized
-shutdown from initialization - pulling keyboard cuts usb power immediately
-startup from usb poweroff again - screen initialized
-same behavior on next shutdown from initialization
-always works
+startup from usb poweroff but not cold boot - screen initialized  
+shutdown from initialization - pulling keyboard cuts usb power immediately  
+startup from usb poweroff again - screen initialized  
+same behavior on next shutdown from initialization  
+always works  
 sometimes will not power down usb immediately - wait 10+ minutes to try again
 
 sb powerdown/screen initialization investigation second device  
@@ -1006,10 +1006,6 @@ edit main.cc of easystroke
 modemmanager failed  
 problem was no kernel support for mbim/sierra devices  
 no more need for main thread to manually setup modemmanager
-
-try to disable wireless to save power  
-include enhanced kernel with multitouch and sierra/mbim  
-include stripped kernel with no wifi
 
 bluetooth testing  
 no configuration was necessary  
