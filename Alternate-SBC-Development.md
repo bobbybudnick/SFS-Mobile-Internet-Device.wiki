@@ -961,17 +961,6 @@ second test
 480p60hz did work with 4" plugged in at boot  
 culprit seems to be the autodetected or specified 800x480p60hz mode
 
-device 1 power figures  
-4.25v  
-0.70-.78a - freeze mode - usb still powered - no recovery  
-0.027a - shutdown with device plugged into power supply  
-0.019a - shutdown with device unplugged from power supply  
-0.075a/.065a - sleep = 53 hours standby time with 4000 mah  
-4.33v  
-0.980a - linux idle/minimum cpu  
-0.806a - monitor button off/linux idle/minimum cpu  
-android phone - 4ma sleep/120ma idle
-
 touchscreen problems  
 touchscreen needs hid-multitouch not included in fenix debian kernel 4.9  
 recompile inside docker container with hid-multitouch using make kernel-deb  
@@ -1045,4 +1034,114 @@ blkid showed actual uuid did not match uuid in env.cfg
 image needed a last stage rebuild after changing uuid in env.cfg in root.img  
 second device booted without incident even with no changes  
 suspect it has something to do with nonstandard flashing process of device 1
+
+device 1 power figures  
+4.25v  
+0.70-.78a - freeze mode - usb still powered - no recovery  
+0.027a - shutdown with device plugged into power supply  
+0.019a - shutdown with device unplugged from power supply  
+0.075a/.065a - sleep = 53 hours standby time with 4000 mah  
+4.33v  
+0.980a - linux idle/minimum cpu  
+0.806a - monitor button off/linux idle/minimum cpu  
+android phone - 4ma sleep/120ma idle
+
+device 2 power figures  
+shutdown (battery switch open) - .025a on 12.6v  
+idle/keyboard/cpu minimum/no script - .255a/.335a on 12.6v  
+idle/keyboard/cpu minimum/script - .360a on 12.6v  
+sleep - .035a on 12.6v  
+gaming - .350a on 12.6v
+
+device 3 power figures  
+shutdown - .021a on 4.23v  
+idle/keyboard/cpu minimum/no script - 1.07a/0.80a on 4.23v  
+idle/keyboard/cpu minimum/script - 1.07a/0.875a/1.2a on 4.23v  
+sleep - .065a on 4.23v  
+gaming - 0.90a/1.3a on 4.23v  
+
+watt hour calculations  
+energy totals  
+small 3.7v pack 4000mah - 14.8 watt hours  
+medium 8000mah (extrapolated)  
+large 12v pack 20000mah - 240 watt hours (extrapolated)  
+large 12v pack 20000mah - 240 watt hours (actual)  
+16000mah 3.7v - 59.2 watt hours  
+9000mah 12v - 108 watt hours  
+shutdown - really the large pack based models could use zero with switch off  
+30ma draw on 3.7v = .03 amps = .111 watts = 14.8/.111 = 133.3hours 5.5days  
+medium 11days  
+240/.111=2162.1hours 90.01 days  
+20000/25=800hours 33.33days  
+idle  
+.980a*3.7v=3.6w 4000/980=4.0hours .16days  
+medium .32days  
+240/3.6=66.6hours 2.77days  
+20000/335=59.7hours 2.48days  
+high load usage  
+1500ma draw on 3.7v = 1.5 amps = 5.55 watts = 14.8/5.55 = 2.6hours .1days  
+medium 5.2hours .2days  
+240/5.5=43.63hours 1.81days  
+.3a idle->.35a gaming on 12v 20000/350=57.1hours 2.38days  
+sleep  
+75ma draw on 3.7v = .075 amps = .2775 watts = 14.8/.2775 = 53.3hours 2.2days  
+medium 4.4days  
+240/.2775=864.8hours 36.03days  
+20000/35=571hours 23.80days
+
+main thread fixes  
+do not autostart modemmanager  
+modem enumeration fix  
+modem signal scrape fix  
+kdialog killall fix
+
+more main thread fixes  
+potential fixes for eth0 throwing off checks  
+ip and carrier check race condition fix  
+more modem enumeration fixes
+
+further main thread fixes  
+adapter check 5 got accidentally commented out - check  
+old modem number got accidentally commented out - check  
+old modem number is getting junk possibly written to it - check  
+implement sleep detection check - check  
+modem manager running check was too long for bugged os - check  
+presence of redundant modem number checks - fixed
+
+main thread sleep mode enhancement  
+independent sleep mode implemented based on keyboard connection  
+since charger is not detected then detect keyboard instead  
+this allows for sleep when keyboard is not detected  
+uncomment in main thread to enable
+
+ip and carrier route check saga  
+these checks are not reliable because of an etho avahi device with address  
+one way to handle it is to bring down eth0 at script start  
+one way to handle it is to edit /etc/network/interfaces  
+one way to handle it is to disable the ethernet driver  
+not seen after return from sleep after running for a while  
+seen on fresh boot  
+not seen at all anymore with no modifications  
+perhaps it only happens on the first boot
+
+5" screen quirks  
+5" screen can be unresponsive after reboot with vim3  
+shutdown instead of rebooting to reset screen usb circuitry
+
+3.7v lithium ion (1s) charging strategy old and new  
+old strategy - 4.23v when unloaded and 4.35v when loaded  
+new strategy - 4.25v-4.27v all the time  
+new strategy is safer because if we become unloaded at 4.35v bad things happen  
+if we need to maximize charge under new strategy we simply unload
+
+7.4v lithium ion (2s) investigation  
+putting 2x16000mah 3.7v batteries in series should be enough for stability  
+however series charging looks complicated and expensive  
+easier to use existing source of 12v lion/12v agm/build small 3.7v device
+
+device 3 still failing even with usb-c in parallel  
+could be a failure of power supply or current limit on board  
+does not matter though because voltage falls low quickly  
+as low as 3.97 and 4.05 immediately off the charger  
+obviously current limit is not so easily reached with higher voltage
 
