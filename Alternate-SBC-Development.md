@@ -907,8 +907,8 @@ doomed by combination of power conversion/5v input/battery voltage drop
 
 Device 4  
 the fourth iteration is another brick phone  
-12v allows for 5" screen electrically  
 takes advantage of the wide availability of 12v lead acid batteries  
+12v allows for 5" screen electrically  
 subject to weight and size concerns
 
 device 1 general layout  
