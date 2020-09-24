@@ -1036,15 +1036,9 @@ second device booted without incident even with no changes
 suspect it has something to do with nonstandard flashing process of device 1
 
 device 1 power figures  
-4.25v  
-0.70-.78a - freeze mode - usb still powered - no recovery  
-0.027a - shutdown with device plugged into power supply  
-0.019a - shutdown with device unplugged from power supply  
-0.075a/.065a - sleep = 53 hours standby time with 4000 mah  
-4.33v  
-0.980a - linux idle/minimum cpu  
-0.806a - monitor button off/linux idle/minimum cpu  
-android phone - 4ma sleep/120ma idle
+shutdown - .027a on 4.25v  
+idle/no script - .980a on 4.33v  
+sleep - .065a on 4.25v = 53 hours standby time with 4000 mah
 
 device 2 power figures  
 shutdown (battery switch open) - .025a on 12.6v  
