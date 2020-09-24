@@ -878,6 +878,11 @@ as much as 220ma additional power is used at screen external usb connector
 custom usb wiring without switch seems to have fixed it  
 still uses a lot of power compared to device 2 - could be cellular device
 
+pc stick based device limitations  
+voltage drop bug is very prominent with these due to high power draw  
+another problem is a total lack of any power saving features  
+the combination of these two problems make these devices untenable
+
 -----
 
 VIM3 Development
