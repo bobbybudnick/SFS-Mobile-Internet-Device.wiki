@@ -1115,11 +1115,11 @@ since charger is not detected then detect keyboard instead
 this allows for sleep when keyboard is not detected  
 uncomment in main thread to enable
 
-even more main thread fixes
-killall dhclient in cdc ethernet reconnect routine
-move adapter 5 check outside modem enumeration check
-increase dhclient timeout for cdc ethernet reconnect routine
-disable initial connect attempt for adapter 5
+even more main thread fixes  
+killall dhclient in cdc ethernet reconnect routine  
+move adapter 5 check outside modem enumeration check  
+increase dhclient timeout for cdc ethernet reconnect routine  
+disable initial connect attempt for adapter 5  
 disable eth0 at start
 
 ip and carrier route check saga  
