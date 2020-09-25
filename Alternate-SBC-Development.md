@@ -1041,18 +1041,25 @@ idle/no script - .980a on 4.33v
 sleep - .065a on 4.25v = 53 hours standby time with 4000 mah
 
 device 2 power figures  
-shutdown (battery switch open) - .025a on 12.6v  
-idle/keyboard/cpu minimum/no script - .255a/.335a on 12.6v  
-idle/keyboard/cpu minimum/script - .360a on 12.6v  
-sleep - .035a on 12.6v  
-gaming - .350a on 12.6v
+shutdown - .025a on 12.6v  
+idle/script - .350a on 12.6v  
+idle/no script - .345a/.310a on 12.6v  
+sleep - .034a on 12.6v  
+gaming - .330a on 12.6v
 
 device 3 power figures  
 shutdown - .021a on 4.23v  
 idle/keyboard/cpu minimum/no script - 1.07a/0.80a on 4.23v  
 idle/keyboard/cpu minimum/script - 1.07a/0.875a/1.2a on 4.23v  
 sleep - .065a on 4.23v  
-gaming - 0.90a/1.3a on 4.23v  
+gaming - 0.90a/1.3a on 4.23v
+
+device 4 power figures  
+shutdown - .043a on 13.5v  
+idle/script - .410a on 13.5v  
+idle/no script - .405a/.385a on 13.5v  
+sleep - .043 on 13.5v  
+gaming - .430a on 13.5v
 
 watt hour calculations  
 energy totals  
@@ -1108,6 +1115,13 @@ since charger is not detected then detect keyboard instead
 this allows for sleep when keyboard is not detected  
 uncomment in main thread to enable
 
+even more main thread fixes
+killall dhclient in cdc ethernet reconnect routine
+move adapter 5 check outside modem enumeration check
+increase dhclient timeout for cdc ethernet reconnect routine
+disable initial connect attempt for adapter 5
+disable eth0 at start
+
 ip and carrier route check saga  
 these checks are not reliable because of an etho avahi device with address  
 one way to handle it is to bring down eth0 at script start  
@@ -1138,4 +1152,22 @@ could be a failure of power supply or current limit on board
 does not matter though because voltage falls low quickly  
 as low as 3.97 and 4.05 immediately off the charger  
 obviously current limit is not so easily reached with higher voltage
+
+ethernet always up bug  
+iface eth0 inet manual as only ethernet entry in interfaces  
+managed=false in network manager config file  
+however this breaks standby mode  
+bring down eth0 through scripting instead
+
+standby failure bug  
+when networkmanager is not managing interfaces then bugs happen  
+usb does not shut off and device crashes and powers off  
+manually bringing down eth0 allows standby to function
+
+low signal bug with model 29  
+this device often says searching for signal  
+a vertical antenna on the top port improves the signal from 1 to 4 bars  
+the antenna does not completely stop the searching for signal issue  
+device is 10 feet from cellular signal booster with few obstructions  
+take advantage of mechanical joint in device and flex upward to improve signal
 
