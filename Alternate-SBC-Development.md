@@ -1171,3 +1171,8 @@ the antenna does not completely stop the searching for signal issue
 device is 10 feet from cellular signal booster with few obstructions  
 take advantage of mechanical joint in device and flex upward to improve signal
 
+proposed device  
+vim3/5" screen/new cellular device/6800mah 12v lithium ion battery  
+would have rough smartphone like shape  
+would be a reliable alternative to model 30
+
