@@ -984,20 +984,21 @@ optimal 4" monitor settings
 70 saturation as default
 
 modified files  
-backup setup phase 1  
-backup setup phase 2  
-backup kde 64 applications  
-backup modified kernel for multitouch  
-backup logind.conf for power button ignore  
-backup xorg.conf for vertical  
-backup main thread  
-backup xsession  
-backup debug menu  
-backup lightdm.conf for autologin  
-backup on screen keyboard  
-backup blacklist  
-backup easystroke main.cc  
-backup modified kernels
+setup phase 1  
+setup phase 2  
+kde 64 applications  
+modified kernel for multitouch  
+logind.conf for power button ignore  
+xorg.conf for vertical  
+main thread  
+xsession  
+debug menu  
+lightdm.conf for autologin  
+on screen keyboard  
+blacklist  
+easystroke main.cc  
+other modified kernels  
+interfaces
 
 limitations of small 3.7v batteries  
 4000mah battery is a little too overloaded  
