@@ -1177,3 +1177,47 @@ vim3/5" screen/new cellular device/6800mah 12v lithium ion battery
 would have rough smartphone like shape  
 would be a reliable alternative to model 30
 
+retroarch technical configuration  
+sdl2 needed for video driver  
+rgui needed for menu driver  
+verbose mode is needed to figure out what is failing  
+sdl2 support is broken for loading roms in the debian 1.7.3 version  
+libretro-fetch.sh with retroarch as an argument will grab retroarch alone  
+other fetch arguments will grab specific cores  
+build-config.sh and /dist/info has emulator specific information  
+can cd directly to retroarch folder for special compilation  
+special retroarch compilation can include flags and manual jobs adjustment  
+./configure --help will show build options  
+--disable-kms needed to avoid linking error during build  
+the link error was narrowed down to a source code file for kms  
+kms is for window manager less display output so no loss  
+newer version of retroarch and the addition of snes9x2002 works ok  
+snes versions are not available in debian repositories  
+sdl2 with opengl specified on the command line works ok  
+SDL_RENDER_DRIVER=opengl ./retroarch --verbose  
+game must be loaded, paused, then f1, then f1 again  
+this sequence avoids a freezing bug  
+overlays are not working because they require the gl2 driver  
+
+retroarch joystick configuration with 8bitdo zero 1 gamepad  
+pair joystick  
+configure joystick buttons in retroarch  
+remap retroarch f1 button to something on the gamepad  
+remap retroarch p button to something on the gamepad  
+adjust retroarch render size  
+force retroarch window to top
+
+kde and bluetooth device interaction  
+signal problems seem to be an issue  
+hcitool scan gives immediate results for regular devices  
+hcitool lescan tends to hang after a while for low energy devices  
+the lescan hang causes bluedevil to have trouble scanning for regular devices  
+move device closer and be patient and it will be found  
+pairing will fail unless the device is close as well  
+jstest will see the device but will not be able to properly test it  
+starting in shutter mode by holding select is a poison pill for bluez  
+hiconfig hci0 up and down may help  
+hciconfig hci0 reset may help  
+rfkill may help  
+disabling and trying to renable within kde completely crashes adapter until restart
+
