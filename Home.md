@@ -22,8 +22,8 @@ With support from hobbyist touchscreen manufacturers and some free time it is no
 
 When compared to a typical mobile device:  
 -Less attractive  
--Less battery life  
--No access to Google Play or the App Store  
+-Less battery life (this is becoming less so due to power saving techniques and larger batteries)  
+-No access to Google Play or the App Store (this is becoming less so due to due to emulation and larger RAM)  
 +No kind of user hostile software  
 +True multitasking  
 +Fully customizable
