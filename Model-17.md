@@ -43,4 +43,3 @@ Bill of materials
 1 x Yeeco small power board  
 1 x right angle type a to right angle micro usb
 
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/9.-Images-Download)
