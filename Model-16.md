@@ -35,5 +35,3 @@ Bill of materials
 1 x custom switched micro usb to right angle type a usb for screen  
 1 x mini switch
 
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/9.-Images-Download)
-
