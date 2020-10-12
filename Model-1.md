@@ -10,4 +10,3 @@
 
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20161016_093545.JPG)
 
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/9.-Images-Download)
