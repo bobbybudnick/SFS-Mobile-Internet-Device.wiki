@@ -50,4 +50,4 @@ One click router app for sharing cellular connection over ethernet.
 **Debug App**  
 The control panel for the smartphone features of the device.
 
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/5.-Touchscreen-Systems)
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Touchscreen-Systems)
