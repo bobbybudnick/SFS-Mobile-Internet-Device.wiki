@@ -15,52 +15,52 @@ Notification light
 Flashlight  
 Software i2c battery controls  
 Preliminary cellular location features  
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/8a.-Model-1)
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-1)
 
 # Model 2
 (unsupported)  
 This is an early attempt at making a thin design.  
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/8b.-Model-2)
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-2)
 
 # Model 3
 (unsupported)  
 This is a "Hackberry" device with a built-in keyboard.  
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/8c.-Model-3)
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-3)
 
 # Model 4
 (unsupported)  
 This is a cellular connected 7" MID/Tablet/Phone.  
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/8d.-Model-4)
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-4)
 
 # Model 5
 (no remaining example/unsupported)  
 This is a audio optimized 4G LTE device featuring a 5" screen.  
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/8e.-Model-5)
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-5)
 
 # Model 6
 (no remaining example/unsupported)  
 This is an attempt at making a small design.  
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/8f.-Model-6)
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-6)
 
 # Model 7
 (unsupported)  
 Easier to build evolution of Model 6 with new style power supply.   
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/8g.-Model-7)
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-7)
 
 # Model 8
 (no remaining example/unsupported)  
 Easier to build evolution of Model 6 with LTE radio protruding from top.  
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/8h.-Model-8)
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-8)
 
 # Model 9
 (no remaining example/unsupported)  
 This design is a compromise between size and speed.  
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/8i.-Model-9)
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-9)
 
 # Model Zero
 (unsupported)  
 This is the smallest and thinnest model available featuring a 4" 480x320 SPI screen.  
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/8j.-Model-Zero)
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-Zero)
 
 # Model 11
 (no remaining example/unsupported)  
@@ -95,7 +95,7 @@ Extra Notes:
 odroid c0/5" resistive screen/prototype  
 -older screen and cellular technology  
 -instability  
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/8k.-Model-15)
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-15)
 
 # Model 16
 (no remaining example/unsupported)   
@@ -117,7 +117,7 @@ lattepanda/5" screen/round/nonapplicable battery/bottom sideways cellular
 +speed  
 +stability  
 +x86 compatibility   
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/8l.-Model-16)
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-16)
 
 # Model 17
 (no remaining example/unsupported)  
@@ -139,7 +139,7 @@ odroid c0/5" screen/flat/modified side by side battery/bottom sideways cellular
 +onboard adc  
 +power usage  
 +heat production  
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/8m.-Model-17)
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-17)
 
 # Model 18
 (no remaining example/unsupported)  
@@ -166,7 +166,7 @@ lattepanda/5" screen/flat/stacked battery/stacked cellular
 +reduced battery wiring complexity  
 +reduced screen wiring complexity  
 +added voltmeter compared to model 16  
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/8n.-Model-21-23)
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-21-23)
 
 # Model 22
 (no remaining example/unsupported)  
@@ -187,7 +187,7 @@ lattepanda/4.3" screen/flat/stacked battery/stacked cellular
 +reduced battery wiring complexity  
 +even greater reduced screen wiring complexity compared to model 21  
 +added voltmeter compared to model 16   
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/8n.-Model-21-23)
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-21-23)
 
 # Model 24
 (no remaining example/unsupported)  
