@@ -9,4 +9,4 @@ The project typically only supports a narrow range of devices for resource reaso
 3. Connectivity (Optional):
 SIP Account for phone calls, e-mail account with external access, and a XMPP provider for private group communication.
 
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/2.-Start)
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Start)
