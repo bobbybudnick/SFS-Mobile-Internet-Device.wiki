@@ -13,4 +13,3 @@
 **Accessory Space - sliding keyboard shown:**
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20171013_165723.JPG)
 
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/9.-Images-Download)
