@@ -3,10 +3,10 @@ SOFTWARE IMAGES
 These images are covered by the same license as the code contained in this
 repository.
 
-Model 28/29/31 (VIM3):  
+Model 28/29/31/32 (VIM3):  
 https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/releases/tag/R23-Infinity-Image  
 https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/releases/tag/R23-Infinity-Code  
-build hardware to model 28/29/31 specifications  
+build hardware to model 28/29/31/32 specifications  
 flash iso with usb burning tool - customized for 1280x720 resolution  
 copy repository files to installed system  
 expand easystroke source code folder  
