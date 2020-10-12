@@ -28,5 +28,3 @@ model 23 4.3" has good view on left and right in portrait mode
 model 23 4.3" does not have 9c/unresponsive screen bug  
 model 23 313 is more stable / does not reboot like 340
 
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/9.-Images-Download)
-
