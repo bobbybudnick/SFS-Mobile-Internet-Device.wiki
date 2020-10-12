@@ -1197,3 +1197,124 @@ hciconfig hci0 reset may help
 rfkill may help  
 disabling and trying to renable within kde completely crashes adapter until restart
 
+-----
+
+VIM3 Development Continued
+
+sierra 340 failures on model 29 continued  
+same when device switched out  
+same when device moved away from board  
+better when cable moved away from board  
+very bad with direct connection under screen  
+much better when placed alongside with cable alongside  
+needed to be farther away from vim3  
+mbim-proxy uses 100% cpu - could be cause or symptom  
+killing mbim-proxy causes it to be restarted and no more 100% cpu
+
+device 5 design imperatives  
+there is nothing that really excludes the 4.3" or 5"  
+for 4.3" input usb on bottom  
+for 4.3" input usb flush with battery edge  
+usb flush with special connector comes at cost of height  
+if you have the height then you should try to fit things under it  
+this makes building more complicated and increases overheat chances  
+4.3" with flush right angle connector allows for attaching screen close  
+with close screen attachment the sbc can be attached opposite screen  
+with the 5" screen you are only adding 2cm to top and 1cm to sides  
+15mm minimum thickness with 4.3" screen on screen side of battery  
+15mm minimum thickness with 5" screen on screen side of battery  
+makes more sense to use the 5" screen if we can support it electrically  
+battery sandwich between screen and sbc is similar to model 30 layout
+
+device 5 screen issues  
+screen touch failed on boot  
+works after shutdown then boot again  
+might should consider trying to turn power button functionality back on  
+this worked again but next time it fails try reloading hid-multitouch
+
+device 5 power figures  
+.025a at 12.7v - shutdown  
+.410a at 12.7v - idle/no script  
+.420a at 12.7v - idle/script  
+.460a at 12.7v - gaming
+
+retroarch improvements  
+threaded video increases performance and may fix menu bug when starting  
+do not pause when focus lost may fix freeze when focus lost
+
+xsessionrc improvements  
+sleeps here slow the boot down  
+move all code and sleeps to child thread  
+turn off big processor cores by default here
+
+main thread improvements  
+timeout in route/carrier check was too short so increase to 30 seconds  
+execessive dhclient requests may cause cellular device to reboot  
+dhclient requests may not be necessary at all  
+dhclient code on route/carrier and ip checks cleaned up
+
+debug menu improvements  
+add option to turn big cores on and off  
+for falkon turn big cores off and high power on and animated scroll off  
+for snes emulation turn big cores off and low power on and threaded video on
+
+8bitdo zero failure  
+after battery ran out this failed to work  
+does not show up in bluetooth list  
+fix is to turn on with start and then hold select several seconds
+
+further main thread improvements  
+can be in state where modem has reset and modemmanager does not notice  
+mmcli -S works to rescan for modems  
+set to rescan automatically when mmcli -L finds nothing
+
+even more main thread improvements  
+it is possible the the cellular device resets more than 10 times  
+this will make a 2 digit or larger number in mmcli -L which was not handled  
+now modem enumeration can handle any index number
+
+continued main thread improvements  
+touch fails  
+add touch calibration to new modem enumeration
+
+intractible usb problems  
+confirmed on model 32  
+because the problem is in hardware any software workaround will not work  
+can be in state when screen/cellular device is no longer initialized by kernel  
+try to switch cellular device from hub direct to sbc  
+switch screen direct from sbc to hub  
+the screen does not brown out this way  
+less wiring and less unshielded wiring is used by the celluar device this way  
+this is less wiring that could become a receive or transmit antenna  
+the problem appears to lie in device to sbc usb emi or sbc usb to device emi  
+there was a pronounced ping delay with old wiring  
+with new wiring pings transmit immediately as expected  
+if the problem is still bad then cellular wiring can be shielded with foil tape  
+the problem should not be as bad as it was  
+with a reduced problem occurence then software workarounds may be sufficient  
+model 29 somewhat reliable with direct cellular connect albeit different port  
+model 28 appears to have gotten away with having cellular plugged to hub  
+sometimes you can get away with cellular to hub but sometimes you can not  
+screen is attached to hub which is attached to left port and cellular to right  
+cellular is attached to white right angle to right angle extension  
+it is clearly improved with direct cellular connection to sbc after testing
+
+more 8bitdo zero information  
+initially the controller comes setup with nintendo switch configuration  
+if it gets set to another mode it will not pair immediately  
+switch back to nintendo switch mode with y + power
+
+retroarch freezes  
+sometimes freezes when loading or saving states  
+when save freezes occur the game is correctly saved regardless
+
+black screen failures on device 5 - could be hdmi output flickering instead???  
+try moving controller further above screen - failed  
+try direct wiring screen to hub  
+try built in usb wiring in gpio  
+try abandoning third usb port and using bluetooth microphone and keyboard  
+happens after hours of gaming  
+the current idea is that something on the board overheats and interrupts hdmi  
+more evidence points to brownout - when script runs and hub connected  
+brownout does not occur when screen also has external power
+
