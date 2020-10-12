@@ -196,4 +196,4 @@ Reliable.  No power switch.  The king of all power supplies.  Onboard charging w
 **Drok 3A power supply**  
 https://www.amazon.com/Converter-DROK-Voltage-Regulator-Transformer/dp/B00C92Y1G6/ref=sr_1_19_sspa?keywords=3a+5v+step+up+-adjustable&qid=1550868132&s=gateway&sr=8-19-spons&psc=1
 
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/4.-Software-Review)
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Software-Review)
