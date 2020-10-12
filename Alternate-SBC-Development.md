@@ -887,30 +887,6 @@ the combination of these two problems make these devices untenable
 
 VIM3 Development
 
-Device 1  
-this first attempt has a more smartphone like shape and is much thinner  
-for the user that needs a sleeker more normal looking device  
-4" screen keeps power usage under control for 3.7v battery  
-subject to standby limitation and battery voltage drop concerns
-
-Device 2  
-this second device is more brick shaped to accomodate a colossal battery  
-built for record breaking battery life  
-4" screen fits profile of battery and houses hub beneath  
-subject to standby limitation and battery danger concerns
-
-Device 3  
-the third device in this series was a failed prototype  
-had the promise of a smartphone layout with 5" screen  
-resets even when usb-c and vin are connected together with supply  
-doomed by combination of power conversion/5v input/battery voltage drop
-
-Device 4  
-the fourth iteration is another brick phone  
-takes advantage of the wide availability of 12v lead acid batteries  
-12v allows for 5" screen electrically  
-subject to weight and size concerns
-
 device 1 general layout  
 board flat against screen is ultimately best  
 board on same plane as cellular  
