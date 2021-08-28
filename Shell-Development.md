@@ -14,6 +14,11 @@ carefully slide the device into the shell
 colored tape can be used to match the filament color and fill in gaps  
 for better cellular performance/cooling the bottom can be left untaped
 
+Spool notes  
+spool naturally becomes more difficult to unspool when low on filament  
+some clunking may be acceptable for higher speeds  
+speed can be set on printer proportional to how much is left on spool
+
 Troubleshooting  
 
 stringy prints/sometimes bad layer adhesion/extruder clunking  
