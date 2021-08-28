@@ -1327,357 +1327,357 @@ Embracing the advantages of ARM and x86
 
 x86 development with Lattepanda Alpha and Delta
 
-design imperatives
-switched power to screen and cellular device with single switch
-best to elminate any hubs from the equation
-4.3" screen to reduce bulk and power draw
-12v power only with no stepdowns
-bluetooth has to be working
-screen with built in audio amplifier
+design imperatives  
+switched power to screen and cellular device with single switch  
+best to elminate any hubs from the equation  
+4.3" screen to reduce bulk and power draw  
+12v power only with no stepdowns  
+bluetooth has to be working  
+screen with built in audio amplifier  
 working suspend mode
 
-lattepanda alpha alternatives
-delta seems good for now
-rock pi x is another higher voltage x86 sbc choice
+lattepanda alpha alternatives  
+delta seems good for now  
+rock pi x is another higher voltage x86 sbc choice  
 a usb-c pc stick would be another choice
 
-typo keyboard for iphone 5
-this is the smallest available keyboard of any type
-will work with battery disconnected
-should wire leads in parallel with one of the type a connectors
-best to clip battery leads to avoid board damage
-add \x03 for % to send a ctrl-c
-add \E[A for ( to send a up
-add \E[B for ) to send a down
-add \t for + to send a tab
+typo keyboard for iphone 5  
+this is the smallest available keyboard of any type  
+will work with battery disconnected  
+should wire leads in parallel with one of the type a connectors  
+best to clip battery leads to avoid board damage  
+add \x03 for % to send a ctrl-c  
+add \E[A for ( to send a up  
+add \E[B for ) to send a down  
+add \t for + to send a tab  
 gestures would be better for unsupported keys
 
-red herrings with typo keyboard and gaming
-backspace does not work even though it repeats properly
-keyboard and square key which somehow do not work
-typo letter keys which do not repeat and somehow do not work
-corrupted retroarch configuration
-whether the screen overlay shows button presses or not
-xmodmap -e just does not work sometimes
-do not let xmodmap autostart and use a different name
-new version of retroarch is no better and has broken sound
-remap non working keys with xmodmap still does not work
-most keys cannot repeat so xdotool is of little use
+red herrings with typo keyboard and gaming  
+backspace does not work even though it repeats properly  
+keyboard and square key which somehow do not work  
+typo letter keys which do not repeat and somehow do not work  
+corrupted retroarch configuration  
+whether the screen overlay shows button presses or not  
+xmodmap -e just does not work sometimes  
+do not let xmodmap autostart and use a different name  
+new version of retroarch is no better and has broken sound  
+remap non working keys with xmodmap still does not work  
+most keys cannot repeat so xdotool is of little use  
 even with repeat xdotool timing would be difficult
 
-retroarch settings
-retroarch cores folder set to where cores were compiled
-space and enter set to a and b for touch and typo
-snes overlay turned on for touch and typo
-overlay on in menus for touch and typo
-5x windowed scale
-force 0/100 position for retroarch in kwin rules
-audio volume set to 8
-buttons set for controllers
+retroarch settings  
+retroarch cores folder set to where cores were compiled  
+space and enter set to a and b for touch and typo  
+snes overlay turned on for touch and typo  
+overlay on in menus for touch and typo  
+5x windowed scale  
+force 0/100 position for retroarch in kwin rules  
+audio volume set to 8  
+buttons set for controllers  
 select + start menu option turned on for controllers
 
-gaming extra
-mount steelseries/zero2 gamepad on top of keyboard with velcro and keep screen visible
-kdialog script to switch typo/pocket/steelseries/zero2 retroarch configurations
-retroarch should handle emulation and pc games should work ok with keyboard and touch
+gaming extra  
+mount steelseries/zero2 gamepad on top of keyboard with velcro and keep screen visible  
+kdialog script to switch typo/pocket/steelseries/zero2 retroarch configurations  
+retroarch should handle emulation and pc games should work ok with keyboard and touch  
 80ma at 12.75v new device standby as control for further devices
 
-mechwarrior 2 on vmware x86 host
-mechwarrior 2 windows needs windows 7 or earlier
-vmware tools needs windows 7 sp1 64
-vmware tools install is greyed until guest floppy drive is removed
-sp1 cannot be copied in the standard way without vmware tools
-shared folders do not work without vmware tools
-use host only networking and setup standard host network share for sp1
-windows 95 compatibility required to bypass movie on windows 8 64
-windows 95 compatibility required to bypass movie on windows 7 sp1 64
-missions do not launch on windows 8 64
-missions do not launch on windows 7 sp1 64
-mechvm works on all newer windows versions but is not the same experience
-dos versions may work on newer windows with dosbox without mechvm
-some errors on windows xp sp3 when installing vmware tools but it works
-manual install needed on xp for mw2 for missions to load
-updated files from the download folder needed to be copied to start mw2 on xp
-mechwarrior 2 configured for wsad keyboard and mouse control
-vmware does not support bluetooth controllers
-best to map controller input to keyboard keys for mechwarrior 2
-missions may work on 7/8/10 if properly installed and modified as with xp
-slugs patch was required for mechlab to allow for a custom mech
-not sure if mouse emulation or reconfiguring mw2 for joystick to keyboard is best
-mouse emulation is best because emulator stays the same and movement will be better
-will need a joy2key like program with joystick mouse support
-this may be good for general use games and programs also
-use win98/me compatibility for windows xp
-ultimately mechwarrior 2 is kind of basic
-farpatcher to increase view distance only works on dos
-mechwarrior 2 does not feature throttle decay like the later versions
+mechwarrior 2 on vmware x86 host  
+mechwarrior 2 windows needs windows 7 or earlier  
+vmware tools needs windows 7 sp1 64  
+vmware tools install is greyed until guest floppy drive is removed  
+sp1 cannot be copied in the standard way without vmware tools  
+shared folders do not work without vmware tools  
+use host only networking and setup standard host network share for sp1  
+windows 95 compatibility required to bypass movie on windows 8 64  
+windows 95 compatibility required to bypass movie on windows 7 sp1 64  
+missions do not launch on windows 8 64  
+missions do not launch on windows 7 sp1 64  
+mechvm works on all newer windows versions but is not the same experience  
+dos versions may work on newer windows with dosbox without mechvm  
+some errors on windows xp sp3 when installing vmware tools but it works  
+manual install needed on xp for mw2 for missions to load  
+updated files from the download folder needed to be copied to start mw2 on xp  
+mechwarrior 2 configured for wsad keyboard and mouse control  
+vmware does not support bluetooth controllers  
+best to map controller input to keyboard keys for mechwarrior 2  
+missions may work on 7/8/10 if properly installed and modified as with xp  
+slugs patch was required for mechlab to allow for a custom mech  
+not sure if mouse emulation or reconfiguring mw2 for joystick to keyboard is best  
+mouse emulation is best because emulator stays the same and movement will be better  
+will need a joy2key like program with joystick mouse support  
+this may be good for general use games and programs also  
+use win98/me compatibility for windows xp  
+ultimately mechwarrior 2 is kind of basic  
+farpatcher to increase view distance only works on dos  
+mechwarrior 2 does not feature throttle decay like the later versions  
 lack of high view distance kills it but a great game for the time
 
-mechwarrior 3 on vmware x86 host - host and native os is windows 8
-installed from iso/patched/no cd added
-hardware mode has blurry blocks/software works but is ugly on xp on vmware
-98/me compatiblity did not fix hardware mode on xp on vmware
-radeon mw3patchdraw patch did not fix hardware mode on xp on vmware
-dgvoodoo does not work because of dx11 on xp
-dgvoodoo causes directx6 error on windows 7 sp1 64 on vmware
-dgvoodoo requires .net upgrade on windows 7 sp1 64 on vmware
-windows 7 sp1 64 works with hardware mode without dgvoodoo
-game can use up to 1600x1200 with registry edits
-1600x1200 causes crash every time on vmare but 1280x1024 works ok
-mech3hires v1 patch works to prevent crash on escape with 1280x1024
-mech3hires v2 only enables option menu so not tested
-mech3hires v4 crashes on all included resolutions
-mech3hires v5 patch crashes on any resolution except 800x600 and 640x480
-nglide wrapper will not work because the game is not glide compatible
-try dxwnd directx troubleshooter in vmware or native
-try wine3d windows wine emulation in vmware or native
-ctrl + numpad 0 causes torso twist to function
-vsync added in vmware vmx configuration file
-vmware mouse behavior is better in windows 7 sp1 64 than xp
-performance is low in hardware mode in windows 7 sp1 64 in vmware
-needs to be installed rather than ripped native just as in vmware
-microsoft basic render driver in dgvoodoo native causes same dx6 error as vmware
-control scheme must be loaded into registry from ui the first time
-dgvoodoo only needs option to disable and passthru to directx to let driver handle it
-passthru does not allow for forced resolutions but custom and mod should work
-dgvoodoo works on windows 7 64 on vmware but 1600x1200 does not
-slower on windows 7 vmware but ok with graphics not underclocked
-vmware helps during missions with snapshot feature
-ultimately too hard and kind of bad
-mechwarrior 2 somehow feels and even looks better
-the difficulty - somewhat addressed by allowing more salvage with cheat engine
-the drab color scheme - not addressed
-the lack of mechs - not addressed
-the resolution - native allowed for 1600x1200 resolution
+mechwarrior 3 on vmware x86 host - host and native os is windows 8  
+installed from iso/patched/no cd added  
+hardware mode has blurry blocks/software works but is ugly on xp on vmware  
+98/me compatiblity did not fix hardware mode on xp on vmware  
+radeon mw3patchdraw patch did not fix hardware mode on xp on vmware  
+dgvoodoo does not work because of dx11 on xp  
+dgvoodoo causes directx6 error on windows 7 sp1 64 on vmware  
+dgvoodoo requires .net upgrade on windows 7 sp1 64 on vmware  
+windows 7 sp1 64 works with hardware mode without dgvoodoo  
+game can use up to 1600x1200 with registry edits  
+1600x1200 causes crash every time on vmare but 1280x1024 works ok  
+mech3hires v1 patch works to prevent crash on escape with 1280x1024  
+mech3hires v2 only enables option menu so not tested  
+mech3hires v4 crashes on all included resolutions  
+mech3hires v5 patch crashes on any resolution except 800x600 and 640x480  
+nglide wrapper will not work because the game is not glide compatible  
+try dxwnd directx troubleshooter in vmware or native  
+try wine3d windows wine emulation in vmware or native  
+ctrl + numpad 0 causes torso twist to function  
+vsync added in vmware vmx configuration file  
+vmware mouse behavior is better in windows 7 sp1 64 than xp  
+performance is low in hardware mode in windows 7 sp1 64 in vmware  
+needs to be installed rather than ripped native just as in vmware  
+microsoft basic render driver in dgvoodoo native causes same dx6 error as vmware  
+control scheme must be loaded into registry from ui the first time  
+dgvoodoo only needs option to disable and passthru to directx to let driver handle it  
+passthru does not allow for forced resolutions but custom and mod should work  
+dgvoodoo works on windows 7 64 on vmware but 1600x1200 does not  
+slower on windows 7 vmware but ok with graphics not underclocked  
+vmware helps during missions with snapshot feature  
+ultimately too hard and kind of bad  
+mechwarrior 2 somehow feels and even looks better  
+the difficulty - somewhat addressed by allowing more salvage with cheat engine  
+the drab color scheme - not addressed  
+the lack of mechs - not addressed  
+the resolution - native allowed for 1600x1200 resolution  
 the performance - native allowed for better performance
 
-super mario rpg
-reverse a and b in input settings
-change aspect ratio from 4:3 to unchanged
-snes9x 2005 has best sound and cpu efficiency
+super mario rpg  
+reverse a and b in input settings  
+change aspect ratio from 4:3 to unchanged  
+snes9x 2005 has best sound and cpu efficiency  
 change audio to 15 in config file and anything over creates more distortion
 
-notes on screen orientation
-some sbc like raspberry pi set orientation at boot in a system specific config file
-some sbc like odroid c0 set orientation with special directives in xorg.conf
+notes on screen orientation  
+some sbc like raspberry pi set orientation at boot in a system specific config file  
+some sbc like odroid c0 set orientation with special directives in xorg.conf  
 some sbc like lattepanda set orientation like pc with xrandr and gui equivalents
 
-notes on touch orientation
-it is best practice to use xinput_calibrator even on capacitive screens
-this gives 99-calibration.conf data for xorg so touch works at boot
+notes on touch orientation  
+it is best practice to use xinput_calibrator even on capacitive screens  
+this gives 99-calibration.conf data for xorg so touch works at boot  
 if script sets up touch this gives less flexibility because it is dependent on script
 
-failure of video playback
-test video fails to play
-mplayer no longer being maintained
+failure of video playback  
+test video fails to play  
+mplayer no longer being maintained  
 install mpv
 
-the wakeup problem - x86 wakeup with the power button
-important otherwise a keyboard is needed which is awkward
-touchscreen does not cause a wakeup
-terryza - works when elogind disabled
-aoxun - works when elogind disabled
+the wakeup problem - x86 wakeup with the power button  
+important otherwise a keyboard is needed which is awkward  
+touchscreen does not cause a wakeup  
+terryza - works when elogind disabled  
+aoxun - works when elogind disabled  
 lattepanda - works when elogind disabled
 
-difficulty of charging on 3.7v system
-barrel connectors and long lengths of charging cable contribute to voltage drop
-some devices are worse than others but it is difficult to charge fully
-one strategy is to overvolt but that is dangerous without a sufficient load
+difficulty of charging on 3.7v system  
+barrel connectors and long lengths of charging cable contribute to voltage drop  
+some devices are worse than others but it is difficult to charge fully  
+one strategy is to overvolt but that is dangerous without a sufficient load  
 with 12v becuse of the reduced voltage drop this is less of an issue
 
-bios edits
-alpha turn off micro sd to avoid kernel errors
+bios edits  
+alpha turn off micro sd to avoid kernel errors  
 alpha or delta turn off ethernet if it is blocked
 
-new cellular device
-VSVABEFV brand
-works with us lte frequencies
-uses modern qualcomm 4g chip with 150mbps download speed
-as small as any cellular device but has wifi hotspot
-can work with dongle mode and hotspot simultaneously
-hotspot mode may be required for proper cellular signal
-acts as usb cdc ethernet device when connected in dongle mode
-dongle mode does not work in windows 8 32 bit on test computer
+new cellular device  
+VSVABEFV brand  
+works with us lte frequencies  
+uses modern qualcomm 4g chip with 150mbps download speed  
+as small as any cellular device but has wifi hotspot  
+can work with dongle mode and hotspot simultaneously  
+hotspot mode may be required for proper cellular signal  
+acts as usb cdc ethernet device when connected in dongle mode  
+dongle mode does not work in windows 8 32 bit on test computer  
 configuration page is at 192.168.1.1 and uses password admin
 
-new mobile device
-ultra thin device with lattepanda delta/advanced 4g device/5" capacitive screen
-custom unbalanced 12.6v 4000mah series charging battery pack
-wired to be able to charge even with switch off
-voltage drop during boot - 12.2v
-voltage drop after boot - 12.4v
-voltage drop at immediate sleep after boot - 12.5v then back to 12.6v 2:55pm
-this indicates that the batteries conceptually are very strong
-do a final check on charger polarity while disconnected at charger side before charge
-set charger voltage to 12.6v exactly and current to 300ma
-test charger output off at sleep - dangerous because of charger capacitance et al
-test charger output on at sleep - possible with charger limits enabled
-test charger output off at bios - dangerous because of charger capacitance et al
-test charger output on at bios - dangerous because demand current might be high et al
-the batteries will wear less and take a more equal charge if demand current is low
-devices with this battery configuration should sleep as much as possible
-constant vigilance for overheating and bulging should be exercised during charge
-the idea here is to follow all battery safety rules except series charging rules
-may have to get used to a long and slow charge
-tight charger parameters/sleep on - works fine / charges slow / .041a
+new mobile device  
+ultra thin device with lattepanda delta/advanced 4g device/5" capacitive screen  
+custom unbalanced 12.6v 4000mah series charging battery pack  
+wired to be able to charge even with switch off  
+voltage drop during boot - 12.2v  
+voltage drop after boot - 12.4v  
+voltage drop at immediate sleep after boot - 12.5v then back to 12.6v  
+this indicates that the batteries conceptually are very strong  
+do a final check on charger polarity while disconnected at charger side before charge  
+set charger voltage to 12.6v exactly and current to 300ma  
+test charger output off at sleep - dangerous because of charger capacitance et al  
+test charger output on at sleep - possible with charger limits enabled  
+test charger output off at bios - dangerous because of charger capacitance et al  
+test charger output on at bios - dangerous because demand current might be high et al  
+the batteries will wear less and take a more equal charge if demand current is low  
+devices with this battery configuration should sleep as much as possible  
+constant vigilance for overheating and bulging should be exercised during charge  
+the idea here is to follow all battery safety rules except series charging rules  
+may have to get used to a long and slow charge  
+tight charger parameters/sleep on - works fine / charges slow / .041a  
 charge while running at 500ma works ok
 
-grub fix 1
-grub is bugged after messing around with operating systems
-bootup in rescue mode from usb installer and mount system root
-mount and or create efi partition as first partition
+grub fix 1  
+grub is bugged after messing around with operating systems  
+bootup in rescue mode from usb installer and mount system root  
+mount and or create efi partition as first partition  
 run grub-install now that the system is automatically chrooted
 
-grub fix 2
-after a fresh install grub stil fails with a command line
-grub prefix is looking for a debian folder which does not exist
-this prefix appears to be hardcoded into the grub efi files
+grub fix 2  
+after a fresh install grub stil fails with a command line  
+grub prefix is looking for a debian folder which does not exist  
+this prefix appears to be hardcoded into the grub efi files  
 copy the /boot/efi/devuan folder to debian to fix
 
-768x1026 shown in xrandr bug
-caused by xrandr framebuffer change by scaling
+768x1026 shown in xrandr bug  
+caused by xrandr framebuffer change by scaling  
 use panning instead of scaling to fix
 
-mouse movement bug
-scaling required to free mouse on device 1 - not required on device 2
-hdmi names are slightly different between devices
-panning option can be used instead to keep 1x1 scaling
-xrandr runs and sets panning area larger than current resolution
-xdotool focuses mouse on the bugged and or expanded area
-xrandr runs again and disables panning
+mouse movement bug  
+scaling required to free mouse on device 1 - not required on device 2  
+hdmi names are slightly different between devices  
+panning option can be used instead to keep 1x1 scaling  
+xrandr runs and sets panning area larger than current resolution  
+xdotool focuses mouse on the bugged and or expanded area  
+xrandr runs again and disables panning  
 finally the mouse becomes unlocked
 
-linphone data sms testing
-for devices or plans without sms support
-linphone sms send broken
+linphone data sms testing  
+for devices or plans without sms support  
+linphone sms send broken  
 linphone sms receive working
 
-router script notes
-useful to have a physical ethernet switch to switch between hardline and mid
+router script notes  
+useful to have a physical ethernet switch to switch between hardline and mid  
 pfsense firewall at minimum must have filters reloaded
 
-PCSX2 optimizations
-1.4.0
-salvaging some functionality from an otherwise slow emulator
-about 75% average speed is normal
-tune everything as much as possible
-sdl sound, sdl api alsa, linear interpolation
-change sound to async mix to play sound at full speed
-change window resolution to 720x480 to stretch across screen
-change zoom to 0 to fill screen
-disable all cpu security mitigations - no more than 5% difference
-skipdraw causes glitches and does not increase speed
-frameskip causes glitches and does not increase speed
-ee, iop, and vu 1 and 2 sub options do not increase speed
-1.5.0
-too slow
-only debian binary is supposedly slow
-about 50% average speed is normal
-set gsdx plugin to use sse 4.1
-set gamepad plugin to legacy
-turn off large framebuffer
-1.6.0
-probably too ambitous for a binary installation
+PCSX2 optimizations  
+1.4.0  
+salvaging some functionality from an otherwise slow emulator  
+about 75% average speed is normal  
+tune everything as much as possible  
+sdl sound, sdl api alsa, linear interpolation  
+change sound to async mix to play sound at full speed  
+change window resolution to 720x480 to stretch across screen  
+change zoom to 0 to fill screen  
+disable all cpu security mitigations - no more than 5% difference  
+skipdraw causes glitches and does not increase speed  
+frameskip causes glitches and does not increase speed  
+ee, iop, and vu 1 and 2 sub options do not increase speed  
+1.5.0  
+too slow  
+only debian binary is supposedly slow  
+about 50% average speed is normal  
+set gsdx plugin to use sse 4.1  
+set gamepad plugin to legacy  
+turn off large framebuffer  
+1.6.0  
+probably too ambitous for a binary installation  
 was indeed too ambitious with outdated libwx and libc
 
-340 notes
-extremely reliable when connected to data
-bounces around networks when not connected to data and is slow to respond
-searching problem has no fix but may be related to phone type sim card
-has error sometimes that has it staying connected to data when device goes to sleep
-when connected to data and host awakens the device will be unresponsive
-if unresponsive the only fix is to power cycle
-a power cycle requires physical movement or a switch on most hosts
-as mentioned before one fix is to script a disconnect before sleep
+340 notes  
+extremely reliable when connected to data  
+bounces around networks when not connected to data and is slow to respond  
+searching problem has no fix but may be related to phone type sim card  
+has error sometimes that has it staying connected to data when device goes to sleep  
+when connected to data and host awakens the device will be unresponsive  
+if unresponsive the only fix is to power cycle  
+a power cycle requires physical movement or a switch on most hosts  
+as mentioned before one fix is to script a disconnect before sleep  
 another fix is to put the device on a hub or wiring with an off switch for sleep
 
-kamoso
-replaces kamerka
-needs gstreamer1.0-plugins-bad
+kamoso  
+replaces kamerka  
+needs gstreamer1.0-plugins-bad  
 preview looks like it has a red hue but actual capture is fine
 
-xvkbd failures
-when typing a window covers the numbers making them unusable
+xvkbd failures  
+when typing a window covers the numbers making them unusable  
 hold right click on xvkbd/choose property/unchoose integrate completion panel
 
-new distribution onscreen keyboards
-matchbox - broken - wrecks other windows on screen
-onboard and florence - not tested
-xvkbd - works ok
-QT_IM_MODULE=qtvirtualkeyboard nameofprogram
-.bashrc works only for falkon and /etc/environment works for all qt programs
+new distribution onscreen keyboards  
+matchbox - broken - wrecks other windows on screen  
+onboard and florence - not tested  
+xvkbd - works ok  
+QT_IM_MODULE=qtvirtualkeyboard nameofprogram  
+.bashrc works only for falkon and /etc/environment works for all qt programs  
 may need to remove dictionary to prevent autocomplete and gesture conflicts
 
 -----
 
 Custom battery pack development
 
-summary
-the benefits of higher voltage input are clear for stability and battery life
-however the existing 3s batteries use low quality cells and electronics
+summary  
+the benefits of higher voltage input are clear for stability and battery life  
+however the existing 3s batteries use low quality cells and electronics  
 with a diy series battery pack there is potential for improvement
 
-balance charging proposal
-2 small charge boards can be added with a single microusb between them
+balance charging proposal  
+2 small charge boards can be added with a single microusb between them  
 also a so called 2s charger board could be used
 
-the first question is whether 2 is going to be significantly thinner than 3
-2 x 16000 mah batteries are the same thickness as small blue 3s but more capacity
-2 x 4000 mah batteries are about a third the thickness of small blue 3s
+the first question is whether 2 is going to be significantly thinner than 3  
+2 x 16000 mah batteries are the same thickness as small blue 3s but more capacity  
+2 x 4000 mah batteries are about a third the thickness of small blue 3s  
 3 x 4000 mah batteries are about half the thickness of small blue 3s
 
-the second question is whether the lattepanda can work from 2s lithium ion
-3s balanced is out of the question because of electrical complexity
+the second question is whether the lattepanda can work from 2s lithium ion  
+3s balanced is out of the question because of electrical complexity  
 2s may be more efficient than 3s because step down to many 5v components is less
 
-no way that a usb-c powerbank is going to work better than this
-it uses up the usb-c port
-it will have poor plug and unplug behavior with external power
-it is rated for capacity at 3.7v so the largest will be only like small blue 3s
+no way that a usb-c powerbank is going to work better than this  
+it uses up the usb-c port  
+it will have poor plug and unplug behavior with external power  
+it is rated for capacity at 3.7v so the largest will be only like small blue 3s  
 it has a cover and extra electronics that will increase the size
 
-necessity of balance charging
-this is really not necessary and a shame it has taken so long to realize this
-to be super safe an individual charge connector could be added to each battery
-the device could be shutdown and each battery charged individually if necessary
-the blue 3s batteries may not even use balance charging anyway
+necessity of balance charging  
+this is really not necessary and a shame it has taken so long to realize this  
+to be super safe an individual charge connector could be added to each battery  
+the device could be shutdown and each battery charged individually if necessary  
+the blue 3s batteries may not even use balance charging anyway  
 this would allow for 3s 4000 mah packs if necessary without any circuitry
 
-given the lack of alternatives and balancing is not necessary a pack can be specified
-2 x or 3 x 4000 mah packs
-charge connector
-power switch
+given the lack of alternatives and balancing is not necessary a pack can be specified  
+2 x or 3 x 4000 mah packs  
+charge connector  
+power switch  
 voltmeter
 
-thickness
-new device - 3cm or 1 1/8" - failed
-second new device - 3.3cm
+thickness  
+new device - 3cm or 1 1/8" - failed  
+second new device - 3.3cm  
 existing device - 6cm
 
-new device
-5" screen
-lattepanda delta
-2s 4000 mah lithium polymer - failed
-long slim cellular device
+new device  
+5" screen  
+lattepanda delta  
+2s 4000 mah lithium polymer - failed  
+long slim cellular device  
 direct switched usb ports for cellular and screen
 
-2s failure with lattepanda delta
-not enough voltage
+2s failure with lattepanda delta  
+not enough voltage  
 there is no recourse
 
-would a single 4.2v charger in parallel with 3 batteries work???
-batteries cannot be connected in series and in parallel
-even to just a charger not to themselves???
+would a single 4.2v charger in parallel with 3 batteries work???  
+batteries cannot be connected in series and in parallel  
+even to just a charger not to themselves???  
 to charge with one charger they would have to be in parallel which is impossible
 
-concerns about lack of balance charging
-it seems that one battery could indeed over charge
-a scary proposition
-we should continue on with 3s regardless because there is little choice
-3 individual chargers externally or internally is too complicated
-3 individual chargers externally or internally could cause ground loop
-really the fear may be overblown because it seems that the charge would self regulate
-using external charger balancing feature would be too clumsy
+concerns about lack of balance charging  
+it seems that one battery could indeed over charge  
+a scary proposition  
+we should continue on with 3s regardless because there is little choice  
+3 individual chargers externally or internally is too complicated  
+3 individual chargers externally or internally could cause ground loop  
+really the fear may be overblown because it seems that the charge would self regulate  
+using external charger balancing feature would be too clumsy  
 can use 3s bms with balance if this fails and the project survives the failure
 
 
@@ -1685,53 +1685,53 @@ can use 3s bms with balance if this fails and the project survives the failure
 
 ARM development with VIM 3
 
-vim 3 advantages vs lattepanda delta and alpha
-smaller
-cheaper
-lighter
-uses less power
-usb turns off when asleep
-better button location
+vim 3 advantages vs lattepanda delta and alpha  
+smaller  
+cheaper  
+lighter  
+uses less power  
+usb turns off when asleep  
+better button location  
 works with 2s instead of 3s
 
-vim 3 disadvantages vs lattepanda delta and alpha
-speed
-software compatibility
+vim 3 disadvantages vs lattepanda delta and alpha  
+speed  
+software compatibility  
 3d capability
 
-2s advantages vs 3s
-smaller
-cheaper
-lighter
-safer
+2s advantages vs 3s  
+smaller  
+cheaper  
+lighter  
+safer  
 simpler
 
-proposed device general notes
-all previous designs vim 3 based were unfortunately harvested for parts
-compared to thinnest possible x86 design
-x86 stick designs do not count because of slow speed/generally 5v input/sleep issues
-thinnest x86 design - 1.5 inches thickness
-proposed design - 1.1 inches thickness
+proposed device general notes  
+all previous designs vim 3 based were unfortunately harvested for parts  
+compared to thinnest possible x86 design  
+x86 stick designs do not count because of slow speed/generally 5v input/sleep issues  
+thinnest x86 design - 1.5 inches thickness  
+proposed design - 1.1 inches thickness  
 proposed design is smaller in footprint at 2 inches shorter and the same width
 
-vim 3 recovery procedure
-in the event the os is rendered unbootable
-ideally a backup should be made regularly with usb burning tool
-a backup should be made with usb burning tool to recover recent files after a failure
-restore old backup or modify existing backup externally or flash new os and start over
+vim 3 recovery procedure  
+in the event the os is rendered unbootable  
+ideally a backup should be made regularly with usb burning tool  
+a backup should be made with usb burning tool to recover recent files after a failure  
+restore old backup or modify existing backup externally or flash new os and start over  
 this is a clear disadvantage to an arm device with emmc storage
 
-power usage figures
-x86 control is .041a at 12.60v at sleep with 12.6v indicated at battery
-sleep - .026a at 8.40v with 8.32v indicated at battery
-sleep - .026a at 8.45v with 8.40v indicated at battery
+power usage figures  
+x86 control is .041a at 12.60v at sleep with 12.6v indicated at battery  
+sleep - .026a at 8.40v with 8.32v indicated at battery  
+sleep - .026a at 8.45v with 8.40v indicated at battery  
 8.45v should be top voltage to avoid battery damage
 
-gesture based terminal assistance
-previously konsole settings were modified to send special keys with symbol keys
-this makes the symbol keys not work for normal usage
-it would be best to make a gesture for up and down and etc in konsole
-this way konsole could be used unmodified with an unmodified qtvirtualkeyboard
-up/down scripts could be set to check for a raised konsole and send only one up/down
+gesture based terminal assistance  
+previously konsole settings were modified to send special keys with symbol keys  
+this makes the symbol keys not work for normal usage  
+it would be best to make a gesture for up and down and etc in konsole  
+this way konsole could be used unmodified with an unmodified qtvirtualkeyboard  
+up/down scripts could be set to check for a raised konsole and send only one up/down  
 this would make terminal usage with the onscreen keyboard much more usable
 
