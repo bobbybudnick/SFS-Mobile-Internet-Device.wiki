@@ -308,7 +308,7 @@ short battery life
 (supported)  
 Lattepanda Delta/5" screen  
 1 vertically oriented 12v custom lithium ion battery  
-340 cellular device on back  
+VSVABEFV cellular device on side  
 phablet design  
 moderate battery life  
 
@@ -316,7 +316,7 @@ moderate battery life
 (supported)  
 Lattepanda Alpha/4.3" screen with Typo Keyboard integrated  
 1 vertically oriented 12v small blue lithium ion battery  
-340 cellular device on back  
+ZTE cellular device on side  
 hackberry design  
 short battery life  
 
@@ -324,7 +324,7 @@ short battery life
 (supported)  
 VIM3/4.3" screen  
 1 vertically oriented 7.4v custom lithium ion battery between device and screen  
-340 cellular device on back  
+ZTE cellular device on side  
 smartphone design  
-moderate battery life  
+moderate battery life
 
