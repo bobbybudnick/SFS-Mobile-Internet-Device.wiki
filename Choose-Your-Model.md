@@ -305,6 +305,7 @@ Lattepanda original/5" screen
 340 cellular device on back  
 thick phablet design  
 short battery life  
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-35-36-37-38)
 
 # Model 36
 (supported)  
@@ -313,6 +314,7 @@ Lattepanda Delta/5" screen
 VSVABEFV cellular device on side  
 phablet design  
 moderate battery life  
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-35-36-37-38)
 
 # Model 37
 (supported)  
@@ -321,6 +323,7 @@ Lattepanda Alpha/4.3" screen with Typo Keyboard integrated
 ZTE cellular device on side  
 hackberry design  
 short battery life  
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-35-36-37-38)
 
 # Model 38
 (supported)  
@@ -328,5 +331,6 @@ VIM3/4.3" screen
 1 vertically oriented 7.4v custom lithium ion battery between device and screen  
 ZTE cellular device on side  
 smartphone design  
-moderate battery life
+moderate battery life  
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-35-36-37-38)
 
