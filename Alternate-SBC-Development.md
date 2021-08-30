@@ -1735,3 +1735,8 @@ this way konsole could be used unmodified with an unmodified qtvirtualkeyboard
 up/down scripts could be set to check for a raised konsole and send only one up/down  
 this would make terminal usage with the onscreen keyboard much more usable
 
+vim 3 usb-c connector  
+supposedly outputs vin voltage on usb-c  
+but perhaps not because version 13 usb-c wiring is different from previous  
+check voltage of usb-c connector - not accessible on model 38
+
