@@ -21,9 +21,7 @@ gpart bootcode -b /boot/pmbr    -p /boot/gptzfsboot -i 1 ada0
 or  
 gpart bootcode -p /boot/gptzfsboot -i 1 ada0
 
-FreeBSD xorg tips???
-
-Freebsd image mastering  
+FreeBSD image mastering  
 install ports tree  
 compile pkg  
 install kde-workspace xserver-xorg bash sudo nano
@@ -125,9 +123,18 @@ Map to Guest = Bad User
         writable = yes  
 [/config]
 
-FreeBSD NFS Tips  
+FreeBSD NFS tips  
 showmount -e ipofserver  
 must mount exact path showmount says  
 linux will mount a looser path but freebsd must be exact  
 a working internet connection may be required for name server resolution
+
+Simple upgrade  
+freebsd-update -r 12.1-RELEASE upgrade  
+freebsd-update install - several times  
+sudo pkg update -f  
+sudo pkg upgrade  
+use networkmgr for network-manager to give ethernet icon as knemo replacement  
+pkg autoremove removes old packages  
+pkg clean removes packages for currently installed software
 
