@@ -208,7 +208,7 @@ typical odroid c0 instability
 
 # Model 26
 (no remaining example/unsupported)  
-pc stick/5" screen  
+Teryza pc stick/5" screen  
 2 horizontally oriented squareish batteries in parallel  
 340 cellular device on back  
 keyboard slider design  
@@ -218,7 +218,7 @@ died during usb testing
 
 # Model 27
 (no remaining example/unsupported)  
-pc stick/5" screen  
+Aoxun pc stick/5" screen  
 1 vertically oriented large rectangular battery  
 new cellular device on side  
 smartphone design  
