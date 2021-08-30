@@ -221,7 +221,7 @@ died during usb testing
 pc stick/5" screen  
 1 vertically oriented large rectangular battery  
 new cellular device on side  
-conventional smartphone design  
+smartphone design  
 screen power switch for debugging  
 plagued by low battery voltage bugs and no power savings  
 harvested
@@ -231,7 +231,7 @@ harvested
 VIM3/4.3" screen  
 1 horizontally oriented squareish battery  
 340 cellular device on back  
-conventional smartphone design  
+smartphone design  
 regular non-angled hdmi and usb cables  
 very short battery life  
 harvested  
@@ -240,7 +240,7 @@ harvested
 # Model 29
 (no remaining example/supported)  
 VIM3/4.3" screen  
-1 vertically oriented massive 12v lithium ion battery  
+1 vertically oriented 12v large blue lithium ion battery  
 340 cellular device on front on top of VIM3  
 unconventional brick design  
 battery serves as frame, power switch, and power conversion  
@@ -251,9 +251,9 @@ harvested
 # Model 30
 (no remaining example/supported)  
 VIM3/5" screen  
-1 vertically oriented large battery between device and screen  
+1 vertically oriented 12v large blue lithium ion battery between device and screen  
 new cellular device on side  
-conventional smartphone design  
+smartphone design  
 no hub using usb-c as third data port  
 short battery life  
 harvested
@@ -272,9 +272,9 @@ harvested
 # Model 32
 (no remaining example/supported)  
 VIM3/5" screen  
-1 vertically oriented 12v lithium ion battery between device and screen  
+1 vertically oriented 12v small blue lithium ion battery between device and screen  
 340 cellular device on back  
-conventional smartphone design  
+smartphone design  
 middle ground between a huge battery and a useless one  
 moderate battery life  
 harvested  
@@ -286,7 +286,7 @@ Lattepanda Delta/5" screen
 1 vertically oriented 12v small blue lithium ion battery between device and screen  
 340 cellular device on back  
 thick phablet design  
-moderate battery life  
+short battery life  
 
 # Model 34
 (no remaining example/supported)  
@@ -298,33 +298,33 @@ moderate battery life
 
 # Model 35
 (supported)  
-VIM3/5" screen  
-1 vertically oriented 12v lithium ion battery between device and screen  
+Lattepanda original/5" screen  
+1 vertically oriented 12v small blue lithium ion battery with step down between device and screen  
 340 cellular device on back  
-conventional smartphone design  
-moderate battery life  
+thick phablet design  
+short battery life  
 
 # Model 36
 (supported)  
-VIM3/5" screen  
-1 vertically oriented 12v lithium ion battery between device and screen  
+Lattepanda Delta/5" screen  
+1 vertically oriented 12v custom lithium ion battery  
 340 cellular device on back  
-conventional smartphone design  
+phablet design  
 moderate battery life  
 
 # Model 37
 (supported)  
-VIM3/5" screen  
-1 vertically oriented 12v lithium ion battery between device and screen  
+Lattepanda Alpha/4.3" screen with Typo Keyboard integrated  
+1 vertically oriented 12v small blue lithium ion battery  
 340 cellular device on back  
-conventional smartphone design  
-moderate battery life  
+hackberry design  
+short battery life  
 
 # Model 38
 (supported)  
-VIM3/5" screen  
-1 vertically oriented 12v lithium ion battery between device and screen  
+VIM3/4.3" screen  
+1 vertically oriented 7.4v custom lithium ion battery between device and screen  
 340 cellular device on back  
-conventional smartphone design  
+smartphone design  
 moderate battery life  
 
