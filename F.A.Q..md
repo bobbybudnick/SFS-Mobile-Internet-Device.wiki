@@ -2,9 +2,6 @@
 Commercial computers are just some crap somebody has soldered together. This project is represenative of significant design time put it into making a series of working and practical pocketable devices.  This has tangible value so I am asking to be credited through an open source hardware and software attribution license.  The specific licenses are referenced on the software
 release page and the hardware designs page.
 
-**Other smartphones are way better so why bother doing this?**  
-I'm not so sure they are.  I don't like the simplified interfaces of current smartphones along with the security issues and heavy focus on social media.  Anyway you already have your super smartphone so why criticize this project?
-
 **What modifications were made to KDE?**  
 remove unnecessary services leaving only timezone/input actions/power management  
 set low display resolution and low cpu  
@@ -133,9 +130,6 @@ may need to set basic rate in advanced wireless settings
 may need to disable telnet and wan counter  
 may need to setup scheduled reboot if all else fails???
 
-**What is the way forward in terms of software support?**  
-For now Debian Jessie and Jessie-based distributions are best because they include KDE 4 by default.  Ubuntu has dropped KDE 4.  We have to hope for a KDE 4 preservation effort or more small SBCs with more RAM.
-
 **How is kickoff (application launcher) setup by default?**  
 Kickoff configuration includes ~/.kde/share/config/kickoffrc and .local/share/applications.  
 The following are the list of default applications.  
@@ -163,9 +157,6 @@ Try installing the cups-filters package and restarting CUPS.
 
 **How to print with no drivers at all?**  
 sed 's/$'"/`echo -e \\\r`/" LAPTOP_NETWORKING | nc 192.168.1.233 9100
-
-**How to do USB tethering (internet connection sharing) without running into power/stability trouble?**  
-On Odroid C0 devices having many USB devices connected overloads the onboard 5V regulator.  You can use a powered USB hub as one option.  Another option is to disconnect the touchscreen power and use an external power adapter to reduce the load on the device itself.  You will lose the touchscreen but you can just attach a USB keyboard/mouse to your USB hub along with your USB ethernet adapter.  Then you simply run the custom ROUTER application.
 
 **How to setup Ekiga for voip.ms from scratch?**  
 Basic SIP  
