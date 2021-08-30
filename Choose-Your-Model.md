@@ -287,6 +287,7 @@ Lattepanda Delta/5" screen
 340 cellular device on back  
 thick phablet design  
 short battery life  
+rebuilt into model 36
 
 # Model 34
 (no remaining example/supported)  
@@ -295,6 +296,7 @@ Lattepanda Alpha/4.3" screen
 340 cellular device on side  
 brick phone design  
 moderate battery life  
+rebuilt into model 37
 
 # Model 35
 (supported)  
