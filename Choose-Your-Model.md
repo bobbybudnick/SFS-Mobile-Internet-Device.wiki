@@ -207,51 +207,56 @@ awkward size
 typical odroid c0 instability
 
 # Model 26
-(unsupported)  
+(no remaining example/unsupported)  
 pc stick/5" screen  
 2 horizontally oriented squareish batteries in parallel  
 340 cellular device on back  
 keyboard slider design  
 no custom usb wiring required  
-plagued by low battery voltage bugs and no power savings
+plagued by low battery voltage bugs and no power savings  
+died during usb testing
 
 # Model 27
-(unsupported)  
+(no remaining example/unsupported)  
 pc stick/5" screen  
 1 vertically oriented large rectangular battery  
 new cellular device on side  
 conventional smartphone design  
 screen power switch for debugging  
-plagued by low battery voltage bugs and no power savings
+plagued by low battery voltage bugs and no power savings  
+harvested
 
 # Model 28  
-(supported)  
+(no remaining example/supported)  
 VIM3/4.3" screen  
 1 horizontally oriented squareish battery  
 340 cellular device on back  
 conventional smartphone design  
 regular non-angled hdmi and usb cables  
 very short battery life  
+harvested  
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-28-29-31-32)
 
 # Model 29
-(supported)  
+(no remaining example/supported)  
 VIM3/4.3" screen  
 1 vertically oriented massive 12v lithium ion battery  
 340 cellular device on front on top of VIM3  
 unconventional brick design  
 battery serves as frame, power switch, and power conversion  
 exceptional battery life  
+harvested  
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-28-29-31-32)
 
 # Model 30
-(no remaining example/unsupported)  
+(no remaining example/supported)  
 VIM3/5" screen  
 1 vertically oriented large battery between device and screen  
 new cellular device on side  
 conventional smartphone design  
 no hub using usb-c as third data port  
-short battery life
+short battery life  
+harvested
 
 # Model 31
 (no remaining example/supported)  
@@ -261,15 +266,65 @@ new cellular device on side
 unconventional brick design  
 high availability and safety of lead acid battery  
 exceptional battery life  
+harvested
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-28-29-31-32)
 
 # Model 32
-(supported)  
+(no remaining example/supported)  
 VIM3/5" screen  
 1 vertically oriented 12v lithium ion battery between device and screen  
 340 cellular device on back  
 conventional smartphone design  
 middle ground between a huge battery and a useless one  
 moderate battery life  
+harvested  
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-28-29-31-32)
+
+# Model 33
+(no remaining example/supported)  
+Lattepanda Delta/5" screen  
+1 vertically oriented 12v small blue lithium ion battery between device and screen  
+340 cellular device on back  
+thick phablet design  
+moderate battery life  
+
+# Model 34
+(no remaining example/supported)  
+Lattepanda Alpha/4.3" screen  
+1 vertically oriented 12v large blue lithium ion battery between device and screen  
+340 cellular device on side  
+brick phone design  
+moderate battery life  
+
+# Model 35
+(supported)  
+VIM3/5" screen  
+1 vertically oriented 12v lithium ion battery between device and screen  
+340 cellular device on back  
+conventional smartphone design  
+moderate battery life  
+
+# Model 36
+(supported)  
+VIM3/5" screen  
+1 vertically oriented 12v lithium ion battery between device and screen  
+340 cellular device on back  
+conventional smartphone design  
+moderate battery life  
+
+# Model 37
+(supported)  
+VIM3/5" screen  
+1 vertically oriented 12v lithium ion battery between device and screen  
+340 cellular device on back  
+conventional smartphone design  
+moderate battery life  
+
+# Model 38
+(supported)  
+VIM3/5" screen  
+1 vertically oriented 12v lithium ion battery between device and screen  
+340 cellular device on back  
+conventional smartphone design  
+moderate battery life  
 
