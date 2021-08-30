@@ -266,7 +266,7 @@ new cellular device on side
 unconventional brick design  
 high availability and safety of lead acid battery  
 exceptional battery life  
-harvested
+harvested  
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-28-29-31-32)
 
 # Model 32
