@@ -70,9 +70,6 @@ complicates the build due to less space
 switch is already there so it is recreating the wheel  
 screen only uses ~150ma
 
-**What about dedicated 3G/4G chips?**  
-The only available 3G/4G "breakouts", which are chips with all required components on a board, are the Adafruit Fona boards which have limited data capability of about 4Mbps which is the speed of their onboard serial port.
-
 **What are some good anonymous file hosting providers?**  
 ufile.io - 30 days  
 jeodrive.com - 40 days  
