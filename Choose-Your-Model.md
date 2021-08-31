@@ -79,36 +79,31 @@ development model with odroid c0 and 7" screen
 reasoning: 7" is too bulky and requires external power supply  
 reasoning: external power supply is too bulky and unmonitored  
 5" screen  
-build improvement: odroid c0 with soldering points fully visible  
-build improvement: 1 battery  
++ odroid c0 with soldering points fully visible  
++ 1 battery  
 
 # Model 15
 (no remaining example/unsupported)  
 odroid c0 with soldering points fully visible  
 1 battery  
-build improvement: cellular device fully exposed attached to 3d printed bracket  
-build improvement: 5" capacitive waveshare touchscreen  
-build improvement (alternate): flip hub to expose solder points  
-build improvement: only remove hub top cover keeping all strain reliefs intact  
-build improvement: solder pins to i2s instead of wires  
-Extra Notes:  
-odroid c0/5" resistive screen/prototype  
--older screen and cellular technology  
--instability  
++ cellular device fully exposed attached to 3d printed bracket  
++ 5" capacitive waveshare touchscreen  
++ only remove hub top cover keeping all strain reliefs intact  
++ solder pins to i2s instead of wires  
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-15)
 
 # Model 16
 (no remaining example/unsupported)   
-build improvement: more easily replaceable battery  
-build improvement: better accessability of components  
-build improvement: higher speed  
-build improvement: more ram  
-build improvement: more reliable usb  
-build improvement: less width  
-build improvement: x86 software compatibility  
-build detriment: 50% thicker  
-build detriment: 25% more power used  
-build detriment: battery monitoring removed  
++ more easily replaceable battery  
++ better accessability of components  
++ higher speed  
++ more ram  
++ more reliable usb  
++ less width  
++ x86 software compatibility  
+- 50% thicker  
+- 25% more power used  
+- battery monitoring removed  
 Extra Notes:  
 lattepanda/5" screen/round/nonapplicable battery/bottom sideways cellular  
 -awkward large size  
@@ -121,16 +116,16 @@ lattepanda/5" screen/round/nonapplicable battery/bottom sideways cellular
 
 # Model 17
 (no remaining example/unsupported)  
-build improvement: reduced sound circuitry with hdmi audio compared to model 15  
-build improvement: secondary power supply for stability added compared to model 15  
-build improvement: adc battery monitoring added compared to model 16  
-build improvement: backup onboard usb charging added compared to model 16  
-build improvement: better efficency/battery life compared to model 16  
-build improvement: less heat buildup compared to model 16  
-build improvement: less thickness compared to model 16  
-build improvement: less length compared to model 16  
-build detriment: slower speed compared to model 16  
-build detriment: less ram compared to model 16  
++ reduced sound circuitry with hdmi audio compared to model 15  
++ secondary power supply for stability added compared to model 15  
++ adc battery monitoring added compared to model 16  
++ backup onboard usb charging added compared to model 16  
++ better efficency/battery life compared to model 16  
++ less heat buildup compared to model 16  
++ less thickness compared to model 16  
++ less length compared to model 16  
+- slower speed compared to model 16  
+- less ram compared to model 16  
 Extra Notes:  
 odroid c0/5" screen/flat/modified side by side battery/bottom sideways cellular  
 -awkward large size  
