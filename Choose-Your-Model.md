@@ -126,7 +126,7 @@ lattepanda/5" screen/round/nonapplicable battery/bottom sideways cellular
 + less length compared to model 16  
 - slower speed compared to model 16  
 - less ram compared to model 16  
-Extra Notes:  
+Extra Notes  
 odroid c0/5" screen/flat/modified side by side battery/bottom sideways cellular  
 -awkward large size  
 -see "getting away from odroid c0"  
