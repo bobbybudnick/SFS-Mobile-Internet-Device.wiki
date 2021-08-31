@@ -1740,3 +1740,10 @@ supposedly outputs vin voltage on usb-c
 but perhaps not because version 13 usb-c wiring is different from previous  
 check voltage of usb-c connector - not accessible on model 38
 
+falkon touchscreen support  
+3.0.0 works with touchscreen on lenovo tablet control  
+3.0.0 works with 4.3" touchscreen on vim 3  
+one way to handle this is to use main thread or child script to toggle easystroke  
+easier way to handle this might be to disable easystroke up/down action - failed  
+the best way is to add an exception for falkon within the easystroke configuration
+
