@@ -1738,7 +1738,8 @@ this would make terminal usage with the onscreen keyboard much more usable
 vim 3 usb-c connector  
 supposedly outputs vin voltage on usb-c  
 but perhaps not because version 13 usb-c wiring is different from previous  
-check voltage of usb-c connector - not accessible on model 38
+test usb-c voltage - definitely in parallel with vin connector - dangerous high voltage  
+could possibly still be used witb usb-c devices that expect a higher voltage
 
 falkon touchscreen support  
 3.0.0 works with touchscreen on lenovo tablet control  
