@@ -1706,7 +1706,7 @@ one way to handle this is to use main thread or child script to toggle easystrok
 easier way to handle this might be to disable easystroke up/down action - failed  
 the best way is to add an exception for falkon within the easystroke configuration
 
-asoundrc discrepancies between devices
-0,4 instead of 0,3 for device
+asoundrc discrepancies between devices  
+0,4 instead of 0,3 for device  
 35db instead of 20db for volume boost
 
