@@ -1710,3 +1710,13 @@ asoundrc discrepancies between devices
 0,4 instead of 0,3 for device  
 35db instead of 20db for volume boost
 
+touch and input improvement program  
+install qtvirtualkeyboard-plugin for good virtual keyboard  
+edit /etc/environment to launch keyboard with qt applications  
+turn on kde compositing and set animation speed to fast  
+up script changed to send single up  
+down script changed to send single down  
+cancel action added to easystroke  
+cancel script added to send ctrl-c  
+add easystroke exceptions for touch capable programs like falkon
+
