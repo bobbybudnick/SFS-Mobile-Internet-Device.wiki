@@ -1591,6 +1591,11 @@ QT_IM_MODULE=qtvirtualkeyboard nameofprogram
 .bashrc works only for falkon and /etc/environment works for all qt programs  
 may need to remove dictionary to prevent autocomplete and gesture conflicts
 
+model 39 proposal  
+rebuild model 37  
+use custom 3s battery pack  
+use usb-c charging plug
+
 -----
 
 Custom battery pack development
@@ -1663,17 +1668,16 @@ really the fear may be overblown because it seems that the charge would self reg
 using external charger balancing feature would be too clumsy  
 can use 3s bms with balance if this fails and the project survives the failure
 
-
------
-
-ARM development with VIM 3
-
 2s advantages vs 3s  
 smaller  
 cheaper  
 lighter  
 safer  
 simpler
+
+-----
+
+ARM development with VIM 3
 
 vim 3 recovery procedure  
 in the event the os is rendered unbootable  
