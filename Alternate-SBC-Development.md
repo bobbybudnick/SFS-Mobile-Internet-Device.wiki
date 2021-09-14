@@ -959,23 +959,6 @@ optimal 4" monitor settings
 70 contrast for enough brightness but not washed out  
 70 saturation as default
 
-modified files  
-setup phase 1  
-setup phase 2  
-kde 64 applications  
-modified kernel for multitouch  
-logind.conf for power button ignore  
-xorg.conf for vertical  
-main thread  
-xsession  
-debug menu  
-lightdm.conf for autologin  
-on screen keyboard  
-blacklist  
-easystroke main.cc  
-other modified kernels  
-interfaces
-
 limitations of small 3.7v batteries  
 4000mah battery is a little too overloaded  
 really 4000mahx2 is still slightly overloaded  
