@@ -1668,34 +1668,12 @@ can use 3s bms with balance if this fails and the project survives the failure
 
 ARM development with VIM 3
 
-vim 3 advantages vs lattepanda delta and alpha  
-smaller  
-cheaper  
-lighter  
-uses less power  
-usb turns off when asleep  
-better button location  
-works with 2s instead of 3s
-
-vim 3 disadvantages vs lattepanda delta and alpha  
-speed  
-software compatibility  
-3d capability
-
 2s advantages vs 3s  
 smaller  
 cheaper  
 lighter  
 safer  
 simpler
-
-proposed device general notes  
-all previous designs vim 3 based were unfortunately harvested for parts  
-compared to thinnest possible x86 design  
-x86 stick designs do not count because of slow speed/generally 5v input/sleep issues  
-thinnest x86 design - 1.5 inches thickness  
-proposed design - 1.1 inches thickness  
-proposed design is smaller in footprint at 2 inches shorter and the same width
 
 vim 3 recovery procedure  
 in the event the os is rendered unbootable  
@@ -1706,17 +1684,10 @@ this is a clear disadvantage to an arm device with emmc storage
 
 power usage figures  
 x86 control is .041a at 12.60v at sleep with 12.6v indicated at battery  
-sleep - .026a at 8.40v with 8.32v indicated at battery  
-sleep - .026a at 8.45v with 8.40v indicated at battery  
+model 38 sleep - .026a at 8.40v with 8.32v indicated at battery  
+model 38 sleep - .026a at 8.45v with 8.40v indicated at battery  
+model 38 alternate sleep - .031a at 8.45v with 8.41v indicated at battery  
 8.45v should be top voltage to avoid battery damage
-
-gesture based terminal assistance  
-previously konsole settings were modified to send special keys with symbol keys  
-this makes the symbol keys not work for normal usage  
-it would be best to make a gesture for up and down and etc in konsole  
-this way konsole could be used unmodified with an unmodified qtvirtualkeyboard  
-up/down scripts could be set to check for a raised konsole and send only one up/down  
-this would make terminal usage with the onscreen keyboard much more usable
 
 vim 3 usb-c connector  
 supposedly outputs vin voltage on usb-c  
