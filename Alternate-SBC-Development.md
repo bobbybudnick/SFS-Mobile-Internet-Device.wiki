@@ -1359,12 +1359,6 @@ audio volume set to 8
 buttons set for controllers  
 select + start menu option turned on for controllers
 
-gaming extra  
-mount steelseries/zero2 gamepad on top of keyboard with velcro and keep screen visible  
-kdialog script to switch typo/pocket/steelseries/zero2 retroarch configurations  
-retroarch should handle emulation and pc games should work ok with keyboard and touch  
-80ma at 12.75v new device standby as control for further devices
-
 mechwarrior 2 on vmware x86 host  
 mechwarrior 2 windows needs windows 7 or earlier  
 vmware tools needs windows 7 sp1 64  
@@ -1444,11 +1438,6 @@ notes on screen orientation
 some sbc like raspberry pi set orientation at boot in a system specific config file  
 some sbc like odroid c0 set orientation with special directives in xorg.conf  
 some sbc like lattepanda set orientation like pc with xrandr and gui equivalents
-
-notes on touch orientation  
-it is best practice to use xinput_calibrator even on capacitive screens  
-this gives 99-calibration.conf data for xorg so touch works at boot  
-if script sets up touch this gives less flexibility because it is dependent on script
 
 failure of video playback  
 test video fails to play  
