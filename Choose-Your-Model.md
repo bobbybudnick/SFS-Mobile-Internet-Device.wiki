@@ -301,7 +301,7 @@ Lattepanda original/5" screen
 thick phablet design  
 short battery life  
 thickness - 2.1 inches  
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-35-36-37-38)
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-36-38)
 
 # Model 36
 (supported)  
@@ -311,7 +311,7 @@ VSVABEFV cellular device on side
 phablet design  
 moderate battery life  
 thickness - 1.3 inches  
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-35-36-37-38)
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-36-38)
 
 # Model 37
 (supported)  
@@ -321,7 +321,7 @@ ZTE cellular device on side
 hackberry design  
 short battery life  
 thickness - 2.1 inches  
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-35-36-37-38)
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-36-38)
 
 # Model 38
 (supported)  
@@ -331,5 +331,5 @@ ZTE cellular device on side
 smartphone design  
 moderate battery life  
 thickness - 1.1 inches  
-[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-35-36-37-38)
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-36-38)
 
