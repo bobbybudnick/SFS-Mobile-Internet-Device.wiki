@@ -6,21 +6,21 @@ Custom battery packs
 Compatiblity and testing with micro sized input peripherals
 
 **VIM 3 advantages vs Lattepanda Delta and Alpha**  
-usb turns off when asleep - huge advantage because it enables simpler devices  
-smaller - huge advantage because it enables smaller devices  
-cheaper  
-lighter  
-uses less power when asleep  
-uses less running power when BIG cores are off  
-better stock button location  
-works with 2s instead of 3s
+USB turns off when asleep - huge advantage because it enables simpler devices  
+Smaller - huge advantage because it enables smaller devices  
+Cheaper  
+Lighter  
+Uses less power when asleep  
+Uses less running power when BIG cores are off  
+Better stock button location  
+Works with 2s instead of 3s
 
 **Lattepanda Delta and Alpha advantages vs VIM 3**  
-speed  
-software compatibility  
+Speed  
+Software compatibility  
 3d capability  
-power button can be added remotely  
-active cooling a plus even for a pocket device
+Power button can be added remotely  
+Active cooling a plus even for a pocket device
 
 **Bloatware status between architectures**  
 pulseaudio - x86 no - ARM no  
