@@ -30,6 +30,47 @@ When this cable is cut in half one side can be used for the device side connecto
 **Icstation 1W oval shaped laptop speaker**  
 This very small speaker can be heard across a room.  The leads are so small they should be melted with a soldering iron to expose the copper.
 
+**Adafruit 1092 on/off switch**  
+little voltage drop  
+very compact
+
+**Makerfocus mini voltmeter**  
+uses very small amount of power and is intended to stay running while sleeping  
+bright enough to light a keyhole
+
+**Iuniker USB-c power switch for Raspberry Pi 4**  
+this can be chopped up for use in various ways  
+the male side used for a charger plug on the charger side or a sbc power plug  
+the female side can be used for a charger plug on the device side
+
+**VSVABEFV 4G LTE cellular device**  
+CDC ethernet type device  
+built in wifi hotspot for 10 users  
+high speed with multiple us bands
+
+**ZTE MF861 (ATT Velocity) cellular device**  
+CDC ethernet type device  
+ATT branded and recommended  
+data sim cards only  
+folding USB connector  
+external antenna ports
+
+**Tongxiang 4 pin JST PH male connectors with wiring leads**  
+for Lattepanda power wiring  
+for screen speaker wiring
+
+**Kework USB spliiter (hub) left or right angle**  
+this is a very small 2 port passive usb 2.0 hub  
+can be taken apart and housing removed to become even smaller
+
+**Cable Matters right (left?) angle micro USB 6 inch**  
+the size of the wiring inside is a medium level of thickness  
+for screen power
+
+**Monoprice ultra slim hdmi**  
+fpv hdmi cables are even smaller but are fragile and not really needed anymore  
+these are smaller and more flexible than the typical hdmi connector however
+
 # Chargers:
 Take care using any charger this way because by default they lack a temperature sensor connection to the battery which is an important extra safety feature.  In a typical usage scenario of 1.3A max draw on the batteries, setting the charger to 1.8a will charge the batteries up while continuing to power the device.  You should only set the charger to charge slowly on "top" of the power needed to run the device.  Charging Lithium ion batteries too fast is dangerous.  This may not charge the batteries in an optimal way but avoids a tremendous amount of extra charger design work.  A charger/power supply must be used that will be safe to use by implementing auto switching between CC and CV modes, also known as current and voltage limiting.
 
