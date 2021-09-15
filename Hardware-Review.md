@@ -50,6 +50,7 @@ high speed with multiple us bands
 
 **ZTE MF861 (ATT Velocity) cellular device**  
 CDC ethernet type device  
+4G LTE  
 ATT branded and recommended  
 data sim cards only  
 folding USB connector  
