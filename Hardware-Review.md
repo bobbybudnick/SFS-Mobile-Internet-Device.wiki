@@ -61,7 +61,7 @@ for Lattepanda power wiring
 for screen speaker wiring
 
 **Kework USB splitter (hub) left or right angle**  
-this is a very small 2 port passive usb 2.0 hub  
+this is a very small 2 port passive USB 2.0 hub  
 can be taken apart and housing removed to become even smaller
 
 **Cable Matters right (left?) angle micro USB 6 inch**  
