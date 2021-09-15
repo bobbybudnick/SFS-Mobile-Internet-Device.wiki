@@ -2,6 +2,8 @@ Newer testing with capacitive multi touch screen
 
 Retroarch emulation front end has an overlay feature which can work with touchscreens.  This can be used to display a virtual gamepad on the screen.  Retroarch is not multitouch enabled so only one virtual button press may work at once.  This may be ok for low action games.  This can be combined with an onboard mini keyboard for more responsive input in high action games.
 
+For native PC games ideally the touchscreen could be configured to act more as a mouse pad.  This could be combined with a mini keyboard like the Typo for an almost laptop like PC gaming experience.  This has not been tested or researched.  Otherwise to play PC games the device needs to be in a docked mode with attached mouse and keyboard.
+
 -----
 
 Legacy testing with a resistive single touch screen
