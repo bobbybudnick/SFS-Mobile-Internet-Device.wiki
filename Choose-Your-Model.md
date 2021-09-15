@@ -1,6 +1,6 @@
 **This chart gauges the trajectory of the project**
 
-MID ideals  
+Prioritized MID ideals  
 Speed  
 Reliability  
 Size  
