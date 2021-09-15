@@ -31,5 +31,7 @@ network-manager - x86 no - ARM yes (breaks sleep to remove)
 x86 - main thread  
 ARM - touch and input improvement program/new screen id in xsession child
 
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20210915_123852.JPG)
+
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Images-Download)
 
