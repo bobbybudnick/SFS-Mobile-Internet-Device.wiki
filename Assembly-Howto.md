@@ -215,28 +215,28 @@ VIM 3
 4.3" screen  
 Screen factory micro usb with strain reliefs removed  
 Right angle hub with trimmed device connectors  
-Slim 6" hdmi  
+Slim 6" HDMI  
 Long thin cellular device with trimmed housing  
-Custom 2s battery pack with voltmeter/power switch/charge connector/usb-c or vin  
+Custom 2s battery pack with voltmeter/power switch/charge connector/USB-C or VIN  
 Speaker with connector cable
 
 **Model 38**  
-this is one of the more complicated devices to build with the small size  
+This is one of the more complicated devices to build with the small size  
 /////  
 VIM 3 and screen  
-Add thick copper heatsinks to vim 3  
+Add thick copper heatsinks to VIM 3  
 Bond VIM 3 and screen such that both rows of buttons are in alignment  
-Attach stock screen usb with trimmed strain reliefs to VIM 3 and screen touch port  
-Trimmed cellular device mounts alongside vim 3 on gpio side  
-Attach slim 6" hdmi between screen and vim 3  
+Attach stock screen USB with trimmed strain reliefs to VIM 3 and screen touch port  
+Trimmed cellular device mounts alongside VIM 3 on GPIO side  
+Attach slim 6" HDMI between screen and VIM 3  
 /////  
 Hub  
-Must be located between vim and battery  
-This is because it must be left angle to clear usb-c  
+Must be located between VIM 3 and battery  
+This is because it must be left angle to clear USB-C  
 There is only enough cord length for this location  
-Lengthening the cord or otherwise breaking the emi integrity is ill advised  
+Lengthening the cord or otherwise breaking the EMI integrity is ill advised  
 Needs housing removed and internals wrapped with kapton tape  
-Route input wire past cpu and out beside buttons  
+Route input wire past CPU and out beside buttons  
 Trim accessory connector on top and mount against side of batteries  
 Trim cellular connector all around to clear screen  
 Attach cellular device to hub cellular connector and pivot inward to save space  
@@ -244,11 +244,12 @@ Attach cellular device to hub cellular connector and pivot inward to save space
 2s battery  
 Connect positive of battery 1 to negative of battery 2  
 Connect switch to positive of battery 2  
-Voltmeter/charge connector/vin/usb-c between negative of battery 1 and switch  
+Voltmeter/charge connector/VIN/USB-C between negative of battery 1 and switch  
 Leave battery slightly above buttons to allow room for protruding hub wire to fold down  
 Mount voltmeter on bottom of screen and power button on top of screen  
 /////  
 Model 38 alternate improvements  
-Use usb-c charge connector instead of barrel  
-Use cable matters left angle micro usb instead of stock usb
+Use USB-C charge connector instead of barrel  
+Use cable matters left angle micro USB instead of stock USB  
+Mount voltmeter on top of screen flipped on back to save space
 
