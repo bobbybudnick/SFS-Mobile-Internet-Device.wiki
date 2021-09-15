@@ -38,7 +38,7 @@ very compact
 uses very small amount of power and is intended to stay running while sleeping  
 bright enough to light a keyhole
 
-**Iuniker USB-c power switch for Raspberry Pi 4**  
+**Iuniker USB-C power switch for Raspberry Pi 4**  
 this can be chopped up for use in various ways  
 the male side used for a charger plug on the charger side or a sbc power plug  
 the female side can be used for a charger plug on the device side
@@ -67,8 +67,8 @@ can be taken apart and housing removed to become even smaller
 the size of the wiring inside is a medium level of thickness  
 for screen power
 
-**Monoprice ultra slim hdmi**  
-fpv hdmi cables are even smaller but are fragile and not really needed anymore  
+**Monoprice ultra slim HDMI**  
+fpv HDMI cables are even smaller but are fragile and not really needed anymore  
 these are smaller and more flexible than the typical hdmi connector however
 
 # Chargers:
