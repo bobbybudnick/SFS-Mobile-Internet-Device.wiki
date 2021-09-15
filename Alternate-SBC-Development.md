@@ -1709,3 +1709,76 @@ cancel action added to easystroke
 cancel script added to send ctrl-c  
 add easystroke exceptions for touch capable programs like falkon
 
+VINdication for the VIN  
+the vin connector electrically is fairly equivalent to USB-C  
+the vin connector is however mechanically fragile  
+screen dimming issues from a defective vim 3 were present with the vin or usb-c  
+using the vin connector would free up the USB-C for backup and restore usage
+
+retroarch build  
+clone git://github.com/libretro/libretro-super.git - not large - not retroarch  
+libretro-fetch.sh with retroarch as an argument will grab retroarch alone  
+other fetch arguments will grab specific cores  
+build-config.sh and /dist/info has emulator specific information  
+can cd directly to retroarch folder for special compilation  
+special retroarch compilation can include flags and manual jobs adjustment  
+./configure --help will show build options  
+--disable-kms needed to avoid linking error during build  
+--disable-wayland / --disable-pulse for convenience  
+--disable-x11  
+this results in successful build but no display drivers are built  
+--disable-xrandr instead of --disable-x11  
+this results in successful build that starts but with a black screen  
+--disable-x11 and --enable-sdl  
+this results in successful build and successful display  
+dependency - libxxf86vm-dev  
+dependency - mesa-common-dev  
+dependency - libx11-xcb-dev  
+dependency - libsdl1.2-dev
+
+retroarch build error notes  
+with just --disable-kms --disable-wayland --disable-pulse the build fails  
+errors reference xf86vidmodegetmodeline  
+one way to fix is to add LIBS := -lXxf86vm -lpthread in the makefile  
+this fix seems to allow compiling with the implied x11 option on  
+instead a second fix was to compile with --disable-xrandr  
+this second fix also allows compiling with the implied x11 option on  
+the x11 option gives a black screen with the second fix and unknown with the first  
+thus the entire operation may be a red herring  
+retroarch works with the sdl option with --disable-x11 --enable-sdl instead
+
+retroarch controller woes  
+controller input fails in retroarch  
+usb controller mode fails also  
+lack of /dev/input/js0 and lack of jstest working is red herring  
+working input driver is x in example  
+working gamepad driver is udev in example  
+linuxraw gamepad driver was default and broken  
+udev gamepad driver was unavailable  
+sdl gamepad driver works  
+x11 gamepad driver not tested
+
+retroarch operational  
+pair joystick  
+set retroarch joystick driver to sdl  
+set retroarch audio driver to alsathread  
+set retroarch joystick buttons  
+set retroarch menu joystick start+select option  
+set retroarch menu swap ok and cancel buttons option  
+set retroarch scale 3x/window size 720x720/custom window size off/no kwin overrides  
+copy game  
+copy bios  
+no core downloads available for arm64  
+use libretro-fetch to download pcsx_rearmed  
+make -f Makefile.libretro without configuring to compile pcsx rearmed  
+set pcsx threaded video to async  
+set pcsx sound reverb to off  
+set processor to interactive governor/BIG cores on  
+internal fps is a red herring  
+alsathread driver and BIG cpu cores on are the keys to performance  
+alsathread driver is much clearer  
+something about BIG cpu cores make them much better for emulation  
+the BIG cpu core advantage is particularly noticeable in sound quality  
+BIG cpu core performance is decent with FMV and better with rendering  
+LITTLE cpu core performance is bad with FMV and marginal with rendering
+
