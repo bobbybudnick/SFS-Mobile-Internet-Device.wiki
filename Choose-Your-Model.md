@@ -369,7 +369,7 @@ thickness - 2.1 inches
 # Model 38
 (supported)  
 VIM3/4.3" screen  
-1 vertically oriented 7.4v custom lithium ion battery between device and screen  
+1 vertically oriented 7.4v custom lithium ion battery  
 ZTE cellular device on side  
 smartphone design  
 moderate battery life  
