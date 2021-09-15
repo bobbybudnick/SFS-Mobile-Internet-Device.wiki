@@ -72,7 +72,13 @@ can be taken apart and housing removed to become even smaller
 
 **Cable Matters right (left?) angle micro USB 6 inch**  
 the size of the wiring inside is a medium level of thickness  
-for screen power
+for screen power  
+straight at type a and right angle at micro usb
+
+**Mxtechnic left (right?) angle micro USB 6 inch**  
+the size of the wiring inside is a heavy level of thickness  
+for screen power  
+right angle at type a and micro usb
 
 **Monoprice ultra slim HDMI**  
 fpv HDMI cables are even smaller but are fragile and not really needed anymore  
