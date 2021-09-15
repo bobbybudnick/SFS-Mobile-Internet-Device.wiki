@@ -4,7 +4,7 @@
 [Hardware Review](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Hardware-Review)  
 [Software Review](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Software-Review)  
 [Choose Your Model](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Choose-Your-Model)  
-[Model 36/38](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-35-36-37-38)  
+[Model 36/38](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-36-38)  
 [Images Download](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Images-Download)  
 [Assembly Howto](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Assembly-Howto)  
 [FAQ](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/F.A.Q.)  
