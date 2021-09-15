@@ -1,3 +1,9 @@
+Newer testing
+
+Retroarch emulation front end has an overlay feature which can work with touchscreens.  This can be used to display a virtual gamepad on the screen.  Retroarch is not multitouch enabled so only one virtual button press may work at once.  This may be ok for low action games.  This can be combined with an onboard mini keyboard for more responsive input in high action games.
+
+-----
+
 Tested with a resistive single touch screen.
 
 ltris tetris - uses osk for menu and gestures for game  
