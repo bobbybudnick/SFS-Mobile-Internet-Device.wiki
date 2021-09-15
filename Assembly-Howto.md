@@ -1,5 +1,4 @@
-**Model 1 Basic:**
-
+**Model 1 Basic**  
 Individually charge lithium ion "cells" to 100% with test leads  
 Optional - break the plastic side opposite the sim card on the e303 for more room  
 Cut and strip all wires enough to twist together leaving enough length for errors  
@@ -41,8 +40,7 @@ Attach right angle male type a to female type a to cellular device
 Secure any excess wiring with tape  
 Optional - connect small LED with resistor to gp21 and gnd
 
-**Model 1 Full-featured:**
-
+**Model 1 Full-featured**  
 build flashlight module with 2 diode/logic level mosfet/led/3 female jumpers  
 build specialized usb splice assembly for flashlight/ADC/cellular device/amplifier  
 build usb camera assembly by remove case/shorten cable/replace with right angle  
@@ -59,8 +57,7 @@ attach batteries with heatsink cement/attach connector/attach batteries to pi
 connect microusb connector and power assembly board leads to power board  
 attach amplifier upside down and over top power board/speaker opposite mic
 
-**Model Zero:**
-
+**Model Zero**  
 Tools:  
 pliers, micro cutting pliers, micro drill bits, soldering gun, zip ties, duct tape, putty knife, silicone, superglue, mounting tape, tweezers
 Notes:  
@@ -160,8 +157,7 @@ attach amplifier to isolator with right angle audio cable
 **Power assembly wiring diagram** 
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/POWER_ASSEMBLY_WIRING.jpg)
 
-**parallel 3x18650 battery pack:**
-  
+**parallel 3x18650 battery pack:**  
 cut 3x6 inch lengths of 18 gauge speaker wire  
 crimp .187" female spade connectors to speaker wire ends  
 electrical tape three 18650 batteries together in middle  
@@ -170,8 +166,7 @@ secure connectors flush with battery sides with tape and glue
 attach positive leads together  
 attach negative leads together
 
-**Model 16:**
-
+**Model 16**  
 screen volume to max  
 ethernet/usb mounting ears cut so board will lie more flat on screen  
 thermal tape attached to screen  
@@ -194,8 +189,7 @@ right angle to straight type a connected to microphone/hub and lower usb2
 right angle to right angle type a connected to cellular device on usb3  
 mini speaker taped to screen microusb connector
 
-**Model 17:**
-
+**Model 17**  
 screen volume to max  
 solder secondary power supply to battery wires  
 solder charge connector to battery wires  
@@ -215,4 +209,14 @@ attach right angle micro usb from power supply to screen power
 solder speaker wires to normal jst connector  
 attach speaker jst connector to screen innermost pins  
 attach speaker to screen micro usb cable
+
+**Model 38 Bill of Materials**
+VIM 3
+4.3" screen
+Screen factory micro usb with strain reliefs removed
+Right angle hub with trimmed device connectors
+Slim 6" hdmi
+Long thin cellular device with trimmed housing
+Custom 2s battery pack with voltmeter/power switch/charge connector/usb-c or vim
+Speaker with connector cable
 
