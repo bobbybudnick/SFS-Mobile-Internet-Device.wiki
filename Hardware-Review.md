@@ -60,7 +60,7 @@ external antenna ports
 for Lattepanda power wiring  
 for screen speaker wiring
 
-**Kework USB spliiter (hub) left or right angle**  
+**Kework USB splitter (hub) left or right angle**  
 this is a very small 2 port passive usb 2.0 hub  
 can be taken apart and housing removed to become even smaller
 
