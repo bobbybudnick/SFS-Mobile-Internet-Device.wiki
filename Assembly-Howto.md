@@ -250,6 +250,6 @@ Mount voltmeter on bottom of screen and power button on top of screen
 /////  
 Model 38 alternate improvements  
 Use USB-C charge connector instead of barrel  
-Use cable matters left angle micro USB instead of stock USB  
+Use Cable Matters left angle micro USB instead of stock USB  
 Mount voltmeter on top of screen flipped on back to save space
 
