@@ -1,3 +1,46 @@
+This chart gauges the trajectory of the project.
+
+MID ideals  
+Speed  
+Reliability  
+Size  
+Battery life  
+Ease of building
+
+Deprioritized ideals  
+Cost  
+Software compatibility
+
+Early mid - model 1  
+Speed - not met  
+Reliability - not met  
+Size - not met  
+Battery life - not met  
+Ease of building - not met
+
+Contemporary mid - model zero  
+Speed - not met  
+Reliability - met  
+Size - met  
+Battery life - met  
+Ease of building - not met
+
+Later mid - model 28/29/32  
+Speed - met  
+Reliability - not met  
+Size - not met  
+Battery life - met  
+Ease of building - not met
+
+Current mid - model 38  
+Speed - met  
+Reliability - met  
+Size - met  
+Battery life - met  
+Ease of building - met
+
+-----
+
 Various designs are available for you to choose to build.
 
 # Model 1  
