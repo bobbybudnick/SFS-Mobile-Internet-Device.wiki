@@ -32,7 +32,7 @@ Size - not met
 Battery life - met  
 Ease of building - not met
 
-Current mid - model 38  
+Current MID - Model 38  
 Speed - met  
 Reliability - met  
 Size - met  
