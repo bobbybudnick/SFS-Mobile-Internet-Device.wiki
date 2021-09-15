@@ -1,4 +1,4 @@
-This chart gauges the trajectory of the project.
+**This chart gauges the trajectory of the project**
 
 MID ideals  
 Speed  
@@ -41,7 +41,7 @@ Ease of building - met
 
 -----
 
-Various designs are available for you to choose to build.
+**Various designs are available for you to choose to build**
 
 # Model 1  
 (no remaining example/unsupported)   
