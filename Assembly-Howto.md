@@ -210,13 +210,13 @@ solder speaker wires to normal jst connector
 attach speaker jst connector to screen innermost pins  
 attach speaker to screen micro usb cable
 
-**Model 38 Bill of Materials**
-VIM 3
-4.3" screen
-Screen factory micro usb with strain reliefs removed
-Right angle hub with trimmed device connectors
-Slim 6" hdmi
-Long thin cellular device with trimmed housing
-Custom 2s battery pack with voltmeter/power switch/charge connector/usb-c or vim
+**Model 38 Bill of Materials**  
+VIM 3  
+4.3" screen  
+Screen factory micro usb with strain reliefs removed  
+Right angle hub with trimmed device connectors  
+Slim 6" hdmi  
+Long thin cellular device with trimmed housing  
+Custom 2s battery pack with voltmeter/power switch/charge connector/usb-c or vin  
 Speaker with connector cable
 
