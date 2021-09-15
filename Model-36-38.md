@@ -5,7 +5,7 @@ Newer and faster and slimmer cellular devices
 Custom battery packs  
 Compatiblity and testing with micro sized input peripherals
 
-**Vim 3 advantages vs Lattepanda Delta and Alpha**  
+**VIM 3 advantages vs Lattepanda Delta and Alpha**  
 usb turns off when asleep - huge advantage because it enables simpler devices  
 smaller - huge advantage because it enables smaller devices  
 cheaper  
@@ -15,7 +15,7 @@ uses less running power when BIG cores are off
 better stock button location  
 works with 2s instead of 3s
 
-**Lattepanda Delta and Alpha advantages vs Vim 3**  
+**Lattepanda Delta and Alpha advantages vs VIM 3**  
 speed  
 software compatibility  
 3d capability  
