@@ -6,12 +6,6 @@ It is not the revolutions in SBCs, touchscreen or battery technology that made t
 **Kapton tape**  
 If it is good enough for the most reliable machines ever built (Voyager 1 and 2) it is good enough for this project.  The exterior shell can consist entirely of Kapton tape if it is preferred not to build one.  Experimentation has shown that Kapton traps much less heat than electrical tape.  See the shell development page if you want a more conventional covering.
 
-**Waveshare 5" 800x480 HDMI screen (A)**  
-The hardware core of the project.  Several designs are based on it.  It also serves as the "frame" of the device as the component all others are mounted to.  The HDMI "jumper" device allows a simple, sturdy, and compact connection that physically locates one side of the screen to the PI and is the key that keeps the entire device together.  Any higher resolution would be frustrating to use.  In addition the HDMI approach is much less fragile than a ribbbon cable.
-
-**Waveshare 5" 800x480 HDMI screen (B)**  
-This uses USB input instead of SPI like screen A.  Can use FPV HDMI cable for a flat connection on both sides.  Acts as a generic mouse so is optimal for alternative OS and SBC.  Does not work with evdev third button emulation.
-
 **Waveshare 5" 800x480 HDMI screen (H)**  
 USB input  
 capacitive screen  
@@ -21,73 +15,20 @@ speaker amplifier/headphone port for HDMI audio - not used
 PWM backlight control - not used  
 displayport/VGA input - not used
 
-**Waveshare 7" 1024x600 HDMI screen**  
-The hardware core of Model 4.   It also serves as the "frame" of the device as the component all others are mounted to.  A "borrowed" HDMI jumper from a broken 5" screen combined with a 90 degree HDMI adapter allows a direct connection from screen to PI with no wires.
-
-**Waveshare 4" 800x480 HDMI screen**  
-The hardware core of Model 6.  It also serves as the "frame" of the device as the component all others are mounted to.  The screen is IPS and is extremely sharp.  Uses a power switch for the display backlight like the other screens.
+**Waveshare 4.3" 800x480 HDMI screen**  
+The screen is IPS and is extremely sharp.  On screen controls.  Amplifier.  Capacitive.
 
 **Weboost Home 4G**  
 This cellular signal amplifier is essential to receiving a reliable GSM data signal, which does not penetrate structures well.  Typical smartphones do not have the kind of absolute reliance on data as these devices do so a weak connection is unacceptable.  Testing has shown that this device makes the difference between a nearly unusable SIP call and a nearly perfect one.  Signal strength testing does not show the full picture of the capabilities of this device.  The real advantage is in improved data packet loss.  Vertical and horizontal separation of the antennas is recommended.
 
-**Huawei E303 USB cellular adapter**  
-This 3.5G device has a thin profile and can be carefully slimmed with a dremel tool even further.  May use less power than 308U.
-
-**Sierra Wireless 308U USB cellular adapter**  
-This 3G device has small profile similar to the E303 with two indicator lights. Has support for a single external antenna.  May use more power than E303.
-
-**Sierra Wireless 313U USB cellular adapter**  
-This 4G LTE device has a wide and thin profile with two indicator lights.  Has support for 2 external antennas.  More care must be taken to locate audio components away from it's powerful transmitters. May use more power than 340U.
-
-**Sierra Wireless 340U USB cellular adapter**  
-This 4G LTE device has a wide and thin profile with a generous sized LCD indicator screen.  Has support for 2 external antennas.  More care must be taken to locate audio components away from it's powerful transmitters. May use less power than 313U.
-
 **Tiny USB microphone**  
 This is a good performing, inexpensive, compact, convenient, extremely low power microphone.  By simply plugging this in and building your device such that this is on the bottom it works well for voice calls and may even have enough sensitivity for "speakerphone" use.
-
-**Drok micro 3w amplifier**  
-This analog board is stereo but only one channel is used for this project.  Proper stereo sound requires more spatial separation than a smartphone sized device allows anyway.  At full volume is as loud as a midrange smartphone speaker.  The board itself is also very small for the available power.  It can also directly run off of 3.7v battery power without using up a USB port.  The defining feature however is the entirely solderless design.  Testing has shown it is not capable of bridging left and right audio channels into a single more powerful mono channel.
-
-**Adafruit MAX98357 digital i2s amplifier**  
-Has proven to be a very reliable and clear amplifier.  No ground loop issues like an analog amplifier can have.  Inexpensive.  Adjustable gain pin.
-
-**Logitech c525 camera**  
-less trouble then csi  
-camera/microphone will pick up facing front or rear  
-will be failure prone when pocketed/bulky  
-testing - with repeated tests it always works
-
-**Adafruit ads1015 adc**  
-reliable  
-significant wiring/power boards and charger contain a monitoring feature  
-testing - with repeated tests it always works
-
-**Arducam spy camera**  
-small  
-3 failures-required reseating of both connectors/required rma/reseating required  
-testing - impractical to use because of failures - alternate csi camera needed
-
-**Flashlight module**  
-reliable  
-significant wiring/large power board contains a flashlight feature  
-testing - with repeated tests it always works
-
-**Notification light**  
-reliable  
-no negatives  
-testing - with repeated tests it always works
 
 **Philmore (18AWG) DC Extension Cable Cord**  
 When this cable is cut in half one side can be used for the device side connector and the other side used for the charger side connector.
 
 **Icstation 1W oval shaped laptop speaker**  
 This very small speaker can be heard across a room.  The leads are so small they should be melted with a soldering iron to expose the copper.
-
-**Uxcell mini snap rocker switch**  
-This switch is thin and rectangular and can fit easily within a device shell.  It previously was sold with presoldered leads but now only the switch itself can be found.
-
-**Tanbin 4 in 1 micro USB hub**  
-This tiny hub can be used with any USB host with cable modification.  The USB connectors can be easily popped off for use in tight situations.  Watch for shorts and crossed wires and test the hub with a USB OTG tablet before using.
 
 # Chargers:
 Take care using any charger this way because by default they lack a temperature sensor connection to the battery which is an important extra safety feature.  In a typical usage scenario of 1.3A max draw on the batteries, setting the charger to 1.8a will charge the batteries up while continuing to power the device.  You should only set the charger to charge slowly on "top" of the power needed to run the device.  Charging Lithium ion batteries too fast is dangerous.  This may not charge the batteries in an optimal way but avoids a tremendous amount of extra charger design work.  A charger/power supply must be used that will be safe to use by implementing auto switching between CC and CV modes, also known as current and voltage limiting.
@@ -195,5 +136,66 @@ Reliable.  No power switch.  The king of all power supplies.  Onboard charging w
 # Onboard charging and alternate untested power boards:
 **Drok 3A power supply**  
 https://www.amazon.com/Converter-DROK-Voltage-Regulator-Transformer/dp/B00C92Y1G6/ref=sr_1_19_sspa?keywords=3a+5v+step+up+-adjustable&qid=1550868132&s=gateway&sr=8-19-spons&psc=1
+
+# Retired components:
+
+**Waveshare 5" 800x480 HDMI screen (A)**  
+The hardware core of the project.  Several designs are based on it.  It also serves as the "frame" of the device as the component all others are mounted to.  The HDMI "jumper" device allows a simple, sturdy, and compact connection that physically locates one side of the screen to the PI and is the key that keeps the entire device together.  Any higher resolution would be frustrating to use.  In addition the HDMI approach is much less fragile than a ribbbon cable.
+
+**Waveshare 5" 800x480 HDMI screen (B)**  
+This uses USB input instead of SPI like screen A.  Can use FPV HDMI cable for a flat connection on both sides.  Acts as a generic mouse so is optimal for alternative OS and SBC.  Does not work with evdev third button emulation.
+
+**Waveshare 7" 1024x600 HDMI screen**  
+The hardware core of Model 4.   It also serves as the "frame" of the device as the component all others are mounted to.  A "borrowed" HDMI jumper from a broken 5" screen combined with a 90 degree HDMI adapter allows a direct connection from screen to PI with no wires.
+
+**Huawei E303 USB cellular adapter**  
+This 3.5G device has a thin profile and can be carefully slimmed with a dremel tool even further.  May use less power than 308U.
+
+**Sierra Wireless 308U USB cellular adapter**  
+This 3G device has small profile similar to the E303 with two indicator lights. Has support for a single external antenna.  May use more power than E303.
+
+**Drok micro 3w amplifier**  
+This analog board is stereo but only one channel is used for this project.  Proper stereo sound requires more spatial separation than a smartphone sized device allows anyway.  At full volume is as loud as a midrange smartphone speaker.  The board itself is also very small for the available power.  It can also directly run off of 3.7v battery power without using up a USB port.  The defining feature however is the entirely solderless design.  Testing has shown it is not capable of bridging left and right audio channels into a single more powerful mono channel.
+
+**Adafruit MAX98357 digital i2s amplifier**  
+Has proven to be a very reliable and clear amplifier.  No ground loop issues like an analog amplifier can have.  Inexpensive.  Adjustable gain pin.
+
+**Logitech c525 camera**  
+less trouble then csi  
+camera/microphone will pick up facing front or rear  
+will be failure prone when pocketed/bulky  
+testing - with repeated tests it always works
+
+**Adafruit ads1015 adc**  
+reliable  
+significant wiring/power boards and charger contain a monitoring feature  
+testing - with repeated tests it always works
+
+**Arducam spy camera**  
+small  
+3 failures-required reseating of both connectors/required rma/reseating required  
+testing - impractical to use because of failures - alternate csi camera needed
+
+**Flashlight module**  
+reliable  
+significant wiring/large power board contains a flashlight feature  
+testing - with repeated tests it always works
+
+**Notification light**  
+reliable  
+no negatives  
+testing - with repeated tests it always works
+
+**Uxcell mini snap rocker switch**  
+This switch is thin and rectangular and can fit easily within a device shell.  It previously was sold with presoldered leads but now only the switch itself can be found.
+
+**Tanbin 4 in 1 micro USB hub**  
+This tiny hub can be used with any USB host with cable modification.  The USB connectors can be easily popped off for use in tight situations.  Watch for shorts and crossed wires and test the hub with a USB OTG tablet before using.
+
+**Sierra Wireless 313U USB cellular adapter**  
+This 4G LTE device has a wide and thin profile with two indicator lights.  Has support for 2 external antennas.  More care must be taken to locate audio components away from it's powerful transmitters. May use more power than 340U.
+
+**Sierra Wireless 340U USB cellular adapter**  
+This 4G LTE device has a wide and thin profile with a generous sized LCD indicator screen.  Has support for 2 external antennas.  More care must be taken to locate audio components away from it's powerful transmitters. May use less power than 313U.
 
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Software-Review)
