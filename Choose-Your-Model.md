@@ -11,21 +11,21 @@ Deprioritized MID ideals
 Cost  
 Software compatibility
 
-Early mid - model 1  
+Early MID - Model 1  
 Speed - not met  
 Reliability - not met  
 Size - not met  
 Battery life - not met  
 Ease of building - not met
 
-Contemporary mid - model zero  
+Contemporary MID - Model Zero  
 Speed - not met  
 Reliability - met  
 Size - met  
 Battery life - met  
 Ease of building - not met
 
-Later mid - model 28/29/32  
+Later MID - Model 28/29/32  
 Speed - met  
 Reliability - not met  
 Size - not met  
