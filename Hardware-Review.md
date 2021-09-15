@@ -69,7 +69,7 @@ for screen power
 
 **Monoprice ultra slim HDMI**  
 fpv HDMI cables are even smaller but are fragile and not really needed anymore  
-these are smaller and more flexible than the typical hdmi connector however
+these are smaller and more flexible than the typical HDMI connector however
 
 # Chargers:
 Take care using any charger this way because by default they lack a temperature sensor connection to the battery which is an important extra safety feature.  In a typical usage scenario of 1.3A max draw on the batteries, setting the charger to 1.8a will charge the batteries up while continuing to power the device.  You should only set the charger to charge slowly on "top" of the power needed to run the device.  Charging Lithium ion batteries too fast is dangerous.  This may not charge the batteries in an optimal way but avoids a tremendous amount of extra charger design work.  A charger/power supply must be used that will be safe to use by implementing auto switching between CC and CV modes, also known as current and voltage limiting.
