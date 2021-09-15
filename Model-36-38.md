@@ -33,6 +33,8 @@ ARM - touch and input improvement program/new screen id in xsession child
 
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20210915_123304.JPG)
 
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20210915_121535.JPG)
+
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20210915_123852.JPG)
 
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Images-Download)
