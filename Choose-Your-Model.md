@@ -7,7 +7,7 @@ Size
 Battery life  
 Ease of building
 
-Deprioritized ideals  
+Deprioritized MID ideals  
 Cost  
 Software compatibility
 
