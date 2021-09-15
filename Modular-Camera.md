@@ -2,6 +2,8 @@ Integrating a camera directly to a built device is failure prone.  The camera is
 
 This device , hopefully one of many, promises to bring the dream of modular mobile components to reality.  Just plug it in when needed and flex in any number of ways with a USB swivel adapter.  When you are finished, it can be stored on your keychain for instance.  Device is pictured beside a USB swivel adapter with a Bluetooth module plugged in for safekeeping.
 
+The Modular Camera has been tested and works well with Kamerka, the KDE camera program.
+
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20170604_051233.JPG)
 
 Base part:  
