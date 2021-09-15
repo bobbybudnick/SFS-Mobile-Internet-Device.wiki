@@ -6,6 +6,12 @@ It is not the revolutions in SBCs, touchscreen or battery technology that made t
 **Kapton tape**  
 If it is good enough for the most reliable machines ever built (Voyager 1 and 2) it is good enough for this project.  The exterior shell can consist entirely of Kapton tape if it is preferred not to build one.  Experimentation has shown that Kapton traps much less heat than electrical tape.  See the shell development page if you want a more conventional covering.
 
+**Weboost Home 4G**  
+This cellular signal amplifier is essential to receiving a reliable GSM data signal, which does not penetrate structures well.  Typical smartphones do not have the kind of absolute reliance on data as these devices do so a weak connection is unacceptable.  Testing has shown that this device makes the difference between a nearly unusable SIP call and a nearly perfect one.  Signal strength testing does not show the full picture of the capabilities of this device.  The real advantage is in improved data packet loss.  Vertical and horizontal separation of the antennas is recommended.
+
+**Tiny USB microphone**  
+This is a good performing, inexpensive, compact, convenient, extremely low power microphone.  By simply plugging this in and building your device such that this is on the bottom it works well for voice calls and may even have enough sensitivity for "speakerphone" use.
+
 **Waveshare 5" 800x480 HDMI screen (H)**  
 USB input  
 capacitive screen  
@@ -16,19 +22,19 @@ PWM backlight control - not used
 displayport/VGA input - not used
 
 **Waveshare 4.3" 800x480 HDMI screen**  
-The screen is IPS and is extremely sharp.  On screen controls.  Amplifier.  Capacitive.
-
-**Weboost Home 4G**  
-This cellular signal amplifier is essential to receiving a reliable GSM data signal, which does not penetrate structures well.  Typical smartphones do not have the kind of absolute reliance on data as these devices do so a weak connection is unacceptable.  Testing has shown that this device makes the difference between a nearly unusable SIP call and a nearly perfect one.  Signal strength testing does not show the full picture of the capabilities of this device.  The real advantage is in improved data packet loss.  Vertical and horizontal separation of the antennas is recommended.
-
-**Tiny USB microphone**  
-This is a good performing, inexpensive, compact, convenient, extremely low power microphone.  By simply plugging this in and building your device such that this is on the bottom it works well for voice calls and may even have enough sensitivity for "speakerphone" use.
+IPS design  
+on screen controls  
+amplifier  
+capacitive
 
 **Philmore (18AWG) DC Extension Cable Cord**  
-When this cable is cut in half one side can be used for the device side connector and the other side used for the charger side connector.
+this can be chopped up to be used in 2 ways  
+one side can be used for the device side connector  
+the other side used for the charger side connector
 
 **Icstation 1W oval shaped laptop speaker**  
-This very small speaker can be heard across a room.  The leads are so small they should be melted with a soldering iron to expose the copper.
+loud enough to be heard across a room  
+leads should be melted with a soldering iron to expose the copper
 
 **Adafruit 1092 on/off switch**  
 little voltage drop  
