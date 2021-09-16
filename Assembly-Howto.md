@@ -206,6 +206,8 @@ attach batteries with heatsink cement/attach connector/attach batteries to pi
 connect microusb connector and power assembly board leads to power board  
 attach amplifier upside down and over top power board/speaker opposite mic
 
+-----
+
 ### Wiring notes
 
 **Direct battery to amplifier wiring**  
