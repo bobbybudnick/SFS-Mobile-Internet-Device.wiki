@@ -1,3 +1,5 @@
+### Device build instructions
+
 **Model 38 Bill of Materials**  
 VIM 3  
 4.3" screen  
@@ -204,9 +206,9 @@ attach batteries with heatsink cement/attach connector/attach batteries to pi
 connect microusb connector and power assembly board leads to power board  
 attach amplifier upside down and over top power board/speaker opposite mic
 
-**Wiring notes:**
+### Wiring notes
 
-Direct battery to amplifier wiring:  
+**Direct battery to amplifier wiring**  
 not optimal because amplifier does not get as much power  
 not optimal because triggers phantom power on bug  
 not optimal because may cause hardware failure on medium power board  
@@ -215,7 +217,7 @@ not optimal because causes drain when powered off
 *one approach is to splice into the existing cable for the cellular device  
 *another approach is to backfeed power from the screen micro USB connector
 
-Audio without the buzz:  
+**Audio without the buzz**  
 (problem is a ground loop)  
 (this is because the pi and amplifier share a power source)  
 (this means dc power travels across the ac signal lines)  
@@ -229,22 +231,22 @@ attach isolator to bottom of angled usb cable
 attach right angle audio cable to isolator and pi
 attach amplifier to isolator with right angle audio cable
 
-Flashlight module wide view:  
+**Flashlight module wide view**  
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20161123_112157.JPG)
 
-Flashlight module closeup view:  
+**Flashlight module closeup view**  
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20161123_112224.JPG)
 
-Flashlight module wiring diagram:  
+**Flashlight module wiring diagram**  
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/FLASHLIGHT_WIRING.jpg)
 
-Specialized USB wiring diagram:  
+**Specialized USB wiring diagram**  
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/SPECIALIZED_USB_WIRING.jpg)
 
-Power assembly wiring diagram:  
+**Power assembly wiring diagram**  
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/POWER_ASSEMBLY_WIRING.jpg)
 
-Parallel 3x18650 battery pack:  
+**Parallel 3x18650 battery pack**  
 cut 3x6 inch lengths of 18 gauge speaker wire  
 crimp .187" female spade connectors to speaker wire ends  
 electrical tape three 18650 batteries together in middle  
@@ -252,4 +254,10 @@ attach spade connectors to soldering tabs and tighten with pliers
 secure connectors flush with battery sides with tape and glue  
 attach positive leads together  
 attach negative leads together
+
+**USB stability wiring diagram 1**  
+
+**USB stability wiring diagram 2**  
+
+**USB stability wiring diagram 3**  
 
