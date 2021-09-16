@@ -147,6 +147,11 @@ directly wire power board to microusb and female dupont
 superglue instead of tape for better clearance  
 place power board wherever possible
 
+**Model 6**  
+cellular device situated to expose antenna to outside (SIM inward)  
+power supply located between pi and screen with power button exposed on top  
+amplifier located directly beside power supply and above cellular device
+
 **Model 1 Basic**  
 Individually charge lithium ion "cells" to 100% with test leads  
 Optional - break the plastic side opposite the sim card on the e303 for more room  
