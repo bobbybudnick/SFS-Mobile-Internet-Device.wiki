@@ -263,8 +263,11 @@ attach positive leads together
 attach negative leads together
 
 **USB stability wiring diagram 1**  
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/USB_WIRING_1.jpg)
 
 **USB stability wiring diagram 2**  
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/USB_WIRING_2.jpg)
 
 **USB stability wiring diagram 3**  
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/USB_WIRING_3.jpg)
 
