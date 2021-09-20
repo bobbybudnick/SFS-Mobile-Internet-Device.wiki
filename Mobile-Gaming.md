@@ -1,3 +1,6 @@
+**Model 38 Plays a Game**
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20210915_121535.JPG)
+
 Newer testing with capacitive multi touch screen
 
 Retroarch emulation front end has an overlay feature which can work with touchscreens.  This can be used to display a virtual gamepad on the screen.  Retroarch is not multitouch enabled so only one virtual button press may work at once.  This may be ok for low action games.  This can be combined with an onboard mini keyboard for more responsive input in high action games.  Otherwise a keychain mounted mini gamepad would be most appropriate for emulation.
