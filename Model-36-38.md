@@ -31,11 +31,11 @@ network-manager - x86 no - ARM yes (breaks sleep to remove)
 x86 - main thread  
 ARM - touch and input improvement program/new screen id in xsession child
 
+**Model 38 charging in 3d printed stand with optional side mounted fan**
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20210920_110715.JPG)
+
 **Model 36 Browses the Internet**
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20210915_123304.JPG)
-
-**Model 38 Plays a Game**
-![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20210915_121535.JPG)
 
 **Model 36 and 38 Profile View**
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20210915_123852.JPG)
