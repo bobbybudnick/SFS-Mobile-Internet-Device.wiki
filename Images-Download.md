@@ -3,16 +3,23 @@ SOFTWARE IMAGES
 These images are covered by the same license as the code contained in this
 repository.
 
-Model 28/29/31/32 (VIM3):  
+Model 38 (VIM3):  
 https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/releases/tag/R23-Infinity-Image  
-https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/releases/tag/R23-Infinity-Code  
-build hardware to model 28/29/31/32 specifications  
+https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/tree/R25-Balance  
+build hardware to model 38 specifications  
 flash iso with usb burning tool - customized for 1280x720 resolution  
 copy repository files to installed system  
 expand easystroke source code folder  
 run SETUP_PHASE_1 and 2  
 run main thread with usb keyboard attached for testing  
 if everything works set main thread to autostart
+
+Model 36 (Lattepanda Delta or most any x86 SBC):  
+https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/tree/R24-Balance
+
+Model 28/29/31/32 (VIM3)(Deprecated):  
+https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/releases/tag/R23-Infinity-Image  
+https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/releases/tag/R23-Infinity-Code  
 
 Model 26/27 (PC Stick/5" capacitive screen) (Deprecated):  
 https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/releases/tag/R22-Infinity-Code
