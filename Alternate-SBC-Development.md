@@ -1782,3 +1782,57 @@ the BIG cpu core advantage is particularly noticeable in sound quality
 BIG cpu core performance is decent with FMV and better with rendering  
 LITTLE cpu core performance is bad with FMV and marginal with rendering
 
+retroarch psx emulator testing on vim 3  
+testing with chrono cross  
+pcsx rearmed - works perfectly if given enough power  
+pcsx1 - crashed after compiling and loading iso  
+pcsx2 - listed in build-config.sh as a ps1 emulator but is a ps2 emulator  
+rustation - requires rust dependency and not recommended by gametechwiki  
+duckstation source - build failure - "cannot convert 'bool' to 'EGLNativeWindowType'"  
+duckstation binary - obtained but not reliably tested  
+mednafen - compiled but not reliably tested  
+mednafen hw - build failure - cannot find -lgl  
+system overheating prevented reliable performance testing - should test again
+
+fbturbo  
+compiles successfully  
+fails with black screen on /dev/fb0  
+fails with error "Undefined Symbol: xf86DisableRandR" on others  
+use https://github.com/KenjiBrown/xf86-video-fbturbo.git instead  
+switch branch to aarch64-gentoo  
+error: "no 3d acceleration because the driver has been compiled without libump"  
+driver is larger but seems no faster because of the error when built with libump  
+error is gone after reboot  
+changing framebuffer numbers from 0 causes black screen that is recoverable  
+system overheating prevented reliable performance testing - should test again
+
+vim 3 emmc file recovery  
+decompress all images before writing  
+usb boot with ubuntu is red herring because emmc access is not possible  
+krescue on micro sd works fine - does krescue work from usb???  
+prepare partitions for mounting - aml_partitions -m  
+mount rootfs emmc partition - mount /mnt/rootfs.loop /mnt/rootfs  
+tst/maskrom mode does not seem to be required to boot from micro sd  
+keys/upgrade mode is required to boot from usb  
+one way to recover is to keep the micro sd card loose in slot and pop in when needed  
+chmod -x /usr/sbin/lightdm to disable lightdm to prevent black screen at start
+
+retroarch psx performance summary  
+game tested is chrono cross  
+pcsx reloaded is actually ok at 720x480 custom window  
+another thing to try would be retroarch framebuffer compile like on model zero  
+unfortunately overheating is an issue here  
+more heatsinks would be ideal  
+a fan would seem to be better because heatsinks can become saturated to a point  
+BIG core underclocking would be a good idea  
+LITTLE cores overclocking did not work well in the past  
+around 1400 mhz is sufficient for good performance from BIG cores  
+this is a tremendous development as it saves a lot of power  
+fan installation was also hugely successful and moves incredibly more air than expected
+
+new debug menu  
+power profile concept added  
+power profile 1 - LITTLE cores on/BIG cores off/interactive/default frequencies  
+power profile 2 - LITTLE cores on/BIG cores on/powersave/1400 mhz BIG core limit  
+power profile 3 - LITTLE cores on/BIG cores on/powersave/default frequencies
+
