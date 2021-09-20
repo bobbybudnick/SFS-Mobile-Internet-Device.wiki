@@ -41,7 +41,8 @@ Mount voltmeter on bottom of screen and power button on top of screen
 Model 38 alternate improvements  
 Use USB-C charge connector instead of barrel  
 Use Cable Matters left angle micro USB instead of stock USB  
-Mount voltmeter on top of screen flipped on back to save space
+Mount voltmeter on top of screen flipped on back to save space  
+(Optional) use side mounted 40x40x10 5v fan attached to GPIO pins
 
 **Model 17**  
 screen volume to max  
