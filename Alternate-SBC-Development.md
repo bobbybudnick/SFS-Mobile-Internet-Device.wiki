@@ -1839,7 +1839,7 @@ power profile 3 - LITTLE cores on/BIG cores on/powersave/default frequencies
 Post Release Notes
 -----
 
-history lesson
+history lesson  
 there was a push for palmtop computers back in the late 1980s  
 one particular aspect of these palmtops were pc compatibility  
 indeed they were seen to compromise usability for small size  
