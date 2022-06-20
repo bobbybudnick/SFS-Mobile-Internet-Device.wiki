@@ -18,6 +18,8 @@ Now, become familiar with the software components and the reasons they are used.
 
 **X shape from bottom left** - close program or xkill
 
+**Square shape from top left down first** - close program or xkill
+
 **Circle shape from left side clockwise(touch incorrect)** - fix
 
 # Included standard Open Source software
