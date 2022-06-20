@@ -352,7 +352,7 @@ thickness - about 2.5"
 (Supported)  
 An improved Model 27  
 Aoxun z8350 PC stick with 8GB RAM and Bluetooth  
-5 inch screen with audio  
+5" screen with audio  
 Custom 2s battery with step down  
 Cellular connected as usual  
 Custom USB harness with dedicated screen cable and hub tied together with switch  
