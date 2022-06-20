@@ -350,12 +350,12 @@ thickness - about 2.5"
 
 # Model 42
 (Supported)  
-An improved model 27  
+An improved Model 27  
 Aoxun z8350 PC stick with 8GB RAM and Bluetooth  
 5 inch screen with audio  
 Custom 2s battery with step down  
 Cellular connected as usual  
-Custom usb harness with dedicated screen cable and hub tied together with switch  
+Custom USB harness with dedicated screen cable and hub tied together with switch  
 Optimized microphone location  
 Thickness - about 1.5"
 
@@ -371,7 +371,7 @@ Lattepanda Delta
 5" screen with audio  
 Custom 3s battery with regular sleeping to prevent failures and usb-c charge connector  
 Cellular connected as usual  
-Switched usb ports method  
+Switched USB ports method  
 Bottom usb port freed for microphone usage  
 USB-C port freed for dual display usage  
 No extra hub for space and power savings  
