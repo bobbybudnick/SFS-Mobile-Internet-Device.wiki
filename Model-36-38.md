@@ -22,11 +22,6 @@ Software compatibility
 Power button can be added remotely  
 Active cooling a plus even for a pocket device
 
-**Bloatware status between architectures**  
-pulseaudio - x86 no - ARM no  
-systemd - x86 no - ARM yes (breaks everything to remove)  
-network-manager - x86 no - ARM yes (breaks sleep to remove)
-
 **Model 38 charging with optional side mounted fan in 3d printed stand with quarter as reference**
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20210920_110715.JPG)
 
