@@ -2,14 +2,22 @@ Now, become familiar with the software components and the reasons they are used.
 
 # Touch gestures
 
-**Vertical up swipe** - scroll up or up arrow  
-**Vertical down swipe** - scroll down or down arrow  
-**Horizontal left swipe** - scroll left or left arrow  
-**Horizontal right swipe** - scroll right or right arrow  
-**C shape from top to bottom** - cancel or ctrl-c  
-**Circle start left side clockwise** - zoom in or home  
-**Circle start left side counterclockwise** - zoom out or end  
-**X start bottom left** - close program or xkill  
+**Vertical up swipe** - scroll up or up arrow
+
+**Vertical down swipe** - scroll down or down arrow
+
+**Horizontal left swipe** - scroll left or left arrow
+
+**Horizontal right swipe** - scroll right or right arrow
+
+**C shape from top to bottom** - cancel or ctrl-c
+
+**Circle start left side clockwise** - zoom in or home
+
+**Circle start left side counterclockwise** - zoom out or end
+
+**X start bottom left** - close program or xkill
+
 **Circle start left side clockwise(touch incorrect)** - fix
 
 # Included standard Open Source software
