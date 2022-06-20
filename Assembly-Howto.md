@@ -1,7 +1,6 @@
 ### Device build instructions
 
 **Model 42 Bill of Materials**  
-/////  
 5" screen  
 pc stick  
 cellular device  
@@ -16,10 +15,9 @@ sacrificial female usb-c charge connector
 battery switch  
 device micro usb to type a  
 /////  
-2 passive 2 port hubs  
-sacrificial extra type a connector  
-hub switch  
-screen micro usb to type a
+1 passive 2 port hub  
+switch  
+micro usb to type a
 
 **Model 38 Bill of Materials**  
 VIM 3  
