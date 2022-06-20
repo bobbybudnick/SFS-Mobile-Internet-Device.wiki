@@ -1,3 +1,51 @@
+**This chart gauges the trajectory of the project**
+
+Prioritized MID ideals  
+Speed  
+Reliability  
+Size  
+Battery life  
+Ease of building
+
+Deprioritized MID ideals  
+Cost  
+Software compatibility
+
+Early MID - Model 1  
+Speed - not met  
+Reliability - not met  
+Size - not met  
+Battery life - not met  
+Ease of building - not met
+
+Contemporary MID - Model Zero  
+Speed - not met  
+Reliability - met  
+Size - met  
+Battery life - met  
+Ease of building - not met
+
+Later MID - Model 28/29/32  
+Speed - met  
+Reliability - not met  
+Size - not met  
+Battery life - met  
+Ease of building - not met
+
+Then Current MID - Model 38  
+Speed - met  
+Reliability - met  
+Size - met  
+Battery life - met  
+Ease of building - met
+
+Now Current MID - Model 44  
+Speed - met  
+Reliability - met  
+Size - met  
+Battery life - not met - battery life is still limited particularly when in use  
+Ease of building - not met - the usb wiring methods are considered not easy
+
 Phase 1
 -----
 
