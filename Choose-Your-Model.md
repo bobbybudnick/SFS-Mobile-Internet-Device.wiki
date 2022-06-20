@@ -372,7 +372,7 @@ Lattepanda Delta
 Custom 3s battery with regular sleeping to prevent failures and usb-c charge connector  
 Cellular connected as usual  
 Switched USB ports method  
-Bottom usb port freed for microphone usage  
+Bottom USB port freed for microphone usage  
 USB-C port freed for dual display usage  
 No extra hub for space and power savings  
 Thickness - about 1.3"
