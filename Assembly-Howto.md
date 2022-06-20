@@ -17,7 +17,7 @@ device micro usb to type a
 /////  
 1 passive 2 port hub  
 switch  
-micro usb to type a
+screen micro usb to type a
 
 **Model 38 Bill of Materials**  
 VIM 3  
