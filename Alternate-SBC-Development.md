@@ -1884,9 +1884,6 @@ power profile 1 - LITTLE cores on/BIG cores off/interactive/default frequencies
 power profile 2 - LITTLE cores on/BIG cores on/powersave/1400 mhz BIG core limit  
 power profile 3 - LITTLE cores on/BIG cores on/powersave/default frequencies
 
-Post Release Notes
------
-
 history lesson  
 there was a push for palmtop computers back in the late 1980s  
 one particular aspect of these palmtops were pc compatibility  
@@ -1894,4 +1891,9 @@ indeed they were seen to compromise usability for small size
 this strikes me as a similar to the mobile internet device project today  
 in the sense that android is not pc compatible and the x86 mid is  
 even the arm mid is more pc compatible than a typical android device
+
+bloatware status between architectures  
+pulseaudio - x86 no - ARM no  
+systemd - x86 no - ARM yes (breaks everything to remove)  
+network-manager - x86 no - ARM yes (breaks sleep to remove)
 
