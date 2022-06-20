@@ -349,17 +349,31 @@ development model with lattepanda alpha and small 3s battery and 4" screen
 thickness - about 2.5"
 
 # Model 42
-(supported)  
-development model with aoxun pc stick and custom 2s battery and 5" screen  
-thickness - about 1.5"
+(Supported)  
+An improved model 27  
+Aoxun z8350 PC stick with 8GB RAM and Bluetooth  
+5 inch screen with audio  
+Custom 2s battery with step down  
+Cellular connected as usual  
+Custom usb harness with dedicated screen cable and hub tied together with switch  
+Optimized microphone location  
+Thickness - about 1.5"
 
 # Model 43
-(no remaining example/supported)  
-development model with lattepanda alpha and medium 3s battery and 4" screen  
-thickness - about 1.75"
+(No remaining example/supported)  
+Development model with Lattepanda Alpha and medium 3s battery and 4" screen  
+Thickness - about 1.75"
 
 # Model 44
-(supported)  
-development model with lattepanda delta and custom 3s battery and 5" screen  
-thickness - about 1.3"
+(Supported)  
+An improved Model 36  
+Lattepanda Delta    
+5" screen with audio  
+Custom 3s battery with regular sleeping to prevent failures and usb-c charge connector  
+Cellular connected as usual  
+Switched usb ports method  
+Bottom usb port freed for microphone usage  
+USB-C port freed for dual display usage  
+No extra hub for space and power savings  
+Thickness - about 1.3"
 
