@@ -39,7 +39,7 @@ Size - met
 Battery life - met  
 Ease of building - met
 
-Now Current MID - Model 44  
+Now Current MID - Model 44 - not a regression - software compatibility has been reprioritized  
 Speed - met  
 Reliability - met  
 Size - met  
