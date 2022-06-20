@@ -294,7 +294,7 @@ moderate battery life
 rebuilt into model 37
 
 # Model 35
-(supported)  
+(no remaining example/supported)  
 Lattepanda original/5" screen  
 1 vertically oriented 12v small blue lithium ion battery with step down between device and screen  
 340 cellular device on back  
@@ -304,7 +304,7 @@ thickness - 2.1 inches
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-36-38)
 
 # Model 36
-(supported)  
+(no remaining example/supported)  
 Lattepanda Delta/5" screen  
 1 vertically oriented 12v custom lithium ion battery  
 VSVABEFV cellular device on side  
@@ -314,7 +314,7 @@ thickness - 1.3 inches
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-36-38)
 
 # Model 37
-(supported)  
+(no remaining example/supported)  
 Lattepanda Alpha/4.3" screen with Typo Keyboard integrated  
 1 vertically oriented 12v small blue lithium ion battery  
 ZTE cellular device on side  
@@ -324,12 +324,42 @@ thickness - 2.1 inches
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-36-38)
 
 # Model 38
-(supported)  
+(unsupported)  
 VIM3/4.3" screen  
 1 vertically oriented 7.4v custom lithium ion battery  
 ZTE cellular device on side  
 smartphone design  
 moderate battery life  
-thickness - 1.1 inches  
+thickness - 1.1 inches - more like 1.25 inches  
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-36-38)
+
+# Model 39
+(no remaining example/supported)  
+development model with lattepanda delta and lead acid battery and 5" screen  
+thickness - about 2.25"
+
+# Model 40
+(no remaining example/supported)  
+development model with lattepanda alpha and large 3s battery and 4" screen  
+thickness - about 2.75"
+
+# Model 41
+(no remaining example/supported)  
+development model with lattepanda alpha and small 3s battery and 4" screen  
+thickness - about 2.5"
+
+# Model 42
+(supported)  
+development model with aoxun pc stick and custom 2s battery and 5" screen  
+thickness - about 1.5"
+
+# Model 43
+(no remaining example/supported)  
+development model with lattepanda alpha and medium 3s battery and 4" screen  
+thickness - about 1.75"
+
+# Model 44
+(supported)  
+development model with lattepanda delta and custom 3s battery and 5" screen  
+thickness - about 1.3"
 
