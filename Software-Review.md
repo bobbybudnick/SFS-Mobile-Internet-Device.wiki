@@ -16,7 +16,7 @@ Now, become familiar with the software components and the reasons they are used.
 
 **Circle start left side counterclockwise** - zoom out or end
 
-**X start on bottom left** - close program or xkill
+**X shape from bottom left** - close program or xkill
 
 **Circle start left side clockwise(touch incorrect)** - fix
 
