@@ -7,7 +7,7 @@ Docking functionality improvements
 Volume control for ease of use  
 Applications with gaming emphasis
 
-**Model 44 advantages over Model 42**  
+**Model 44 Advantages Over Model 42**  
 Thinner design  
 Faster processor  
 USB-C connector available for dual display  
