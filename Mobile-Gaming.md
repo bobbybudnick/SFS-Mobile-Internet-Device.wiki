@@ -1,6 +1,6 @@
 Newer testing with capacitive multi touch screen
 
-KDE Games Evaluation  
+**KDE Games Evaluation**  
 These games are excellent to pick up and play  
 Bomber - space bomber game with one click touchscreen operation  
 Kblocks - tetris game with left/right/advance/flip directional controls with easystroke  
@@ -13,7 +13,7 @@ See the software review for simcity specific gestures - add link???
 See the development notes for more simcity 2000 information - add link???  
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/IMG_20220621_1832572.jpg)
 
-**Retroarch on Model 38*  
+**Retroarch on Model 38**  
 A wide ranging emulation software is an obvious choice  
 Small velcro strips on the mid front allow for mounting a small bluetooth gamepad  
 Now basic controls are available by using the touchscreen only - add link to multitouch???  
