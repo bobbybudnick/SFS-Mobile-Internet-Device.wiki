@@ -14,6 +14,7 @@ USB-C connector available for dual display
 Better sleep performance  
 No stepdown inefficiency
 
+**Model 42 rear on left and Model 44 rear on right**
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/IMG_20220620_1944124.jpg)
 
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Images-Download)
