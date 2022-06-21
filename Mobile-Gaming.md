@@ -1,4 +1,4 @@
-Newer testing with capacitive multi touch screen
+### Newer testing with capacitive multi touch screen
 
 **KDE Games Evaluation**  
 These games are excellent to pick up and play  
@@ -21,7 +21,7 @@ Now basic controls are available by using the touchscreen only - add link to mul
 
 -----
 
-Contemporary testing with capacitive multi touch screen
+### Contemporary testing with capacitive multi touch screen
 
 Retroarch emulation front end has an overlay feature which can work with touchscreens.  This can be used to display a virtual gamepad on the screen.  Retroarch is not multitouch enabled so only one virtual button press may work at once.  This may be ok for low action games.  This can be combined with an onboard mini keyboard for more responsive input in high action games.  Otherwise a keychain mounted mini gamepad would be most appropriate for emulation.
 
@@ -29,7 +29,7 @@ For native PC games ideally the touchscreen could be configured to act more as a
 
 -----
 
-Legacy testing with a resistive single touch screen
+### Legacy testing with a resistive single touch screen
 
 ltris tetris - uses osk for menu and gestures for game  
 LTRIS/LEFT.ltris/RIGHT.ltris  
