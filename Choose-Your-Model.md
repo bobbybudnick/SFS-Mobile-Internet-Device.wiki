@@ -357,7 +357,8 @@ Custom 2s battery with step down and USB-C charge connector
 Cellular connected as usual  
 Custom USB harness with dedicated screen cable and hub tied together with switch  
 Optimized microphone location  
-Thickness - about 1.5"
+Thickness - about 1.5"  
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-42-44)
 
 # Model 43
 (No remaining example/supported)  
@@ -375,5 +376,6 @@ Switched USB ports method
 Bottom USB port freed for microphone usage  
 USB-C port freed for dual display usage  
 No extra hub for space and power savings  
-Thickness - about 1.3"
+Thickness - about 1.3"  
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-42-44)
 
