@@ -16,7 +16,7 @@ See the development notes for more simcity 2000 information - [Alternate SBC Dev
 **Retroarch on Model 38**  
 A wide ranging emulation software is an obvious choice  
 Small velcro strips on the mid front allow for mounting a small bluetooth gamepad  
-Now basic controls are available by using the touchscreen only - add link to multitouch???  
+Now basic controls are available by using the touchscreen only - [Linux Generic Multitouch](https://github.com/bobbybudnick/SFS-LINUX-GENERIC-MULTITOUCH)  
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/WIN_20210915_121535.JPG)
 
 -----
