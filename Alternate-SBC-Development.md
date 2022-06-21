@@ -1897,3 +1897,372 @@ pulseaudio - x86 no - ARM no
 systemd - x86 no - ARM yes (breaks everything to remove)  
 network-manager - x86 no - ARM yes (breaks sleep to remove)
 
+Phase 6
+-----
+
+Focusing on x86 only
+
+-----
+
+bluez quirks  
+antenna position may be a red herring  
+tinfoil connected to antenna did not help  
+keyboard worked better without tinfoil and with antenna nearby  
+bluez-obexd needs to be installed to send files and browse files  
+pair/trust/authorize needs to be done to receive files  
+windows tablet needs to be set to receive files  
+as mentioned before send and receive works fine with windows tablet with both mid  
+blackberry can search/pair/send to alpha at short range  
+alpha fails immediately when sending to blackberry  
+linux laptop and alpha cannot see each other  
+blackberry can search/pair/send to delta at normal range with better transfer speeds  
+delta fails immediately when sending to blackberry  
+linux laptop can see delta but delta cannot see linux laptop  
+send and receive works fine with linux laptop and delta  
+failing when sending to blackberry may be a security problem with the blackberry  
+a file was able to be sent between alpha and delta after repositioning several times  
+the conclusion in the end is that the alpha has an incredibly weak bluetooth subsystem  
+change discoverytimeout in bluetooth main config for bluetooth visibility permanence  
+definitely helps to have the alpha second antenna installed
+
+linphone quirks  
+all network ports should be enabled by checkbox in version 4  
+this avoids tcp and tls failures  
+this avoids immediate call failures  
+this avoids failure to login  
+asoundrc should be setup correctly in version 3  
+this avoids having to pause and unpause to hear audio  
+this avoids failure to capture audio  
+this avoids poor network connection red herrings
+
+more linphone testing  
+immediate outgoing call failure with 503 service unavailable  
+echo test calls work and incoming calls work  
+check mobile internet device on home internet connection - not needed  
+check that all ports are checked in version 4 - not needed  
+check with voip.ms support - found calls were blocked as part of a security measure  
+authorize calls through email to fix  
+one quirk is that outgoing calls do not ring and immediately connect  
+another interesting fact is that udp mode works fine and with direct connect no stun
+
+mpv performance  
+performance governor generally still needed with the following  
+--vd-lavc-threads=4  
+--vd-lavc-fast=yes  
+--hwdec=auto  
+--vd-lavc-framedrop=all  
+--vd-lavc-skipidct=all  
+--vd-lavc-skiploopfilter=all  
+performance governor not needed with --vo=xv  
+default --vo=gpu has bad speed and black screen problems
+
+-----
+
+sleep power evalution  
+aoxun pc stick experiment - .123a x 8.44v = 1.03 watts  
+lattepanda delta control - .040a x 13.8v = .55 watts  
+android phone control - .003a x 4.2v = .01 watts  
+lattepanda alpha control - .063a x 12.65 = .79 watts
+
+model 42 power usage figures  
+.650a at 8.44v idle at desktop / now .500a  
+.725a at 8.44v idle with main thread  
+.123a at 8.44v sleep
+
+model 44 power usage figures  
+.280a at 12.63v idle at desktop  
+.310a at 12.63v idle with main thread  
+.040a at 12.63v sleep
+
+strength of lead acid in application  
+the best battery life may paradoxically be achieved by this type  
+due to peukerts law the performance of these batteries in this application is high  
+the batteries are rated for 1 amp or higher discharge rate in their design capacity  
+a small pc is always going to be below 1 amp at 12v at idle or sleep  
+these batteries often run motorized equipment and the like so a small pc is a low load  
+in practice their voltage drop is low and effective capacity high  
+cost/reliability/availability/recyclability/ease of construction are also factors  
+their utility use is inversely proportional to their fanciness in a mobile device  
+similar effect is seen in large lipo batteries meant for power applications with high c
+
+limitations of laptop usb-c battery packs  
+laptop battery packs generally needed for lattepanda delta/alpha  
+documentation calls for 45w 15v output for power supply even though dc input can be 12v  
+usb-c is required because this is the only connector that supports the pd standard  
+power delivery allows for the highest voltages and currents  
+virtually all of these have a combined usb-c in and out with inherently no passthrough  
+insignia laptop usb-c battery pack would allow the alpha to sleep for 100 plus hours  
+however the use case would be pretty different  
+the device would stay shut down and charging after use at home  
+the device would stay asleep after use while away  
+easiest way to switch is just to plug and unplug  
+could consider using another usb-c charger to power device while battery is charging  
+ultimately this would discourage use of the device  
+ultimately it would still be pretty large and need a special right angle usb-c to usb-c  
+ultimately it is good to keep for backup and testing usage  
+single input/output for all these laptop usb-c battery packs seals the deal negatively
+
+weakness of abenic 6800 mah 12v lithium battery  
+this battery is really 1800 mah which it does feel like it has  
+voltage drop is bad because the load is close to .5c - like 50a on a 100ah battery  
+talentcell has a 6000 mah 12v lithium battery but it uses less dense cylindrical cells  
+a better alternative is rc lipo batteries although they need charger extensions  
+the existing 7000 mah is not bad  
+there are 2 smaller zeee premium 3s 5200 and 4200 mah lipo batteries available  
+the 4200 mah battery is much smaller and no larger than a custom 3s lithium battery
+
+battery testing regime for comparison  
+abenic "6800 mah"  
+3:01 - 12.2v at start / 3:35 - 11.8v / 3:50 - 11.7v  
+zeee premium 4200 mah  
+9:03 - 12.4v at start / 9:33 - 12.2v / 9:48 - 12.1v
+
+custom 3s lithium battery testing  
+2 custom 3s battery packs have failed with end battery discharged or in protection mode  
+these custom battery packs are unbalanced  
+custom 2s packs are more reliable  
+sleeping often is one key to to try to avoid failures  
+not exceeding 12.63v charge voltage is another key to try to avoid failures
+
+-----
+
+the thickness problem  
+previously most x86 mobile internet devices have been very thick  
+arm based designs are much easier to make thin with lesser battery requirements  
+lattepanda delta and alpha require a huge 3s or 4s high capacity battery  
+lattepanda original only requires a 5v input  
+a step down to 5v does not have to increase thickness but only footprint  
+experiments have shown a custom made non balanced 2s lithium battery is reliable  
+this type of battery is fairly thin and small  
+this kind of device should perform not much worse than lattepanda delta  
+delta not only has a worse cache and ipc but does not have avx extensions like alpha  
+fundamentally any mobile device based on delta or alpha has to be a tank  
+it is hoped that another small x86 sbc with more ram and power will come along
+
+pc stick notes  
+kde power button handling disabled in power settings to disable menu when waking up  
+add pi user to bluetooth group to enable kde bluetooth integration  
+smbclient installed and smb.conf edited to add max protocol = SMB3 to main to fix samba  
+turn off proxy settings that were mysteriously on in falkon to fix page loading hangs  
+s2idle is sleep default instead of deep sleep  
+seems to never recover from sleep after specifying deep sleep  
+thus sleep uses somewhat more power than lattepanda delta or alpha  
+turn usb switch off before power is connected  
+turn usb switch on before pressing power button for bootup
+
+reasons for higher pc stick power usage  
+cooling fan still running while asleep  
+step down converter inefficiency  
+linux kernel not taking full advantage of hardware  
+design shortcuts by manufacturer  
+differences in ram power usage  
+more ram than delta model
+
+advantages of more advanced pc sticks  
+better processor  
+display port dual display out  
+possibility of better sleep performance  
+these three advantages are already present in the lattepanda delta and alpha
+
+concerns about more advanced pc sticks  
+power draw could be higher due to cpu and integrated ethernet and displayport  
+no guarantee that s3 sleep can work  
+could result in thicker device due to bulge at end of pc stick for ethernet  
+time may be better spent developing proven designs in the lattepanda delta and alpha
+
+new pc stick usb hardware implementation  
+testing voip calls has revealed a longstanding problem with power stability  
+this has happened many times in the past  
+the dual input hub custom design has proven somewhat unreliable  
+screen flickers and resets and general usb resets and instability are a problem  
+lattepanda delta/alpha would need 2 cables tied together with switch like old design  
+pc stick would need thick cable for screen and hub tied together with switch  
+this procedure is optional with model 43  
+this procedure is necessary with model 42 and will simplify wiring by tossing a hub  
+the necessity comes down to the fact that the 5" cuts out and the 4" flickers  
+the cutout is unacceptable and the flicker merely annoying  
+in other words the dual input hub method is better for the 4" screen  
+in other words the 5" screen necessitates a dedicated switched cable
+
+wiring harness of last resort  
+for weak usb subsystems  
+this is a three way wire with hub/cable then cable then screen power cable and switch  
+this uses both screen power connections at once  
+this should not be needed
+
+-----
+
+simcity 2000 ps1  
+only 2 zoom levels but both are very zoomed in - terrible  
+no free cursor movement - only center and 4 quadrants can be focused - terrible  
+performance is good
+
+simcity 2000 snes  
+2 speed levels  
+2 zoom levels though they are reasonable  
+performance is not bad when the system doing the emulation is configured properly
+
+simcity 2000 saturn  
+3 speed levels  
+has 3 zoom levels with about same zoom out as snes  
+performance may be slower than snes
+
+simcity 2000 pc with wine  
+this is surely not necessary  
+the screen elements will be very tiny to interact with  
+there will definitely also be other troubleshooting
+
+simcity 2000 nintendo 64  
+japanese only  
+no translation available
+
+simcity 64 dd  
+the city is presented in full 3d graphics  
+unfortunately distance fog is a major problem and zoom is limited  
+mupen64plus standalone default rice video plugin has buggy blue terrain on load  
+the only plugin that will load on mupen64plus 2.5.9 is gliden64  
+the gliden64 plugin does not support the option to disable fog  
+technically if the rice or glide64 built in plugins would work they could disable fog  
+nightly builds have issue with media loader  
+mupen64-next for retroarch has no renderers with a disable fog option  
+parallel for retroarch has no working renderers with hangs before loading  
+a working nightly version or new release of standalone mupen is needed to disable fog
+
+simcity 2000 on mid specifically  
+saturn version requires at least on demand governor to run smooth  
+snes version performs at full speed on powersave governor with snes9x 2005  
+3 to 4 aspect ratio looks best with snes  
+instead of choosing aspect ratio choose custom and use 720x960 with 30 pixel y offset  
+all console versions have limited zoom out which makes them useless
+
+flawless simcity 2000 on mid  
+simcity 2000 special edition used  
+the complication and resource usage of newer games does not translate well to mid usage  
+copy win95 folder from iso and 32 bit install shield into wine drive c to install  
+set wine to windows xp and not to emulate a desktop  
+set kwin custom window not application size to fill screen  
+hold script for a lower case h gesture that allows for hold click choosing zones  
+zoom in script with a clockwise circle gesture that sends home key  
+zoom out script with a counterclockwise circle gesture that sends end key  
+laying out roads works with easystroke and the touchscreen by default  
+mass moving the map works with easystroke arrow key emulation  
+focus and bulldozer and landmark deployment work through default touch controls  
+press enter or load to bypass no cities in file chooser wine bug  
+make convenient kickoff wine simcity shortcut with terminal and launch feedback
+
+overlay response failure  
+retroarch has a delay before an action registers with the overlay  
+test without script - poor response  
+test with keyboard mouse - poor response  
+test retroarchgui change - poor response  
+test different overlays - poor response  
+test switching retroarch input driver - all have poor response or do not work  
+test easystroke registering on second touch - does not register  
+test mouse overlay response on windows - works fine - september 19 2021 build  
+test newly compiled version - poor response  
+test switching newly compiled version input driver - poor response  
+test disabling easystroke - this fixed the problem
+
+hybrid approach  
+use left first directional control only  
+on right second screen tap on any location send a button directly  
+easystroke actually can not be used because of the latency problem  
+but choosing the top or bottom of the screen could switch between a and b  
+it is unclear top/bottom sensing would have any benefit to just using the overlay  
+unfortunately this means there is no easy way to emulate more than one button this way  
+it does work reasonably well for jumping mario around however and is more portable
+
+touch overlay the hard way  
+full bash dialog controls that send variables when clicked for full low latency control  
+this would be a standalone touch controller program essentially
+
+retroarch setup  
+force retroarch resolution in kde  
+set custom 720x960 aspect ratio  
+adjust screen edges if needed  
+toggle old snes portrait overlay  
+toggle show overlay in menu  
+set overlay size and position  
+specify alsa audio driver  
+map controller buttons  
+set reverse a and b menu buttons  
+set select and start buttons for menu  
+set core updater to true in retroarch config file  
+set new core directory for retroarch  
+genesis plus gx core has good genesis performance  
+snes9x 2005 has good snes performance  
+zero 2 set to switch mode with start and y and then pairing mode with holding select  
+zero 2 is not reliable with disconnects and repairings required  
+steelseries free is reliable
+
+-----
+
+dd records  
+the concept of records is how many blocks dd has written  
+usually these blocks are 512 bytes  
+fdisk -l will show the block size on an existing drive  
+if 240000000 records have been written with 512 byte blocks then a 120 GB drive is full
+
+esata and large drives support  
+old gateway laptop does not support 1tb ssd and has no relevant bios options  
+old gateway laptop is usb 2.0 only and has no high speed bus except for mini pci  
+asus gaming laptop has esata and supports 1tb ssd with ide compatibility mode in bios  
+asus gaming laptop apparently does not support esata hotplug within the os  
+asus gaming laptop does not support scanning for newly inserted drives within the os  
+asus gaming laptop can go to bios and change drives  
+asus gaming laptop has strange double restart quirk when choosing boot drive
+
+update uuid on partition  
+partuuid or uuid can be used by grub but partuuid must be specified  
+best to just use uuid  
+watch uuids with blkid  
+boot recovery change with tune2fs -U random partitiondevice  
+update fstab with new uuid manually from recovery  
+grub can be updated with install-grub from recovery  
+also grub can be updated by using find and replace with the new uuid in grub.cfg  
+this method allowed for keeping a newer boot structure on a legacy system  
+installer boots in bios mode on the old system so grub-install wants to convert to bios  
+but just editing grub.cfg allows for keeping the drive portable to newer systems
+
+antenna availability  
+ipex also called mhf4 is in use throughout the project  
+this is the connector used on the lattepanda alpha and delta  
+this connector is also used in m.2 4g devices  
+drone fpv antennas are convenient in this application
+
+-----
+
+reasoning to replace model 43 with model 44  
+small bluetooth keyboard is not very practical  
+4" screen is harder to read and play games on  
+4" screen has possible design flaw  
+thicker design  
+taller design  
+screen flickering due to dual input hub method  
+less practical charging method  
+usb-c connector is not available for dual display
+
+4" screen design flaw  
+the issue with lines through the screen is a recoccuring problem  
+seems to have happened on model 43 but model 43 is decomissioned anyway  
+the problem could appear at random  
+the problem could also be caused by the screen sleeping for a time but still powered  
+the 5" screen is preferable anyway despite the tn panel viewing angle issues  
+working with the 4" screen does not save much space or power over the 5"  
+the ips technology in the 4" screen is apparently not mature enough in this application
+
+proposed model 44 alternate specifications  
+could use lattepanda alpha instead of delta  
+this would allow for better processor and more memory  
+would only lack software switched usb ports and m.2 4g module support versus model 45
+
+proposed model 45 specifications  
+5" screen  
+lattepanda delta 3  - delta 3 has updated design process cpu and 8gb ram  
+no switched usb ports needed - delta 3 supports software usb power control  
+custom 3s battery with regular sleeping to prevent failures and usb-c charge connector  
+m.2 4g module - delta 3 has sim card slot - this frees another usb port  
+bottom usb port freed for microphone usage  
+usb-c port freed for dual display usage  
+no extra hub for space and power savings
+
