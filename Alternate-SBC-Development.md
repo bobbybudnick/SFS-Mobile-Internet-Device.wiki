@@ -1904,6 +1904,8 @@ Focusing on x86 only
 
 -----
 
+Software
+
 bluez quirks  
 antenna position may be a red herring  
 tinfoil connected to antenna did not help  
@@ -1957,6 +1959,8 @@ performance governor not needed with --vo=xv
 default --vo=gpu has bad speed and black screen problems
 
 -----
+
+Power system
 
 sleep power evalution  
 aoxun pc stick experiment - .123a x 8.44v = 1.03 watts  
@@ -2026,6 +2030,8 @@ not exceeding 12.63v charge voltage is another key to try to avoid failures
 
 -----
 
+PC stick
+
 the thickness problem  
 previously most x86 mobile internet devices have been very thick  
 arm based designs are much easier to make thin with lesser battery requirements  
@@ -2091,6 +2097,8 @@ this uses both screen power connections at once
 this should not be needed
 
 -----
+
+Gaming
 
 simcity 2000 ps1  
 only 2 zoom levels but both are very zoomed in - terrible  
@@ -2197,6 +2205,8 @@ steelseries free is reliable
 
 -----
 
+Miscellaneous
+
 dd records  
 the concept of records is how many blocks dd has written  
 usually these blocks are 512 bytes  
@@ -2231,6 +2241,8 @@ this connector is also used in m.2 4g devices
 drone fpv antennas are convenient in this application
 
 -----
+
+Future hardware points
 
 reasoning to replace model 43 with model 44  
 small bluetooth keyboard is not very practical  
