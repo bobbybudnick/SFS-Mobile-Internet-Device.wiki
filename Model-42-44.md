@@ -14,5 +14,7 @@ USB-C connector available for dual display
 Better sleep performance  
 No stepdown inefficiency
 
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/IMG_20220620_1944124.jpg)
+
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Images-Download)
 
