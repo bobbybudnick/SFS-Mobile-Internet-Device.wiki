@@ -29,7 +29,7 @@ For native PC games ideally the touchscreen could be configured to act more as a
 
 -----
 
-### Legacy Testing with a Resistive Single Touch Screen
+### Legacy Testing with Resistive Single Touch Screen
 
 ltris tetris - uses osk for menu and gestures for game  
 LTRIS/LEFT.ltris/RIGHT.ltris  
