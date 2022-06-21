@@ -16,9 +16,11 @@ Now, become familiar with the software components and the reasons they are used.
 
 **Circle shape from left side counterclockwise** - zoom out or end
 
+**Lower case h shape from top** - expand zones or hold left temporary
+
 **X shape from bottom left** - close program or xkill
 
-**Square shape from top left down first** - right click temporary
+**Square shape from top left down first** - right temporary
 
 **Circle shape from left side clockwise(touch incorrect)** - fix
 
