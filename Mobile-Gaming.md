@@ -9,8 +9,8 @@ Knavalbattle - battleship game with one click touchscreen operation
 **Simcity 2000 Special Edition on Wine on Model 44**  
 This was the best fit for a device like the MID  
 There is just enough complexity here without being too overbearing on a small device  
-See the software review for Simcity specific gestures - [Software Review](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Software-Review)  
-See the development notes for more simcity 2000 information - [Alternate SBC Development Notes](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Alternate-SBC-Development)  
+See the software review for Simcity 2000 specific gestures - [Software Review](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Software-Review)  
+See the development notes for more Simcity 2000 information - [Alternate SBC Development Notes](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Alternate-SBC-Development)  
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/IMG_20220621_1832572.jpg)
 
 **Retroarch on Model 38**  
