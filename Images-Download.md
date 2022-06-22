@@ -7,7 +7,7 @@ Model 42/44 (Most any x86 device):
 https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/tree/R26-Revolution  
 no installer recovery ISO available  
 copy the files from the repository into /home/pi  
-run individual script operations from the setup phase 1 and 2 scripts if and as needed
+run individual script operations from the setup phase scripts if and as needed
 
 Model 38 (VIM3) (Deprecated):  
 https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/releases/tag/R23-Infinity-Image  
