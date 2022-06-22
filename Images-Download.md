@@ -3,7 +3,13 @@ SOFTWARE IMAGES
 These images are covered by the same license as the code contained in this
 repository.
 
-Model 38 (VIM3):  
+Model 42/44 (Most any x86 device):  
+https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/tree/R26-Revolution  
+no installer recovery ISO available  
+copy the files from the repository into /home/pi  
+run individual script operations from the setup phase 1 and 2 scripts if and as needed
+
+Model 38 (VIM3) (Deprecated):  
 https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/releases/tag/R23-Infinity-Image  
 https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/tree/R25-Balance  
 build hardware to model 38 specifications  
@@ -14,15 +20,9 @@ run SETUP_PHASE_1 and 2
 run main thread with usb keyboard attached for testing  
 if everything works set main thread to autostart
 
-Model 36 (Lattepanda Delta or most any x86 SBC):  
-https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/tree/R24-Balance
-
-Model 28/29/31/32 (VIM3)(Deprecated):  
+Model 28/29/31/32 (VIM3) (Deprecated):  
 https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/releases/tag/R23-Infinity-Image  
 https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/releases/tag/R23-Infinity-Code  
-
-Model 26/27 (PC Stick/5" capacitive screen) (Deprecated):  
-https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/releases/tag/R22-Infinity-Code
 
 Model 16/21/23 (Lattepanda (original)/5" capacitive screen) (Deprecated):  
 https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/releases/tag/R21-Fastlane-Image  
