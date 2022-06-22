@@ -1,4 +1,6 @@
+<!--
 ### Under Construction...
+-->
 
 <!--
 This is a comment.
@@ -37,3 +39,4 @@ When compared to a typical mobile device:
 Read on to find more information.
 
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Requirements)
+
