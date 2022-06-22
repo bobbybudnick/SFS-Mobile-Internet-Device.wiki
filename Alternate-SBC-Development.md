@@ -2185,6 +2185,7 @@ full bash dialog controls that send variables when clicked for full low latency 
 this would be a standalone touch controller program essentially
 
 retroarch setup  
+fairly new version required to position overlay  
 force retroarch resolution in kde  
 set custom 720x960 aspect ratio  
 adjust screen edges if needed  
