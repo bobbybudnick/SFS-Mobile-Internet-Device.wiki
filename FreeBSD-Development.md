@@ -58,7 +58,11 @@ newfs for format
 pkg install to install packages  
 xorg rsync screen knemo kde-workspace ark qupzilla  
 portsnap fetch to fetch latest ports tree  
-portsnap extract to extract ports tree
+portsnap extract to extract ports tree  
+headers after install - git clone --branch releng/10.3 https://git.FreeBSD.org/src.git /usr/src  
+blacklist module - rename module in /boot/kernel to anything else  
+load kernel module from folder - specify exact path with kldload  
+kldstat and kldunload are the other useful kernel module commands
 
 Freebsd 11 to 12-CURRENT  
 done with source because there is no binary way  
@@ -137,4 +141,46 @@ sudo pkg upgrade
 use networkmgr for network-manager to give ethernet icon as knemo replacement  
 pkg autoremove removes old packages  
 pkg clean removes packages for currently installed software
+
+Screen Development and Testing  
+720p readability is an issue  
+power usage while running is an issue  
+signal off power usage is an issue  
+signal off behavior is an issue  
+uncertainty about screen tuning is an issue
+
+New Device Assembly  
+barrel connector is center positive  
+it was best to mount board and screen hole to hole  
+most sturdy and leaves connector room  
+thus the only battery practical was 12v 4200mah  
+print a shell???  
+zfs with micro sd works fine  
+onboard analog audio out works fine
+
+Power Usage  
+.7a at 12v with screen on cellular device on  
+.4a at 12v with screen on cellular on device asleep  
+??? with screen backlight off cellular on device asleep  
+.8a at 12v with screen backlight off cellular on device on
+ 
+Udoo x86 Ultra Sleep  
+sleep seems to work with sudo zzz  
+onboard usb does not seem to power down  
+attached 3 port hub does power down  
+turns back on with power button with no ill effects
+
+New 7" Screen  
+does not turn off when not receiving a signal  
+it does not turn on and off like terrible 5" behavior  
+wire a power switch for screen - not ideal with 2 switches  
+make backlight switch more accessible - not ideal with 2 switches  
+see if bios can power down usb when sleeping - does not seem like it  
+use a hub for screen which goes off at sleep like 3 port - no room  
+backlight off does not require as much work/space/needs testing anyway
+ 
+Bluetooth  
+seems like a lost cause and waste of time with this os  
+hciconfig not installed and bluedevil not compatible and no bluetooth in dmesg  
+small keyboard/mouse and 2.4 ghz wireless dongle can replace microphone
 
