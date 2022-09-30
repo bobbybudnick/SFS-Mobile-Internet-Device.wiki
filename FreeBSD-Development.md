@@ -183,3 +183,32 @@ seems like a lost cause and waste of time with this os
 hciconfig not installed and bluedevil not compatible and no bluetooth in dmesg  
 small keyboard/mouse and 2.4 ghz wireless dongle can replace microphone
 
+New Screen Thoughts  
+the larger 7" screen makes business work extremely easier  
+devices with 5" screen should probably be considered obsolete  
+such is the march of time  
+if 5" devices are not carried regularly anyway they are of less value  
+the 5" screen is not ideal for gaming in addition to other negatives  
+the 5" screen is not ideal for showing off mid devices
+
+On the Lack of USB Power Switches  
+as mentioned even udoo x86 ultra cannot power down usb while asleep  
+currently the device does not employ usb power switches  
+this is not good as it means that while asleep it is not saving the most power  
+ideally need to go back to usb power switches of some kind  
+the screen does not use that much power so maybe a hub solution would work  
+with that said this device is not very portable anyway  
+also startup and shutdown is pretty fast  
+there seems like little use for sleep mode with this device  
+thus the very arduous task of making switching gear can be avoided for now
+
+The Race to the Finish Line  
+really the fight has been won for some time with these devices  
+the 5" devices are quite small and light and have reasonable battery life  
+the 7" devices promise to be more usable for work and play  
+it is just a matter of testing new toys now it seems  
+the new oled 5" screen or 5.5" screen may make both device lines redundant  
+with good clarity and power usage the new screens could make the ultimate device  
+similar to how large and clear screen smartphones have made tablets redundant  
+so far the mid screens have not been quite large or clear enough or too large
+
