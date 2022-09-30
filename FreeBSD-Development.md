@@ -82,7 +82,9 @@ crash when plugging ethernet
 Freebsd SMS Options  
 modemmanager is not available  
 gammu can be scripted  
-gnokii has frontend xgnokii
+gnokii has frontend xgnokii  
+device web interface may work in some cases  
+sms over voip will work with a proper client
 
 FreeBSD and KDE Dbus Errors  
 error: Could not start D-Bus. Can you call qdbus?  
