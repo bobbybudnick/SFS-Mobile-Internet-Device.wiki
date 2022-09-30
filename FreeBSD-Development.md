@@ -3,7 +3,7 @@ FreeBSD is a good alternative to Linux for many SBCs.
 Unfortunately, KDE does not run as of 1/15/2018.  This means development cannot continue.  See here:  
 https://forums.freebsd.org/threads/64155/
 
-FreeBSD ZFS tips  
+FreeBSD ZFS Tips  
 zfs can use whole disk and be bootable solaris-style  
 this is not as good for specialty configurations  
 but this is better for quick disk replacement  
@@ -21,29 +21,29 @@ gpart bootcode -b /boot/pmbr    -p /boot/gptzfsboot -i 1 ada0
 or  
 gpart bootcode -p /boot/gptzfsboot -i 1 ada0
 
-FreeBSD image mastering  
+FreeBSD Image Mastering  
 install ports tree  
 compile pkg  
 install kde-workspace xserver-xorg bash sudo nano
 
-FreeBSD compile natively  
+FreeBSD Compile Natively  
 compile portmaster only - do not install anything from packages  
 portmaster -K -D -b -g x11-wm/xfce4 (optional -G for no make config)
 
-FreeBSD cross compile with poudriere  
+FreeBSD Cross Compile with Poudriere  
 tutorial requires precise copy and paste so is made into a file:  
 https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/releases/download/R17-Extra/POUDRIERE  
 llvm takes 68 hours to compile on 3 ghz cpu (was using one thread)  
 webkit2-gtk3 takes 66 hours to compile on 3 ghz cpu (was using one thread)  
 xfce4 in total takes 146 hours to compile on 3ghz cpu
 
-FreeBSD ARM tips  
+FreeBSD ARM Tips  
 RaspBSD too old with ABI issues causing X not to start  
 sysctl hw.cpufreq.arm_freq=900000000 run twice for speed  
 edit /etc/ttys to turn on more virtual consoles  
 armv7 packages not available - edit pkg.conf to use armv6
 
-FreeBSD gpart tips  
+FreeBSD gpart Tips  
 gpart show  - list disk divisions  
 disk divisions will be marked with a p for partition with GPT  
 disk divisions will be marked with a s for slice with MBR  
@@ -52,7 +52,7 @@ gpart create -s GPT nameofdevice - sets up drive
 gpart add -t freebsd-zfs nameofdevice - add a zfs slice on whole drive  
 gpart add -t freebsd-ufs nameofdevice -s 32G - add a ufs slice of 32G
 
-FreeBSD general tips  
+FreeBSD General Tips  
 kern.cam.boot_delay=10000 for SSD over USB    
 newfs for format  
 pkg install to install packages  
@@ -75,19 +75,19 @@ make installkernel
 make installworld  
 reboot
 
-FreeBSD bugs  
+FreeBSD Pi Bugs  
 hdmi does not work with pi 2 version 1.2  
 crash when plugging ethernet  
 11 and 12 need boot delay to mount root with USB SSD  
 12 does not work with a USB flash drive - no boot at all  
 12 has UFS corruption on unclean boot saying UFS checksum failed
 
-Freebsd SMS options  
+Freebsd SMS Options  
 modemmanager is not available  
 gammu can be scripted  
 gnokii has frontend xgnokii
 
-FreeBSD and KDE Dbus errors  
+FreeBSD and KDE Dbus Errors  
 error: Could not start D-Bus. Can you call qdbus?  
 must start dbus once before starting kde  
 dbus can be shutdown once it creates machine-id  
@@ -127,13 +127,13 @@ Map to Guest = Bad User
         writable = yes  
 [/config]
 
-FreeBSD NFS tips  
+FreeBSD NFS Tips  
 showmount -e ipofserver  
 must mount exact path showmount says  
 linux will mount a looser path but freebsd must be exact  
 a working internet connection may be required for name server resolution
 
-Simple upgrade  
+Simple Upgrade  
 freebsd-update -r 12.1-RELEASE upgrade  
 freebsd-update install - several times  
 sudo pkg update -f  
