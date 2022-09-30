@@ -1,8 +1,5 @@
 FreeBSD is a good alternative to Linux for many SBCs.  
 
-Unfortunately, KDE does not run as of 1/15/2018.  This means development cannot continue.  See here:  
-https://forums.freebsd.org/threads/64155/
-
 FreeBSD ZFS Tips  
 zfs can use whole disk and be bootable solaris-style  
 this is not as good for specialty configurations  
@@ -155,8 +152,7 @@ barrel connector is center positive
 it was best to mount board and screen hole to hole  
 most sturdy and leaves connector room  
 thus the only battery practical was 12v 4200mah  
-print a shell???  
-zfs with micro sd works fine  
+zfs mirror with micro sd and emmc works fine  
 onboard analog audio out works fine
 
 Power Usage  
