@@ -143,11 +143,12 @@ pkg autoremove removes old packages
 pkg clean removes packages for currently installed software
 
 Screen Development and Testing  
-720p readability is an issue  
-power usage while running is an issue  
-signal off power usage is an issue  
-signal off behavior is an issue  
-uncertainty about screen tuning is an issue
+all issues with 5" screen  
+720p readability - improved with 7"  
+power usage while running - not improved with 7"  
+signal off power usage - not improved with 7"  
+signal off behavior - improved with 7"  
+uncertainty about screen tuning - improved with 7"
 
 New Device Assembly  
 barrel connector is center positive  
