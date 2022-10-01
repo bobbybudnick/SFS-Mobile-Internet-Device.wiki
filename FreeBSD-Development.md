@@ -204,13 +204,3 @@ also startup and shutdown is pretty fast
 there seems like little use for sleep mode with this device  
 thus the very arduous task of making switching gear can be avoided for now
 
-The Race to the Finish Line  
-really the fight has been won for some time with these devices  
-the 5" devices are quite small and light and have reasonable battery life  
-the 7" devices promise to be more usable for work and play  
-it is just a matter of testing new toys now it seems  
-the new oled 5" screen or 5.5" screen may make both device lines redundant  
-with good clarity and power usage the new screens could make the ultimate device  
-similar to how large and clear screen smartphones have made tablets redundant  
-so far the mid screens have not been quite large or clear enough or too large
-
