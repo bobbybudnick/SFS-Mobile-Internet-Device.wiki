@@ -163,7 +163,7 @@ Power Usage
 .2a with screen backlight off cellular on device asleep  
 .8a at 12v with screen backlight off cellular on device on  
 much more power could be saved with switches for screen and cellular  
-there may be reliability problem with going to sleep from xorg
+there may be reliability problems with going to sleep from xorg
  
 Udoo x86 Ultra Sleep  
 sleep seems to work with sudo zzz  
