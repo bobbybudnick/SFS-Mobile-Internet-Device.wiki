@@ -160,7 +160,7 @@ onboard analog audio out works fine
 Power Usage  
 .7a at 12v with screen on cellular device on  
 .4a at 12v with screen on cellular on device asleep  
-??? with screen backlight off cellular on device asleep  
+.2a with screen backlight off cellular on device asleep  
 .8a at 12v with screen backlight off cellular on device on
  
 Udoo x86 Ultra Sleep  
