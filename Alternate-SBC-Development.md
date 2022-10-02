@@ -2360,5 +2360,20 @@ has amplifier drawing 5v power also
 .2-.3a at 12v idle usb on screen asleep device asleep  
 .1-.2a at 12v idle usb off device asleep  
 seems to use about 10ma per hour when in converter power save mode  
-about as expected as pc stick does not have deep sleep
+about as expected as pc stick does not have deep sleep  
+seeing .3-.4a with web browser open now for 13.3 hours usage at 300ma
+
+changelog  
+portrait mode - specify 960x544 and hardware id  
+touch debug - specify hardware id  
+kwinrulesrc - change for lower resolution  
+edit falkon default page zoom to 67%  
+set tray icons to minumum to deal with lower resolution
+
+linphone user interface notes  
+kwin cannot resize linphone beyond a certain size for some reason  
+best to start linphone at 500x500 which is beyond the minimum  
+also best to position linphone at top only at start so finger can drag  
+finger drag does work for now but not sure if it will stay working so not ideal  
+can close linphone and reopen to have kwin reposition
 
