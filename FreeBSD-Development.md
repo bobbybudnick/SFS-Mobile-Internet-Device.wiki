@@ -158,18 +158,17 @@ zfs mirror with micro sd and emmc works fine
 onboard analog audio out works fine
 
 Power Usage  
+with udoo x86 ultra  
 .7a at 12v with screen on cellular device on  
 .4a at 12v with screen on cellular on device asleep  
 .2a with screen backlight off cellular on device asleep  
 .8a at 12v with screen backlight off cellular on device on  
-much more power could be saved with switches for screen and cellular  
-there may be reliability problems with going to sleep from xorg
- 
-Udoo x86 Ultra Sleep  
 sleep seems to work with sudo zzz  
 onboard usb does not seem to power down  
 attached 3 port hub does power down  
-turns back on with power button with no ill effects
+turns back on with power button with no ill effects  
+much more power could be saved with switches for screen and cellular  
+there may be reliability problems with going to sleep from xorg
 
 New 7" Screen  
 does not turn off when not receiving a signal  
