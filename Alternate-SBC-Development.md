@@ -2331,7 +2331,7 @@ flat battery edge makes potential for thin design second only to model zero
 model 47  
 model 42 rebuilt as ultra modern mid  
 uses pc stick with 5" oled screen and micro amplifier  
-side by side 12v battery configuration for 40 hours sleep time at 100 ma  
+side by side 12v battery configuration for 40 hours sleep time at 100ma  
 improved readability for gaming and business use  
 fits in custom bag but fails for high standby time  
 fast enough for some pc gaming
@@ -2342,7 +2342,8 @@ clear that fitting in the custom bag is a priority
 clear that a reasonable standby time is a priority  
 clear that an easy to read screen is a priority  
 clear that low power during usage is a priority  
-clear that devices thinness is a priority
+clear that devices thinness is a priority  
+interesting to contrast these priorities to the ones at top of page
 
 oled 5" screen observations  
 might be fragile so build on top of foam  
