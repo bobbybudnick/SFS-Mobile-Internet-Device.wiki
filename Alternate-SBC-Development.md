@@ -2279,3 +2279,85 @@ bottom usb port freed for microphone usage
 usb-c port freed for dual display usage  
 no extra hub for space and power savings
 
+Phase 7
+-----
+
+Bringing it all together and tying up loose ends
+
+-----
+
+Ongoing Development
+
+the race to the finish line  
+really the fight has been won for some time with these devices  
+the 5" devices are quite small and light and have reasonable battery life  
+the 7" devices promise to be more usable for work and play  
+the new oled 5" screen or 5.5" screen may make both device lines redundant  
+with good clarity and power usage the new screens could make the ultimate device  
+similar to how large and clear screen smartphones have made tablets redundant  
+so far the mid screens have not been quite large or clear enough or too large
+
+model 45  
+first freebsd mid  
+uses udoo x86 ultra version 1 with 7" improved 1280x720 screen  
+zte mf861 cellular and basic audio amplifier and no bluetooth  
+working sleep function and zfs mirror with emmc and micro sd  
+multitouch functions and touch response is good  
+no runtime scripts just web browser/email/sip phone and sms
+
+new mid ideas  
+hard to know where to go from here  
+performance and gaming is not that important  
+fitting in the custom bag pocket is important  
+very high standby time is important  
+sleep life of 5 days is considered sufficient
+
+model 46   
+economy mid  
+uses vim 3 with 5" screen  
+1 7000 mah 3s is very high 8.3 days sleep time at 35ma  
+fits in custom bag pocket for convenient transport  
+has vim 3 feature of easy sleep  
+fast enough for emulation
+
+basis for model 42 rebuild  
+model 44 is the superior design so should not be changed  
+slightly unstable with power draw of existing 5" screen  
+easy to move due to screen-battery-device design instead of screen-device-battery  
+battery is awkwardly tilted on the screen on the existing design  
+already partially disassembled and decomissioned  
+flat battery edge makes potential for thin design second only to model zero
+
+model 47  
+model 42 rebuilt as ultra modern mid  
+uses pc stick with 5" oled screen and micro amplifier  
+side by side 12v battery configuration for 40 hours sleep time at 100 ma  
+improved readability for gaming and business use  
+fits in custom bag but fails for high standby time  
+fast enough for some pc gaming
+
+conclusions for now  
+compiled from new ideas section and race to the finish line section  
+clear that fitting in the custom bag is a priority  
+clear that a reasonable standby time is a priority  
+clear that an easy to read screen is a priority  
+clear that low power during usage is a priority  
+clear that devices thinness is a priority
+
+oled 5" screen observations  
+might be fragile so build on top of foam  
+is the clearest screen ever observed here looks like 4k  
+turns off when no signal received  
+may not be picky about resolution worked on first try  
+touch works brilliantly and on first try  
+does seem to be fixed at 960x544 resolution  
+fixed resolution does not keep from scaling in software in xorg
+
+model 47 power usage  
+has amplifier drawing 5v power also  
+.4-.5a at 12v idle usb on device awake  
+.2-.3a at 12v idle usb on screen asleep device asleep  
+.1-.2a at 12v idle usb off device asleep  
+seems to use about 10ma per hour when in converter power save mode  
+about as expected as pc stick does not have deep sleep
+
