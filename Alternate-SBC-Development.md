@@ -2368,12 +2368,13 @@ portrait mode - specify 960x544 and hardware id
 touch debug - specify hardware id  
 kwinrulesrc - change for lower resolution  
 edit falkon default page zoom to 67%  
-set tray icons to minumum to deal with lower resolution
+set tray icons to minimum to deal with lower resolution
 
 linphone user interface notes  
 kwin cannot resize linphone beyond a certain size for some reason  
 best to start linphone at 500x500 which is beyond the minimum  
 also best to position linphone at top only at start so finger can drag  
 finger drag does work for now but not sure if it will stay working so not ideal  
-can close linphone and reopen to have kwin reposition
+can close linphone and reopen to have kwin reposition  
+microsip may be better if user interface size continues to be a problem
 
