@@ -141,14 +141,6 @@ use networkmgr for network-manager to give ethernet icon as knemo replacement
 pkg autoremove removes old packages  
 pkg clean removes packages for currently installed software
 
-Screen Development and Testing  
-all issues with 5" screen  
-720p readability - improved with 7"  
-power usage while running - not improved with 7"  
-signal off power usage - not improved with 7"  
-signal off behavior - improved with 7"  
-uncertainty about screen tuning - improved with 7"
-
 New Device Assembly  
 barrel connector is center positive  
 it was best to mount board and screen hole to hole  
@@ -170,19 +162,22 @@ turns back on with power button with no ill effects
 much more power could be saved with switches for screen and cellular  
 there may be reliability problems with going to sleep from xorg
 
-New 7" Screen  
-does not turn off when not receiving a signal  
+New Screen Testing  
+all issues with 5" screen  
+720p readability - improved with 7"  
+power usage while running - not improved with 7"  
+signal off power usage - not improved with 7"  
+signal off behavior - improved with 7"  
+uncertainty about screen tuning - improved with 7"
+
+New Screen Development  
+7" does not turn off when not receiving a signal  
 it does not turn on and off like terrible 5" behavior  
 wire a power switch for screen - not ideal with 2 switches  
 make backlight switch more accessible - not ideal with 2 switches  
 see if bios can power down usb when sleeping - does not seem like it  
 use a hub for screen which goes off at sleep like 3 port - no room  
 backlight off does not require as much work/space/needs testing anyway
- 
-Bluetooth  
-seems like a lost cause and waste of time with this os  
-hciconfig not installed and bluedevil not compatible and no bluetooth in dmesg  
-small keyboard/mouse and 2.4 ghz wireless dongle can replace microphone
 
 New Screen Thoughts  
 the larger 7" screen makes business work extremely easier  
@@ -191,6 +186,11 @@ such is the march of time
 if 5" devices are not carried regularly anyway they are of less value  
 the 5" screen is not ideal for gaming in addition to other negatives  
 the 5" screen is not ideal for showing off mid devices
+ 
+Bluetooth  
+seems like a lost cause and waste of time with this os  
+hciconfig not installed and bluedevil not compatible and no bluetooth in dmesg  
+small keyboard/mouse and 2.4 ghz wireless dongle can replace microphone
 
 On the Lack of USB Power Switches  
 as mentioned even udoo x86 ultra cannot power down usb while asleep  
