@@ -27,7 +27,7 @@ USB input
 capacitive screen  
 no button controls but good defaults  
 no hardware scaler  
-no amplifier but has a headphone port  
+no amplifier but has a headphone port for HDMI audio  
 no displayport/VGA input
 
 **Waveshare 4.3" 800x480 HDMI screen**  
