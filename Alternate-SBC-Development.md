@@ -2378,3 +2378,9 @@ finger drag does work for now but not sure if it will stay working so not ideal
 can close linphone and reopen to have kwin reposition  
 microsip may be better if user interface size continues to be a problem
 
+on the suitability of screens  
+5" oled is better for pc stick because of lower power draw  
+the usb power system on a pc stick is marginal  
+5" standard is better for lattepanda because of integrated amplifier  
+there is little space left for an amplifier with a lattepanda
+
