@@ -13,26 +13,31 @@ This cellular signal amplifier is essential to receiving a reliable GSM data sig
 This is a good performing, inexpensive, compact, convenient, extremely low power microphone.  By simply plugging this in and building your device such that this is on the bottom it works well for voice calls and may even have enough sensitivity for "speakerphone" use.
 
 **Waveshare 5" 800x480 HDMI screen (H)**  
+TN design  
 USB input  
 capacitive screen  
-button controls with brightness and on/off  
-hardware scaling  
-speaker amplifier/headphone port for HDMI audio  
-PWM backlight control - not used  
+on screen button controls with brightness and on/off  
+hardware scaler  
+amplifier/headphone port for HDMI audio  
 displayport/VGA input - not used
 
 **Waveshare 5" 960x544 HDMI screen**  
+OLED design  
 USB input  
 capacitive screen  
 no button controls but good defaults  
 no hardware scaler  
-no amplifier but has a headphone port
+no amplifier but has a headphone port  
+no displayport/VGA input
 
 **Waveshare 4.3" 800x480 HDMI screen**  
 IPS design  
-on screen controls  
-amplifier  
-capacitive
+USB input  
+capacitive screen  
+on screen button controls with brightness and on/off  
+hardware scaler  
+speaker amplifier/headphone port for HDMI audio  
+displayport/VGA input - not used
 
 **Philmore (18AWG) DC Extension Cable Cord**  
 this can be chopped up to be used in 2 ways  
