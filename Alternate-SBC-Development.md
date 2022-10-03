@@ -2384,3 +2384,10 @@ the usb power system on a pc stick is marginal
 5" standard is better for lattepanda because of integrated amplifier  
 there is little space left for an amplifier with a lattepanda
 
+early charger shutdown  
+charger can wrongly detect that charge has finished when device is sleeping  
+this does not happen with a dedicated power supply because they charge always  
+the charger is needed here because of the balanced battery  
+best to keep usb switch turned on while sleeping on charger  
+this always gives the charger a load to work off of so does not stop charging
+
