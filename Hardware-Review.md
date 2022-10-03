@@ -21,7 +21,7 @@ speaker amplifier/headphone port for HDMI audio
 PWM backlight control - not used  
 displayport/VGA input - not used
 
-**Waveshare 5" 966x544 HDMI screen**  
+**Waveshare 5" 960x544 HDMI screen**  
 USB input  
 capacitive screen  
 no button controls but good defaults  
