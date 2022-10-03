@@ -16,10 +16,17 @@ This is a good performing, inexpensive, compact, convenient, extremely low power
 USB input  
 capacitive screen  
 button controls with brightness and on/off  
-hardware scaling - not used  
-speaker amplifier/headphone port for HDMI audio - not used  
+hardware scaling  
+speaker amplifier/headphone port for HDMI audio  
 PWM backlight control - not used  
 displayport/VGA input - not used
+
+**Waveshare 5" 966x544 HDMI screen**  
+USB input  
+capacitive screen  
+no button controls but good defaults  
+no hardware scaler  
+no amplifier but has a headphone port
 
 **Waveshare 4.3" 800x480 HDMI screen**  
 IPS design  
