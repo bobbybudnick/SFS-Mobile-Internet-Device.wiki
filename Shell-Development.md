@@ -72,7 +72,7 @@ Various problems
 remember when in doubt slow it down!
 
 # Model 16 Changelog  
-original design  
+original  
 /////  
 add notches  
 /////  
@@ -111,4 +111,10 @@ reduce side hole length by 20mm and reduce height by 5mm
 /////  
 increase side hole length by 19mm  
 increase top hole height by 10mm  
+
+# Model 48 Changelog  
+based on shell 12  
+a few mm less wide to fit in bag better - 105.42 to 102  
+a few mm taller to better accomodate mid - 39.28 to 42  
+hole for usb-c connector - 15 x 15 and 15mm high on right slant inside
 
