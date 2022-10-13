@@ -2286,7 +2286,7 @@ Bringing it all together and tying up loose ends
 
 -----
 
-Ongoing Development
+Miscellaneous Developments
 
 the race to the finish line  
 really the fight has been won for some time with these devices  
@@ -2390,4 +2390,93 @@ this does not happen with a dedicated power supply because they charge always
 the charger is needed here because of the balanced battery  
 best to keep usb switch turned on while sleeping on charger  
 this always gives the charger a load to work off of so does not stop charging
+
+-----
+
+Ongoing with x86 Linux
+
+delta 3 observations  
+no lights turn on by default when first plugged in  
+auto power on feature disabled by default  
+usb cutoff during sleep appears to be enabled by default
+
+proposed camera solution  
+front and rear cameras can be added  
+logitech c270 stripped and taped to each other on top or bottom  
+microphone on one camera can be used  
+room for 2 usb cameras and 1 screen with delta 3 with integrated cellular
+
+sensor situation  
+lattepanda delta 3 can monitor voltage in bios  
+unknown if 12v is regulated or not  
+lm-sensors does not detect voltages
+
+hibernation  
+create swap file with dd  
+format swap with mkswap  
+find swap file offset with filefrag -v nameofswap  
+edit fstab with file name of swap file  
+edit /etc/default/grub with partition swap file is on and swap file offset  
+edit initramfs with partition swap file is on and swap file offset
+
+new kernel  
+kernel 5.18 was needed to support delta 3  
+this was needed to allow xorg to start  
+error was a lack of /dev/dri/card0
+
+display manager failure  
+not going to be using a display manager anymore  
+all references to lightdm and sddm should be deleted  
+remove lightdm and sddm from tree  
+remove lightdm and sddm from kde 64 applications  
+install xinit  
+inittab needs to be edited on vterm section  
+1:2345:respawn:/sbin/getty --autologin pi --noclear 38400 tty1  
+bashrc needs to be edited at very end but not xsessionrc or xinitrc  
+echo "Starting Xorg in 5 seconds"  
+sleep 5  
+startx  
+never again with the display managers because they always fail
+
+m.2 cellular troubleshooting  
+no connection  
+signal is always 0  
+sim is good and shows phone number  
+mmcli -m 0 for status  
+initially not sure if it is an antenna or cellular device problem  
+turns out that device is not north american band capable  
+device replaced  
+other 2 devices are a nightmare  
+power usage/space/sleep ability are not much of an advantage anyway
+
+model 48  
+new design with focus on usability  
+uses lattepanda 3 with 5" standard screen  
+custom 3s battery with unlimited hibernation time  
+improved readability for gaming and business use  
+fits in custom bag and usb ports turn off hibernating  
+fast enough for almost all pc gaming
+
+model 48 customizations from beginning  
+remove gir app indicator from kde 64 applications  
+switch iceweasel for firefox-esr for kde 64 applications  
+remove those default icons from bar  
+turn off screen locking  
+turn off screen blanking  
+remove pulse audio  
+remove kscreen  
+set to start a new session at login  
+customize kickoff icons  
+recompile easystroke due to new libboost serialization version  
+copy easystroke configuration  
+copy portrait mode and 2 touch scripts  
+remove retroarch helper utility reference from portrait mode  
+update portrait mode for compatibility with all current devices  
+edit xinitrc to start portrait mode because not starting with bashrc  
+edit xinitrc to run startplasma-x11 because does not run with blank xinitrc  
+setup qt keyboard in /etc/environment with QT_IM_MODULE=qtvirtualkeyboard  
+copy gesture action scripts  
+install 2 bluetooth firmware files  
+add quicklaunch on panel for on screen keyboard script with keyboard icon  
+move hunspell en_US.dic to disable qtvirtualkeyboard suggestions
 
