@@ -2458,6 +2458,7 @@ fits in custom bag and usb ports turn off hibernating
 fast enough for almost all pc gaming
 
 model 48 customizations from beginning  
+edit bashrc for auto login and startx  
 remove gir app indicator from kde 64 applications  
 switch iceweasel for firefox-esr for kde 64 applications  
 remove those default icons from bar  
@@ -2479,4 +2480,41 @@ copy gesture action scripts
 install 2 bluetooth firmware files  
 add quicklaunch on panel for on screen keyboard script with keyboard icon  
 move hunspell en_US.dic to disable qtvirtualkeyboard suggestions
+
+model 48 power usage figures  
+all tests with eup mode turned on  
+convenient hibernation - .050a at 12v main power switch on  
+after power on to bios and power off now seeing .030a  
+transport hibernation - .000a at 12v main power switch off  
+.290a at 12v idle with screen on cellular on  
+.225a at 12v idle with screen switched off with button cellular on  
+after a few hours now seeing .450a  
+because battery gets a bit run down when system is under load and voltage drops  
+the reduced voltage with the same power means current must rise  
+thus current is closer to 500ma when battery is very low  
+this is one of the reasons that the device default state should now be hibernate  
+this means the battery is really only fully charged when shutdown or hibernating
+
+claws mail setup  
+email login must be full email  
+ssl and not starttls is ok  
+rebuild folder tree if there is a login problem
+
+model 48 software paradigm  
+can be used without main thread  
+just run email/phone/dhclient  
+the kde network monitor can be used to show network connection
+
+linphone login nightmare  
+sip with colon at beginning of user name cannot be removed  
+this allows for the button to add the account to become ungrayed
+
+linphone ui issues  
+since version 4 kwin cannot force size  
+set size to 100x100 to get minimum possible size  
+set position to -120x0 to allow call end button to appear on right of call window  
+contacts and previous calls can just be manipulated on the left  
+call by tapping a previous call or contact and pressing call  
+call by typing in the top bar and pressing call  
+minimize by pressing the linphone button in the tray
 
