@@ -2501,7 +2501,10 @@ bashrc
 sudoers  
 kwinrulesrc  
 portrait mode  
-2 bluetooth firmware files
+2 bluetooth firmware files  
+signal icon script   
+battery icon script  
+notification icon script
 
 model 48 software paradigm  
 can be used without main thread  
