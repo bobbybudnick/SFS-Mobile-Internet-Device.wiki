@@ -2470,7 +2470,7 @@ set to start a new session at login
 customize kickoff icons  
 recompile easystroke due to new libboost serialization version  
 copy easystroke configuration  
-copy portrait mode and 2 touch scripts  
+copy portrait mode and 2 essential touch scripts  
 remove retroarch helper utility reference from portrait mode  
 update portrait mode for compatibility with all current devices  
 edit xinitrc to start portrait mode because not starting with bashrc  
@@ -2479,7 +2479,36 @@ setup qt keyboard in /etc/environment with QT_IM_MODULE=qtvirtualkeyboard
 copy gesture action scripts  
 install 2 bluetooth firmware files  
 add quicklaunch on panel for on screen keyboard script with keyboard icon  
-move hunspell en_US.dic to disable qtvirtualkeyboard suggestions
+move hunspell en_US.dic to disable qtvirtualkeyboard suggestions  
+copy signal icon python script  
+copy battery icon python script  
+copy notification icon python script  
+copy signal readout variable file  
+copy zoom in gesture script  
+copy zoom out gesture script  
+copy sudoers for user dhcp permission  
+copy rc.local for power management  
+copy notification/signal/battery icons  
+setup kwinrulesrc for linphone  
+rebuild main thread
+
+model 48 changed files  
+main thread kde to main thread kde mini  
+rc.local  
+xinitrc  
+bashrc  
+sudoers  
+kwinrulesrc  
+portrait mode  
+2 bluetooth firmware files
+
+model 48 software paradigm  
+can be used without main thread  
+just run email/phone/dhclient  
+the kde network monitor can be used to show network connection  
+this would be the level 1 config  
+level 2 config would be current with mini main thread  
+level 3 config would be integrated control with 313/340 with full main thread
 
 model 48 power usage figures  
 all tests with eup mode turned on  
@@ -2499,11 +2528,6 @@ claws mail setup
 email login must be full email  
 ssl and not starttls is ok  
 rebuild folder tree if there is a login problem
-
-model 48 software paradigm  
-can be used without main thread  
-just run email/phone/dhclient  
-the kde network monitor can be used to show network connection
 
 linphone login nightmare  
 sip with colon at beginning of user name cannot be removed  
