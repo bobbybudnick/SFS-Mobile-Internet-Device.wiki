@@ -2490,7 +2490,8 @@ copy sudoers for user dhcp permission
 copy rc.local for power management  
 copy notification/signal/battery icons  
 setup kwinrulesrc for linphone  
-rebuild main thread
+rebuild main thread  
+3 python tray icon scripts edited for ayatanaappindicator
 
 model 48 changed files  
 main thread kde to main thread kde mini  
