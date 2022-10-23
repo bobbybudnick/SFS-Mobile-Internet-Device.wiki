@@ -2563,7 +2563,7 @@ now kwallet does not need manual configuration to disable
 just turn falkon passwords to plaintext in falkon options
 
 voltage monitoring  
-lattepanda delta 3 can view system voltages in bios  
+delta 3 can view system voltages in bios  
 lm-sensors on linux does not see any voltage sensors  
 openhardwaremonitor on windows does not see any voltage sensors
 
