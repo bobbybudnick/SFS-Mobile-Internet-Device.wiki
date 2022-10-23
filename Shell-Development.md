@@ -119,5 +119,11 @@ increase top hole height by 10mm
 based on shell 12  
 a few mm less wide to fit in bag better - 105.42 to 102  
 a few mm taller to better accomodate mid - 39.28 to 42  
-hole for usb-c connector - 15 x 15 and 15mm high on right slant inside
+hole for usb-c connector - 15 x 15 and 15mm high on right slant inside  
+hole for power switch
+
+# Model 48 to do  
+increase size of usb-c hole  
+trim left side top so screen is visible  
+add provision for charging depending on position
 
