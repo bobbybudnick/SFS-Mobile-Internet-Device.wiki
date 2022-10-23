@@ -8,7 +8,7 @@
 [Images Download](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Images-Download)  
 [Assembly Howto](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Assembly-Howto)  
 [FAQ](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/F.A.Q.)  
-[Modular Camera](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Modular-Camera)  
+[Travel Accessories](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Travel-Accessories)  
 [Shell Development](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Shell-Development)  
 [FreeBSD Development](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/FreeBSD-Development)  
 [Alternate SBC Development](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Alternate-SBC-Development)  
