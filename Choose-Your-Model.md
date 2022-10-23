@@ -410,5 +410,6 @@ No USB switch needed but system power switch installed
 Bottom USB port freed for microphone usage  
 USB-C port freed for dual display usage  
 No extra hub for space and power savings  
-Thickness - about ???
+Thickness - about ???  
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-48)
 
