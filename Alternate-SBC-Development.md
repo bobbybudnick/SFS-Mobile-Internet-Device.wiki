@@ -2546,3 +2546,24 @@ call by tapping a previous call or contact and pressing call
 call by typing in the top bar and pressing call  
 minimize by pressing the linphone button in the tray
 
+after the honeymoon  
+delta 3 has less advantages than thought  
+m.2 cellular turned out poorly  
+usb poweroff was not available during sleep  
+power usage and heat is substantial with 30 or 50ma used even in hibernation  
+an original delta with system power switch would be fine  
+this device could hibernate then the system switch is powered off  
+with system power switch/hibernation the new and old device would be zero power  
+so new and old mid still require doing a thing in software and then using a switch  
+as far as this project goes delta 3 is just larger and not much better  
+could be better when docked and attempting to get full cpu and gpu speed out of it  
+
+end of the kwallet bad dream  
+now kwallet does not need manual configuration to disable  
+just turn falkon passwords to plaintext in falkon options
+
+voltage monitoring  
+lattepanda delta 3 can view system voltages in bios  
+lm-sensors on linux does not see any voltage sensors  
+openhardwaremonitor on windows does not see any voltage sensors
+
