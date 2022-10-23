@@ -382,12 +382,12 @@ Thickness - about 1.3"
 # Model 45
 (unsupported)  
 developmental FreeBSD cellular tablet model with Udoo x86 Ultra version 1  
-Thickness - about ???
+Thickness - about 1.7"
 
 # Model 46
 (unsupported)  
 developmental high standby battery life model with VIM 3  
-Thickness - about ???
+Thickness - about 2.7"
 
 # Model 47
 (unsupported)  
@@ -397,7 +397,7 @@ Aoxun z8350 PC stick with 8GB RAM and Bluetooth
 Custom 2s battery with step down and USB-C charge connector  
 Cellular connected as usual  
 Custom USB harness with dedicated screen cable and hub tied together with switch  
-Thickness - about ???
+Thickness - about 2"
 
 # Model 48
 (Supported)  
@@ -410,6 +410,6 @@ No USB switch needed but system power switch installed
 Bottom USB port freed for microphone usage  
 USB-C port freed for dual display usage  
 No extra hub for space and power savings  
-Thickness - about ???  
+Thickness - about 1.7"  
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-48)
 
