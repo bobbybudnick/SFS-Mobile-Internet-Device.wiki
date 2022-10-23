@@ -222,7 +222,7 @@ plagued by low battery voltage bugs and no power savings
 harvested
 
 # Model 28  
-(no remaining example/supported)  
+(no remaining example/unsupported)  
 VIM3/4.3" screen  
 1 horizontally oriented squareish battery  
 340 cellular device on back  
@@ -233,7 +233,7 @@ harvested
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-28-29-31-32)
 
 # Model 29
-(no remaining example/supported)  
+(no remaining example/unsupported)  
 VIM3/4.3" screen  
 1 vertically oriented 12v large blue lithium ion battery  
 340 cellular device on front on top of VIM3  
@@ -244,7 +244,7 @@ harvested
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-28-29-31-32)
 
 # Model 30
-(no remaining example/supported)  
+(no remaining example/unsupported)  
 VIM3/5" screen  
 1 vertically oriented 12v large blue lithium ion battery between device and screen  
 new cellular device on side  
@@ -254,7 +254,7 @@ short battery life
 harvested
 
 # Model 31
-(no remaining example/supported)  
+(no remaining example/unsupported)  
 VIM3/5" screen  
 1 vertically oriented gargantuan 12v lead acid battery  
 new cellular device on side  
@@ -265,7 +265,7 @@ harvested
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-28-29-31-32)
 
 # Model 32
-(no remaining example/supported)  
+(no remaining example/unsupported)  
 VIM3/5" screen  
 1 vertically oriented 12v small blue lithium ion battery between device and screen  
 340 cellular device on back  
@@ -378,4 +378,37 @@ USB-C port freed for dual display usage
 No extra hub for space and power savings  
 Thickness - about 1.3"  
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-42-44)
+
+# Model 45
+(unsupported)  
+developmental FreeBSD cellular tablet model with Udoo x86 Ultra version 1  
+Thickness - about ???
+
+# Model 46
+(unsupported)  
+developmental high standby battery life model with VIM 3  
+Thickness - about ???
+
+# Model 47
+(unsupported)  
+An improved Model 42  
+Aoxun z8350 PC stick with 8GB RAM and Bluetooth  
+5" OLED screen with 5v micro external audio amplifier  
+Custom 2s battery with step down and USB-C charge connector  
+Cellular connected as usual  
+Custom USB harness with dedicated screen cable and hub tied together with switch  
+Thickness - about ???
+
+# Model 48
+(Supported)  
+An improved Model 44  
+Lattepanda Delta 3  
+5" screen with audio  
+Custom 3s battery with USB-C charge connector  
+Cellular connected as usual  
+No USB switch needed but system power switch installed  
+Bottom USB port freed for microphone usage  
+USB-C port freed for dual display usage  
+No extra hub for space and power savings  
+Thickness - about ???
 
