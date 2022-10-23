@@ -2462,6 +2462,7 @@ edit bashrc for auto login and startx
 remove gir app indicator from kde 64 applications  
 switch iceweasel for firefox-esr for kde 64 applications  
 remove those default icons from bar  
+set windows controls to the largest size  
 turn off screen locking  
 turn off screen blanking  
 remove pulse audio  
