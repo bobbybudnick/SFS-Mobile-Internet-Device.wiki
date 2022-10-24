@@ -14,7 +14,7 @@ USB-C connector available for dual display
 Better sleep performance  
 No stepdown inefficiency
 
-**Revolution x86 - models 42 and 44 pictured:**
+**Revolution x86 - models 42 and 44 pictured**
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/IMG_20220621_1836071.jpg)
 
 **Model 42 rear on left and Model 44 rear on right**
