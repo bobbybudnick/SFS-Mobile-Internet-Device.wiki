@@ -23,7 +23,7 @@ usb 2 type a hub/usb-c hub with hdmi
 zero 2 controller/steelseries controller  
 2.4 ghz keyboard gamepad/bluetooth keyboard
 
-**Modular Camera**
+## **Modular Camera**
 
 Integrating a camera directly to a built device is failure prone.  The camera is one of the more electrically and physically frail devices and it when it fails it often means heavy device maintenance.  Adding more than one camera to a device is even more precarious.  There is also a subset of people who don't want a device with a camera at all or want more flexibility.  This is where the modular camera comes in: a tiny USB camera board with the USB cable shortened and fixed directly to the board for convenience.
 
