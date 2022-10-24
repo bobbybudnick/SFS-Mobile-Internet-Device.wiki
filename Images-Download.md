@@ -3,8 +3,8 @@ SOFTWARE IMAGES
 These images are covered by the same license as the code contained in this
 repository.
 
-Model 42/44 (Most any x86 device):  
-https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/tree/R26-Revolution  
+Model 48 (most any x86 device/all models of Lattepanda supported more or less):  
+https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/tree/R27-X86  
 no installer recovery ISO available  
 copy the files from the repository into /home/pi  
 run individual script operations from the setup phase scripts if and as needed
