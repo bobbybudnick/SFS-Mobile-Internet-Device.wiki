@@ -1,5 +1,14 @@
 **Bags**
 
+**Model 48 with travel accessories**  
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/IMG_20221023_1343329.jpg)
+
+**Model 48 packed in long distance travel bag**  
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/IMG_20221023_1352232.jpg)
+
+**Model 48 in accessory bag for main bag**  
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/IMG_20221023_1340297.jpg)
+
 Tips:  
 Foam can be double side taped to the inside of the bag to provide a tight fit for the device.  
 Bags pictured are an Under Armor lunch box and Livans tactical pouch.
