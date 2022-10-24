@@ -2556,8 +2556,7 @@ an original delta with system power switch would be fine
 this device could hibernate then the system switch is powered off  
 with system power switch/hibernation the new and old device would be zero power  
 so new and old mid still require doing a thing in software and then using a switch  
-as far as this project goes delta 3 is just larger and not much better  
-could be better when docked and attempting to get full cpu and gpu speed out of it  
+does have better cpu/more ram/more emmc storage
 
 end of the kwallet bad dream  
 now kwallet does not need manual configuration to disable  
