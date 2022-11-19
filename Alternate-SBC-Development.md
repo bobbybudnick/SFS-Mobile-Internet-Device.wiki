@@ -2414,7 +2414,7 @@ lm-sensors does not detect voltages
 hibernation  
 create swap - dd if=/dev/zero of=/swapfile bs=1M count=512  
 format swap with mkswap  
-find swap file offset with filefrag -v nameofswap  
+find offset with filefrag -v nameofswap and look for first physical offset  
 edit fstab with file name of swap file  
 edit /etc/default/grub with partition swap file is on and swap file offset  
 edit initramfs with partition swap file is on and swap file offset
