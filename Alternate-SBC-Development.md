@@ -2412,7 +2412,7 @@ unknown if 12v is regulated or not
 lm-sensors does not detect voltages
 
 hibernation  
-create swap file with dd  
+create swap - dd if=/dev/zero of=/swapfile bs=1M count=512  
 format swap with mkswap  
 find swap file offset with filefrag -v nameofswap  
 edit fstab with file name of swap file  
