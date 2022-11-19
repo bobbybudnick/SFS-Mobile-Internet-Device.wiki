@@ -1,5 +1,8 @@
 ## **SFS Docking Station**
 
+**Model 44 with SFS Docking Station**  
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/IMG_20221119_1745131.jpg)
+
 Power banks with Lattepanda Delta/Delta3  
 Mycharge adventure h20 turbo 10000 mah did not work  
 Mycharge hub turbo 10000 mah did not work  
