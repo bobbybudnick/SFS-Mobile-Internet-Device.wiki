@@ -1,9 +1,9 @@
 ## **SFS Docking Station**
 
 Power banks with Lattepanda Delta/Delta3  
-mycharge adventure h20 turbo 10000 mah did not work  
-mycharge hub turbo 10000 mah did not work  
-anker 733 10k is more interesting  
+Mycharge adventure h20 turbo 10000 mah did not work  
+Mycharge hub turbo 10000 mah did not work  
+Anker 733 10k is more interesting  
 it does work with both usb-c ports  
 it charges with usb-c and wall power  
 but with basic 5v usb-c charging it does not provide passthrough  
@@ -12,15 +12,15 @@ has the usual power interruptions when plugging and unplugging
 but now at least it can be setup remotely and run until power fails
 
 USB-C power delivery with Lattepanda  
-anker 60w hub does work normally with lattepanda without power delivery feature  
-anker 60w hub does power type a ports without being connected to Lattepanda  
-anker 60w hub does not power lattepanda from powerbank even with second cable  
-anker 60w hub does flash power light momentarily with lattepanda power supply  
+Anker 60w hub does work normally with Lattepanda without power delivery feature  
+Anker 60w hub does power type a ports without being connected to Lattepanda  
+Anker 60w hub does not power Lattepanda from powerbank even with second cable  
+Anker 60w hub does flash power light momentarily with Lattepanda power supply  
 plugging in the hub first or the power first makes no difference  
 does seem like it is not getting enough power  
 thus 60w hubs may not be the best choice  
-belkin 4in1 100w works with lattepanda with lattepanda power supply  
-belkin 4in1 100w works with lattepanda with powerbank
+Belkin 4in1 100w works with Lattepanda with Lattepanda power supply  
+Belkin 4in1 100w works with Lattepanda with powerbank
 
 Early charger shutdown  
 repurposing chargers to be full time power supplies comes with problems  
