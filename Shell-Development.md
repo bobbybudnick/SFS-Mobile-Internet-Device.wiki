@@ -122,8 +122,8 @@ a few mm taller to better accomodate mid - 39.28 to 42
 hole for usb-c connector - 15 x 15 and 15mm high on right slant inside  
 hole for power switch
 
-# Model 48 To Do  
+# Model 48 Changelog 2  
+add ventilation grid on both sides of shell  
 increase size of usb-c hole  
-trim left side top so screen is visible  
-add provision for charging depending on position
+trim left side top so screen is visible
 
