@@ -27,7 +27,7 @@ spool naturally becomes more difficult to unspool when low on filament
 some clunking may be acceptable for higher speeds  
 speed can be set on printer proportional to how much is left on spool
 
-Cutting a hole with tinkercad  
+Cutting a hole with Tinkercad  
 this does not function because a hole can not be cut  
 the failure mode is the cutting piece does not disappear after grouping  
 the hole must be turned to solid then grouped with cutter then turned to hole
