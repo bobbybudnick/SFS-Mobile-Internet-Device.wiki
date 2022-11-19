@@ -57,7 +57,7 @@ blacklist module - rename module in /boot/kernel to anything else
 load kernel module from folder - specify exact path with kldload  
 kldstat and kldunload are the other useful kernel module commands
 
-Freebsd 11 to 12-CURRENT  
+FreeBSD 11 to 12-CURRENT  
 done with source because there is no binary way  
 svnlite co https://svn.freebsd.org/base/head  
 cd head  
@@ -68,7 +68,7 @@ make installkernel
 make installworld  
 reboot
 
-Freebsd SMS Options  
+FreeBSD SMS Options  
 modemmanager is not available  
 gammu can be scripted  
 gnokii has frontend xgnokii  
@@ -83,7 +83,7 @@ dbus can be shutdown once it creates machine-id
 /var/db/dbus/machine-id  
 /var/lib/dbus/machine-id
 
-Freebsd 10 with Samba  
+FreeBSD 10 with Samba  
 cannot install Samba with packages because it deletes many others  
 Version 4.7 in ports has build errors  
 Version 4.4 builds but will not install, with this error:  
@@ -169,7 +169,7 @@ Log out glitches mouse/KDE hyper slow/screen flicker worse/USB drive access erro
 Disable baloo in /usr/local/etc/xdg/autostart  
 This was only a workaround and the real problem was low Lattepanda 5v voltage
 
-Freebsd CPU speed unpredictability  
+FreeBSD CPU speed unpredictability  
 CPU speed jumps around even when set to 480 mhz with sysctl dev.cpu.0.freq  
 Disable powerd from starting in rc.conf
 
