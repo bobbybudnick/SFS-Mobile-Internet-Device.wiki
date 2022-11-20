@@ -2416,12 +2416,13 @@ create swap - dd if=/dev/zero of=/swapfile bs=1M count=512
 format swap with mkswap  
 find offset with filefrag -v nameofswap and look for first physical offset no dots  
 edit fstab with swap file name like /home/pi/SWAP none swap defaults 0 0  
-find uuid of swap with sudo blkid SWAP  
+find uuid of partition that swap is on with blkid  
 edit initramfs resume with RESUME=UUID=UUIDNUMBER with no quotes  
 edit initramfs resume with resume_offset=OFFSETNUMBER behind UUID with no quotes  
 edit /etc/default/grub GRUB_CMDLINE_LINUX with resume=UUID=UUIDNUMBER with no quotes  
 edit /etc/default/grub GRUB_CMDLINE_LINUX with resume_offset=OFFSETNUMBER behind UUID with no quotes  
-first resume is capital in initramfs and lower case in grub
+first resume is capital in initramfs and lower case in grub  
+uuid must be partition that contains swap not uuid of swap itself
 
 new kernel  
 kernel 5.18 was needed to support delta 3  
