@@ -3,7 +3,7 @@
 This page tracks development of the shell, or first layer plastic case around the device.  This page mainly covers making a shell with a 3d printer but if you are good with a dremel tool there is nothing stopping you from modifying an existing project box.  If you would like a shell printed or modifications to a shell please create an issue.
 
 Model 48 Shell:  
-https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/Shell-14-1.stl
+https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/Shell-14-2.stl
 
 # General
 
@@ -130,5 +130,8 @@ hole for power switch
 # Model 48 Changelog 2  
 add ventilation grid on both sides of shell  
 increase size of usb-c hole  
-trim left side top so screen is visible
+trim left side top so screen is visible  
+TODO - vastly increase USB-C connector hole  
+model 44 - too wide for some reason  
+model 44 - charge connector is along right side instead
 
