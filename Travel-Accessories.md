@@ -31,6 +31,11 @@ one of them is the expected end of charge while the device is still running
 one way to deal with this is to reduce charge current  
 the device will charge slower and be less likely to trip a shutdown threshold
 
+Doing away with USB switch  
+can be confused with main power switch especially with dock with bad results  
+not needed to run on battery that is charging all the time with the dock  
+hibernation is used instead of sleep and main power switch will handle everything
+
 ## **Bags**
 
 **Model 48 with travel accessories**  
