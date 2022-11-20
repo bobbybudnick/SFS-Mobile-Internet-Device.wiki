@@ -2421,6 +2421,8 @@ edit initramfs resume with RESUME=UUID=UUIDNUMBER with no quotes
 edit initramfs resume with resume_offset=OFFSETNUMBER behind UUID with no quotes  
 edit /etc/default/grub GRUB_CMDLINE_LINUX with resume=UUID=UUIDNUMBER with no quotes  
 edit /etc/default/grub GRUB_CMDLINE_LINUX with resume_offset=OFFSETNUMBER behind UUID with no quotes  
+update grub with sudo update-grub  
+update initramfs with sudo update-initramfs -u  
 first resume is capital in initramfs and lower case in grub  
 uuid must be partition that contains swap not uuid of swap itself
 
