@@ -2414,10 +2414,14 @@ lm-sensors does not detect voltages
 hibernation  
 create swap - dd if=/dev/zero of=/swapfile bs=1M count=512  
 format swap with mkswap  
-find offset with filefrag -v nameofswap and look for first physical offset  
-edit fstab with file name of swap file  
-edit /etc/default/grub with partition swap file is on and swap file offset  
-edit initramfs with partition swap file is on and swap file offset
+find offset with filefrag -v nameofswap and look for first physical offset no dots  
+edit fstab with swap file name like /home/pi/SWAP none swap defaults 0 0  
+find uuid of swap with sudo blkid SWAP  
+edit initramfs resume with RESUME=UUID=UUIDNUMBER with no quotes  
+edit initramfs resume with resume_offset=OFFSETNUMBER behind UUID with no quotes  
+edit /etc/default/grub GRUB_CMDLINE_LINUX with resume=UUID=UUIDNUMBER with no quotes  
+edit /etc/default/grub GRUB_CMDLINE_LINUX with resume_offset=OFFSETNUMBER behind UUID with no quotes  
+first resume is capital in initramfs and lower case in grub
 
 new kernel  
 kernel 5.18 was needed to support delta 3  
