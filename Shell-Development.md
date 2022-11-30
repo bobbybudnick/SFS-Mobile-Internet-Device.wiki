@@ -70,7 +70,7 @@ Erratic touchscreen
 check connection of ribbon cable to display board
 
 Continued print failures with new filament  
-the new filament is advertised to be tougher than regular PLA  
+the new filament is advertised to be tougher than regular pla  
 this filament seems to clunk the extruder more  
 was some dirt in extruder but expected with all the clunking  
 a melted ball of material was preventing extraction this time  
