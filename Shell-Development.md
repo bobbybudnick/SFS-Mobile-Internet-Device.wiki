@@ -3,10 +3,10 @@
 This page tracks development of the shell, or first layer plastic case around the device.  This page mainly covers making a shell with a 3d printer but if you are good with a dremel tool there is nothing stopping you from modifying an existing project box.  If you would like a shell printed or modifications to a shell please create an issue.
 
 Model 48 Shell:  
-???
+https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/Shell-15-1.stl
 
 Model 44 Shell:  
-???
+https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/Shell-14-4.stl
 
 # General
 
