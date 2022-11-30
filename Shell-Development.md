@@ -8,24 +8,22 @@ https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/Shell-14-
 # General
 
 New shell and printer  
-Instone 3D Inventer Pro
+Instone 3D Inventor Pro
 
-Settings to start with  
-currently using 20% fill/rectilinear supports/10mm exterior brim
+Slic3r settings to start with  
+currently using 10% fill  
+rectilinear supports for easier removal  
+10mm exterior brim to keep print flat to bed  
+rotate prints 90 degrees for device shells
 
-Slic3r tips  
-rotate 90 degrees for device shells  
-change support to rectilinear for easier removal
+Slic3r crash  
+slic3r crashes when setting custom temperature and closing filament window  
+just keep the filament window open before exporting
 
 Finishing tips  
 carefully slide the device into the shell  
 colored tape can be used to match the filament color and fill in gaps  
 for better cellular performance/cooling the bottom can be left untaped
-
-Spool notes  
-spool naturally becomes more difficult to unspool when low on filament  
-some clunking may be acceptable for higher speeds  
-speed can be set on printer proportional to how much is left on spool
 
 Cutting a hole with Tinkercad  
 this does not function because a hole can not be cut  
@@ -41,7 +39,9 @@ adjust speed - 35% fixes problem - make speed proportional to spool remaining
 change nozzle - not tried  
 z-axis calibration - should only be for first layer problems  
 some clunking may be acceptable for higher speeds  
-separation starts with supports so speed can be adjusted to only print weak supports
+if spool pulls from bottom it will tend to move toward user  
+if spool pulls from top it will tend to move away from user 
+making sure the holder is spooling the filament correctly is important
 
 Prints balling up at print head  
 clean nozzle and bed with alcohol - did not work  
@@ -66,15 +66,35 @@ replace kapton tape if needed
 Erratic touchscreen  
 check connection of ribbon cable to display board
 
-Poor spool geometry and clunking  
-clunking comes from poor feed to the extruder usually because the spool cannot turn  
-the spool also cannot interfere with the print bed going up or down  
-if spool pulls from bottom it will tend to move toward user  
-if spool pulls from top it will tend to move away from user  
-add teflon pads to inside side of spool holder to space spool from print platform  
-add teflon pads to back printer wall to deal with when the spool is pulled that way  
-70% speed helps  
-may be best to feed spool from bottom and use foam/kapton ramp and teflon pads
+Continued print failures with new filament  
+the new filament is advertised to be tougher than regular PLA  
+this filament seems to clunk the extruder more  
+was some dirt in extruder but expected with all the clunking  
+a melted ball of material was preventing extraction this time  
+may not be a nozzle clog it seems to be more of a problem with tough filament  
+heat and speed seem interrelated  
+lower speed and higher heat should lead to higher reliability  
+it is best to target no clunking at all  
+previously the idea was to keep 70% speed and increase temperature until reliable  
+to realize higher temperature prints the temperature needs to go past set point  
+for example for a 230c print do the following  
+set to 245 to prime then 231 to start print then 240 to keep around 230 actual  
+temperature safe minimum in gcode - 230 - around 220 actual  
+if set to 240 in gcode then it needs 240 to start and could be dangerous  
+0 degrees on each layer can be specified in slicer to allow manual heat control  
+nano can edit gcode directly and remove temperature lines just fine  
+also found that after a very long time temperature reaches set point  
+indicates a printer firmware problem perhaps with pid feedback control  
+this filament is going to need to be backed out and refed each cooling cycle  
+essentially the filament is not melting enough before being ejected  
+currently the idea is to keep 220c temperature and back down on the speed  
+70% - fail/60% - fail/50% - fail/40% - fail/30% - fail/20% - fail  
+try 210c and 20% speed - fail  
+ultimately the diameter or hardness of the material is the problem  
+the original filament is much easier to push manually through the print head  
+the strength of the extruder may have something to do with the problem  
+a huge problem was spool holder which was modifed to spool with less resistance  
+holder modifications - bottom lubricated/outside cut away/teflon pad on outside
 
 Various problems  
 remember when in doubt slow it down!
