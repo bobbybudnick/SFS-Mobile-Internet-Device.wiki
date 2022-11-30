@@ -3,7 +3,7 @@
 **Model 44 with SFS Multimedia dock**  
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/IMG_20221119_1745131.jpg)
 
-Multimedia dock features
+Multimedia dock features  
 USB-C hub with 100w PD and HDMI out  
 10000 MAH GAN charger/battery with limited passthrough  
 120mm fan with USB connector
