@@ -1,6 +1,7 @@
 ## **SFS Docking Stations**
 
-**Model 48 with SFS "Transformer" laptop dock**
+**Model 48 with SFS "Transformer" laptop dock**  
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/IMG_20221130_1039581.jpg)
 
 "Transformer" laptop dock features  
 dual touchscreens with MID installed  
