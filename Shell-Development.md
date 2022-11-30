@@ -40,7 +40,7 @@ change nozzle - not tried
 z-axis calibration - should only be for first layer problems  
 some clunking may be acceptable for higher speeds  
 if spool pulls from bottom it will tend to move toward user  
-if spool pulls from top it will tend to move away from user 
+if spool pulls from top it will tend to move away from user  
 making sure the holder is spooling the filament correctly is important
 
 Prints balling up at print head  
