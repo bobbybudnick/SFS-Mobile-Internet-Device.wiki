@@ -1,5 +1,33 @@
 ## **SFS Docking Stations**
 
+**Model 48 with SFS "Transformer" laptop dock**
+
+"Transformer" laptop dock features  
+dual touchscreens with MID installed  
+dual batteries with MID installed  
+10000 mah GAN charger/battery with limited passthrough mode  
+USB-C hub with 2 ports and HDMI and 100w power delivery  
+40mm fan modified with USB connector  
+3 port A type hub with available USB 3 plugged into USB-C hub  
+audio comes from MID itself  
+Internet connection comes from MID itself but could use USB ethernet
+
+"Transformer" laptop dock development  
+partly inspired by the Asus Transformer laptops  
+but also it seemed natural to develop multimedia dock further and add a screen  
+USB-C monitors are too limiting as far as price/availability/connection options  
+7" or 10" waveshare USB monitor could be used  
+can use same GAN charger/battery and USB-C PD HDMI hub as multimedia dock  
+boot at power on enabled to remove need for power button in this confined area  
+touch configured on both screens  
+velcro mount for MID  
+MID screen used for communications and web browsing  
+wide screen used for gaming and document work  
+has essentially 2 batteries with the GAN charger battery and the MID battery  
+do not have the MID battery switched on with USB-C power delivery also connected  
+so to use the MID battery without further modifications it must be undocked first  
+the MID battery can be charged by an external charger when mid power switch is off
+
 **Model 44 with SFS Multimedia dock**  
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/IMG_20221119_1745131.jpg)
 
@@ -7,6 +35,12 @@ Multimedia dock features
 USB-C hub with 100w PD and HDMI out  
 10000 MAH GAN charger/battery with limited passthrough  
 120mm fan with USB connector
+
+Model 44 and 48 size compared  
+model 44 is shorter and wider than model 48  
+the batteries make the difference  
+the narrower battery on model 48 allows cellular device to be on top of screen  
+delta 3 on model 48 is longer also so battery shape is complimentary
 
 Power banks with Lattepanda Delta/Delta3  
 Mycharge adventure h20 turbo 10000 mah did not work  
