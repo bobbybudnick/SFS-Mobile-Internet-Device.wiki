@@ -86,7 +86,7 @@ hibernation is used instead of sleep and main power switch will handle everythin
 **Model 48 in accessory bag for main bag - Livans tactical pouch**  
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/IMG_20221023_1340297.jpg)
 
-Accessories Shown:  
+Accessories Shown  
 hdmi cable/ethernet cable  
 storage usb drive/recovery usb drive  
 backup travel charger/main travel charger  
@@ -104,6 +104,5 @@ Integrating a camera directly to a built device is failure prone.  The camera is
 This device , hopefully one of many, promises to bring the dream of modular mobile components to reality.  Just plug it in when needed and flex in any number of ways with a USB swivel adapter.  When you are finished, it can be stored on your keychain for instance.  Device is pictured beside a USB swivel adapter with a Bluetooth module plugged in for safekeeping.
 
 The Modular Camera has been tested and works well with Kamerka, the KDE camera program.
-
-Base part:  
-https://www.amazon.com/gp/product/B01DRJX8JU/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1
+ 
+Base part - https://www.amazon.com/gp/product/B01DRJX8JU/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1
