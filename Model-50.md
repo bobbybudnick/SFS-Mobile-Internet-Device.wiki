@@ -1,3 +1,5 @@
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/IMG_20230730_1541438.jpg)
+
 Model 49 advantages  
 the oled screen is brighter and clearer and has better viewing angles  
 battery has more energy/reliablity/durability/good looks/less wiring  
