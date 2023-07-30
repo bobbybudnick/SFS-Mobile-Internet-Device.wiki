@@ -6,6 +6,7 @@
 [Choose Your Model](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Choose-Your-Model)  
 [Model 44](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-42-44)  
 [Model 48](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-48)  
+[Model 50](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-50)  
 [Images Download](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Images-Download)  
 [Assembly Howto](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Assembly-Howto)  
 [FAQ](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/F.A.Q.)  
