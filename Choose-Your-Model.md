@@ -410,10 +410,10 @@ thickness - about 1.7"
 # Model 49
 (unsupported)  
 development USB battery/gaming model with Lattepanda Delta 432 and 5" OLED  
-thickness - ???
+thickness - about 2"
 
 # Model 50
 (supported)  
 USB battery model with small size, easier build and software simplicity  
-thickness - ???  
+thickness - about 1.75"  
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-50)
