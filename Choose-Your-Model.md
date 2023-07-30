@@ -414,6 +414,6 @@ thickness - ???
 
 # Model 50
 (supported)  
-USB battery model with small size and software simplicity  
+USB battery model with small size, easier build and software simplicity  
 thickness - ???  
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-50)
