@@ -19,47 +19,47 @@ Preliminary cellular location features
 
 # Model 2
 (unsupported)  
-This is an early attempt at making a thin design.  
+this is an early attempt at making a thin design.  
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-2)
 
 # Model 3
 (unsupported)  
-This is a "Hackberry" device with a built-in keyboard.  
+this is a "Hackberry" device with a built-in keyboard.  
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-3)
 
 # Model 4
 (unsupported)  
-This is a cellular connected 7" MID/Tablet/Phone.  
+this is a cellular connected 7" MID/Tablet/Phone.  
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-4)
 
 # Model 5
 (no remaining example/unsupported)  
-This is a audio optimized 4G LTE device featuring a 5" screen.  
+this is a audio optimized 4G LTE device featuring a 5" screen.  
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-5)
 
 # Model 6
 (no remaining example/unsupported)  
-This is an attempt at making a small design.  
+this is an attempt at making a small design.  
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-6)
 
 # Model 7
 (unsupported)  
-Easier to build evolution of Model 6 with new style power supply.   
+easier to build evolution of Model 6 with new style power supply.   
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-7)
 
 # Model 8
 (no remaining example/unsupported)  
-Easier to build evolution of Model 6 with LTE radio protruding from top.  
+easier to build evolution of Model 6 with LTE radio protruding from top.  
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-8)
 
 # Model 9
 (no remaining example/unsupported)  
-This design is a compromise between size and speed.  
+this design is a compromise between size and speed.  
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-9)
 
 # Model Zero
 (unsupported)  
-This is the smallest and thinnest model available featuring a 4" 480x320 SPI screen.  
+this is the smallest and thinnest model available featuring a 4" 480x320 SPI screen.  
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-Zero)
 
 # Model 11
@@ -126,7 +126,7 @@ lattepanda/5" screen/round/nonapplicable battery/bottom sideways cellular
 +less length compared to model 16  
 -slower speed compared to model 16  
 -less ram compared to model 16  
-Extra Notes:  
+extra notes:  
 odroid c0/5" screen/flat/modified side by side battery/bottom sideways cellular  
 -awkward large size  
 -see "getting away from odroid c0"  
@@ -219,7 +219,6 @@ new cellular device on side
 smartphone design  
 screen power switch for debugging  
 plagued by low battery voltage bugs and no power savings  
-harvested
 
 # Model 28  
 (no remaining example/unsupported)  
@@ -228,8 +227,7 @@ VIM3/4.3" screen
 340 cellular device on back  
 smartphone design  
 regular non-angled hdmi and usb cables  
-very short battery life  
-harvested  
+very short battery life    
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-28-29-31-32)
 
 # Model 29
@@ -239,8 +237,7 @@ VIM3/4.3" screen
 340 cellular device on front on top of VIM3  
 unconventional brick design  
 battery serves as frame, power switch, and power conversion  
-exceptional battery life  
-harvested  
+exceptional battery life    
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-28-29-31-32)
 
 # Model 30
@@ -251,7 +248,6 @@ new cellular device on side
 smartphone design  
 no hub using usb-c as third data port  
 short battery life  
-harvested
 
 # Model 31
 (no remaining example/unsupported)  
@@ -260,8 +256,7 @@ VIM3/5" screen
 new cellular device on side  
 unconventional brick design  
 high availability and safety of lead acid battery  
-exceptional battery life  
-harvested  
+exceptional battery life    
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-28-29-31-32)
 
 # Model 32
@@ -271,12 +266,11 @@ VIM3/5" screen
 340 cellular device on back  
 smartphone design  
 middle ground between a huge battery and a useless one  
-moderate battery life  
-harvested  
+moderate battery life    
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-28-29-31-32)
 
 # Model 33
-(no remaining example/supported)  
+(no remaining example/unsupported)  
 Lattepanda Delta/5" screen  
 1 vertically oriented 12v small blue lithium ion battery between device and screen  
 340 cellular device on back  
@@ -285,7 +279,7 @@ short battery life
 rebuilt into model 36
 
 # Model 34
-(no remaining example/supported)  
+(no remaining example/unsupported)  
 Lattepanda Alpha/4.3" screen  
 1 vertically oriented 12v large blue lithium ion battery between device and screen  
 340 cellular device on side  
@@ -294,7 +288,7 @@ moderate battery life
 rebuilt into model 37
 
 # Model 35
-(no remaining example/supported)  
+(no remaining example/unsupported)  
 Lattepanda original/5" screen  
 1 vertically oriented 12v small blue lithium ion battery with step down between device and screen  
 340 cellular device on back  
@@ -304,7 +298,7 @@ thickness - 2.1 inches
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-36-38)
 
 # Model 36
-(no remaining example/supported)  
+(no remaining example/unsupported)  
 Lattepanda Delta/5" screen  
 1 vertically oriented 12v custom lithium ion battery  
 VSVABEFV cellular device on side  
@@ -314,7 +308,7 @@ thickness - 1.3 inches
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-36-38)
 
 # Model 37
-(no remaining example/supported)  
+(no remaining example/unsupported)  
 Lattepanda Alpha/4.3" screen with Typo Keyboard integrated  
 1 vertically oriented 12v small blue lithium ion battery  
 ZTE cellular device on side  
@@ -334,82 +328,92 @@ thickness - 1.1 inches - more like 1.25 inches
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-36-38)
 
 # Model 39
-(no remaining example/supported)  
+(no remaining example/unsupported)  
 development model with lattepanda delta and lead acid battery and 5" screen  
 thickness - about 2.25"
 
 # Model 40
-(no remaining example/supported)  
+(no remaining example/unsupported)  
 development model with lattepanda alpha and large 3s battery and 4" screen  
 thickness - about 2.75"
 
 # Model 41
-(no remaining example/supported)  
+(no remaining example/unsupported)  
 development model with lattepanda alpha and small 3s battery and 4" screen  
 thickness - about 2.5"
 
 # Model 42
-(Supported)  
-An improved Model 27  
+(no remaining example/unsupported)  
+an improved Model 27  
 Aoxun z8350 PC stick with 8GB RAM and Bluetooth  
 5" screen with audio  
-Custom 2s battery with step down and USB-C charge connector  
-Cellular connected as usual  
-Custom USB harness with dedicated screen cable and hub tied together with switch  
-Optimized microphone location  
-Thickness - about 1.5"  
+custom 2s battery with step down and USB-C charge connector  
+cellular connected as usual  
+custom USB harness with dedicated screen cable and hub tied together with switch  
+optimized microphone location  
+thickness - about 1.5"  
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-42-44)
 
 # Model 43
-(No remaining example/supported)  
-Development model with Lattepanda Alpha and medium 3s battery and 4" screen  
-Thickness - about 1.75"
+(no remaining example/unsupported)  
+development model with Lattepanda Alpha and medium 3s battery and 4" screen  
+thickness - about 1.75"
 
 # Model 44
-(Supported)  
-An improved Model 36  
+(no remaining example/unsupported)  
+an improved Model 36  
 Lattepanda Delta    
 5" screen with audio  
-Custom 3s battery with USB-C charge connector  
-Cellular connected as usual  
-Switched USB ports method  
-Bottom USB port freed for microphone usage  
+custom 3s battery with USB-C charge connector  
+cellular connected as usual  
+switched USB ports method  
+bottom USB port freed for microphone usage  
 USB-C port freed for dual display usage  
-No extra hub for space and power savings  
-Thickness - about 1.3"  
+no extra hub for space and power savings  
+thickness - about 1.3"  
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-42-44)
 
 # Model 45
-(unsupported)  
-developmental FreeBSD cellular tablet model with Udoo x86 Ultra version 1  
-Thickness - about 1.7"
+(no remaining example/unsupported)  
+development FreeBSD cellular tablet model with Udoo x86 Ultra version 1  
+thickness - about 1.7"
 
 # Model 46
-(unsupported)  
-developmental high standby battery life model with VIM 3  
-Thickness - about 2.7"
+(no remaining example/unsupported)  
+development high standby battery life model with VIM 3  
+thickness - about 2.7"
 
 # Model 47
-(unsupported)  
-An improved Model 42  
+(no remaining example/unsupported)  
+an improved Model 42  
 Aoxun z8350 PC stick with 8GB RAM and Bluetooth  
 5" OLED screen with 5v micro external audio amplifier  
-Custom 2s battery with step down and USB-C charge connector  
-Cellular connected as usual  
-Custom USB harness with dedicated screen cable and hub tied together with switch  
-Thickness - about 2"
+custom 2s battery with step down and USB-C charge connector  
+cellular connected as usual  
+custom USB harness with dedicated screen cable and hub tied together with switch  
+thickness - about 2"
 
 # Model 48
-(Supported)  
-An improved Model 44  
+(unsupported)  
+an improved Model 44  
 Lattepanda Delta 3  
 5" screen with audio  
-Custom 3s battery with USB-C charge connector  
-Cellular connected as usual  
-No USB switch needed but system power switch installed  
-Bottom USB port freed for microphone usage  
+custom 3s battery with USB-C charge connector  
+cellular connected as usual  
+no USB switch needed but system power switch installed  
+bottom USB port freed for microphone usage  
 USB-C port freed for dual display usage  
-No extra hub for space and power savings  
-Thickness - about 1.7"  
+no extra hub for space and power savings  
+thickness - about 1.7"  
 [Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-48)
 
+# Model 49
+(unsupported)  
+development USB battery/gaming model with Lattepanda Delta 432 and 5" OLED  
+thickness - ???
+
+# Model 50
+(supported)  
+USB battery model with small size and software simplicity  
+thickness - ???  
+[Next](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/wiki/Model-50)
