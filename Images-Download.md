@@ -3,11 +3,19 @@ SOFTWARE IMAGES
 These images are covered by the same license as the code contained in this
 repository.
 
-Model 50 (most any x86 device/all models of Lattepanda supported more or less):  
+Model 50:  
 https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/tree/R28-Mission  
+Model 51:  
+https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/tree/R29-Continuance  
+(most any x86 device/all models of Lattepanda supported more or less)  
 no installer recovery ISO available  
 copy the files from the repository into /home/pi/MID_SOURCE  
-run the make mid script and cross your fingers
+run the make mid script and cross your fingers  
+apt-get a distro upgrade for newer kernels  
+install kernel upgrade for pcg02 pro intel gpu  
+configure hibernation  
+easystroke setup  
+comment ethernet lines in interfaces
 
 Model 38 (VIM3) (Deprecated):  
 https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/releases/tag/R23-Infinity-Image  
