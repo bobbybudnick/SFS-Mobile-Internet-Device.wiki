@@ -22,7 +22,7 @@ This is a test.
 </table></center>-->
 
 **Mission "Intel": MID Production Continuance - models 48, 50 skeleton, and 51 pictured:**
-![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/IMG_20230730_1251246.jpg)
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/IMG_20230812_1313022.jpg)
 
 The era of commercial user customizable personal computers is coming to an end.  This inevitably leads to security risks due to increasing proprietization of software, loss of user choice, and a switching of control from the typical user or administrator to a company with profit driven or surveillance motives.  
 Fortunately, single board computers like the Raspberry Pi and products based on it are leading the way in allowing the return of the kind of computer liberties enjoyed in the past.  These liberties include the ability to build your own mobile device free from corporate and government interests.  
