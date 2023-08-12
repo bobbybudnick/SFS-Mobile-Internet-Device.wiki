@@ -21,7 +21,7 @@ This is a test.
 </tr>
 </table></center>-->
 
-**Mission "Intel": MID Production - models 48, 49, and 50 pictured:**
+**Mission "Intel": MID Production Continuance - models 48, 50 skeleton, and 51 pictured:**
 ![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/IMG_20230730_1251246.jpg)
 
 The era of commercial user customizable personal computers is coming to an end.  This inevitably leads to security risks due to increasing proprietization of software, loss of user choice, and a switching of control from the typical user or administrator to a company with profit driven or surveillance motives.  
