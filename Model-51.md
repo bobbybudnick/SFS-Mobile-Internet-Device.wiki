@@ -1,3 +1,5 @@
+![](https://github.com/bobbybudnick/SFS-Mobile-Internet-Device/blob/master/IMG_20230812_1506374.jpg)
+
 Always pc stick cmos failures  
 every pc stick recently has a failed cmos battery  
 this problem makes the mid look like trash with a slow boot  
