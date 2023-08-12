@@ -18,7 +18,7 @@ touch standalone
 portrait mode  
 kwinrulesrc
 
-Bill of materials  
+Model 49 bill of materials  
 lattepanda delta 432 taped and glued to screen and taped on gpio ports to battery  
 waveshare 5" oled  
 anker 26k 87w usb-c laptop battery  
@@ -75,7 +75,7 @@ basic monitor
 
 Files changed - see repository
 
-Bill of materials  
+Model 50 bill of materials  
 pc stick with z8350, 4 gb ram and 64 gb emmc  
 standard waveshare 5" hdmi screen with integrated amplifier  
 energizer usb battery  
